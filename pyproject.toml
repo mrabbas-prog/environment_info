@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantization-benchmark"
+version = "0.1.0"
+description = "Reproducible PTQ versus QAT CIFAR benchmark experiments"
+requires-python = ">=3.10"
+
+[project.scripts]
+quantbench-e1 = "quantbench.compat_gate:main"
+quantbench-e2 = "quantbench.train_baselines:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

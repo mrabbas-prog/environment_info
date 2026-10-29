@@ -1,0 +1,2 @@
+# Backwards-compatible requirements file; use the project-level requirements.txt.
+-r requirements.txt

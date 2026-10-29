@@ -1,0 +1,55 @@
+{
+  "python": "3.11.17",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "numpy": "2.0.1",
+  "torch": "2.5.1+cu121",
+  "torchvision": "0.20.1+cu121",
+  "torchao": "not importable (ModuleNotFoundError)",
+  "onnx": "1.22.0",
+  "onnxruntime": "1.30.0",
+  "cpu_model": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "cpu_flags_source": "unavailable",
+  "cpu_flags": {
+    "avx2": null,
+    "avx512f": null,
+    "avx512_vnni": null,
+    "avx_vnni": null,
+    "amx_int8": null,
+    "asimddp": null
+  },
+  "torch_ao_fx_available": true,
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "gpu_vram_gb": 12.9,
+  "args": {
+    "models": [
+      "resnet18",
+      "mobilenet_v2",
+      "shufflenet_v2_x1_0",
+      "efficientnet_b0"
+    ],
+    "data_root": "./data",
+    "out_dir": "./results/e1",
+    "resolution": 224,
+    "val_n": 1000,
+    "calib_n": 128,
+    "finetune_steps": 150,
+    "qat_steps": 100,
+    "batch_size": 64,
+    "seed": 0,
+    "opset": 17,
+    "ptq_granularities": [
+      "channel",
+      "tensor"
+    ],
+    "act_type": "u8",
+    "reduce_range": false,
+    "cpu_only": false,
+    "smoke_test": false,
+    "agree_fp32": 0.99,
+    "agree_ptq": 0.9,
+    "agree_qat": 0.9,
+    "min_quant_fraction": 0.9
+  }
+}

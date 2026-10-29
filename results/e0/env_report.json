@@ -1,0 +1,67 @@
+{
+  "recorded_at": "2026-10-28",
+  "python": "3.11.17",
+  "platform": "Windows 10.0.19045",
+  "cpu": {
+    "model": "Intel(R) Core(TM) i5-9500 CPU @ 3.00GHz",
+    "manufacturer": "GenuineIntel",
+    "physical_cores": 6,
+    "logical_processors": 6,
+    "ram_bytes": 17091866624,
+    "torch_cpu_capability": "AVX2",
+    "isa_flags": {
+      "avx2": true,
+      "avx512f": null,
+      "avx512_vnni": null,
+      "avx_vnni": null,
+      "amx_int8": null,
+      "asimddp": null
+    },
+    "isa_flag_note": "PyTorch reports AVX2 capability; other ISA flags were not independently probed."
+  },
+  "gpu": {
+    "model": "NVIDIA GeForce RTX 3060",
+    "vram_bytes": 12884377600,
+    "compute_capability": "8.6",
+    "driver_version": "32.0.15.7283"
+  },
+  "software": {
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "cuda_runtime": "12.1",
+    "cudnn": "9.1.0",
+    "numpy": "2.0.1",
+    "onnx": "1.22.0",
+    "onnxruntime": "1.30.0",
+    "torchao": null,
+    "torch_ao_fx_available": true
+  },
+  "protocol": {
+    "input_pipeline": "ImageNet-pretrained torchvision models; resize CIFAR images to 224x224",
+    "datasets": [
+      "CIFAR-10",
+      "CIFAR-100"
+    ],
+    "split": {
+      "training": 45000,
+      "validation": 5000,
+      "test": 10000,
+      "split_seed": 42,
+      "stratified": true
+    },
+    "training_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "optimizer": "SGD with momentum 0.9",
+    "batch_size": 128,
+    "fp32_epochs": 10,
+    "qat_sweep_pairs": [
+      "ResNet-18/CIFAR-10",
+      "EfficientNet-B0/CIFAR-100"
+    ],
+    "pilot_policy": "Use validation-only E3 pilots to select and freeze settings before E4/E5.",
+    "e9_repeated_sessions": "Deferred for later specification."
+  }
+}

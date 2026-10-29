@@ -1,0 +1,21 @@
+model,stage,status,val_acc,params,time_s,device,note,top1_agreement_vs_torch,max_abs_logit_diff,onnx_bytes,ort_val_acc,top1_agreement_vs_fp32,conv_gemm_total,conv_gemm_quantized,ort_quantized_kernels,ort_fp32_kernels,calib_time_s,fake_quant_val_acc,top1_agreement_ort_vs_fakequant,qat_time_s
+resnet18,S1_fp32_build,PASS,0.831,11181642,20.9,cuda,short fine-tune only; not a reported result,,,,,,,,,,,,,
+resnet18,S2_fp32_onnx,PASS,,,,,,1.0,0.00708,44717075,0.831,,,,,,,,,
+resnet18,S3_ptq_channel,PASS,0.813,,,,act=u8; reduce_range=False,,,11299195,,0.972,21,21,21,0,6.6,,,
+resnet18,S3_ptq_tensor,PASS,0.822,,,,act=u8; reduce_range=False,,,11235992,,0.969,21,21,21,0,4.5,,,
+resnet18,S4_qat_onnx,DEGRADED,,,,,QAT steps are a gate-only budget; see fake_quant vs ort accuracy gap,,,44876793,0.895,,21,21,1,20,,0.892,0.997,24.5
+mobilenet_v2,S1_fp32_build,PASS,0.729,2236682,24.6,cuda,short fine-tune only; not a reported result,,,,,,,,,,,,,
+mobilenet_v2,S2_fp32_onnx,PASS,,,,,,0.999,0.0154,8919505,0.73,,,,,,,,,
+mobilenet_v2,S3_ptq_channel,PASS,0.714,,,,act=u8; reduce_range=False,,,2612054,,0.907,53,53,53,0,3.8,,,
+mobilenet_v2,S3_ptq_tensor,PASS,0.742,,,,act=u8; reduce_range=False,,,2388517,,0.923,53,53,53,0,2.7,,,
+mobilenet_v2,S4_qat_onnx,DEGRADED,,,,,QAT steps are a gate-only budget; see fake_quant vs ort accuracy gap,,,9448180,0.884,,53,53,1,52,,0.885,0.984,47.5
+shufflenet_v2_x1_0,S1_fp32_build,PASS,0.427,1263854,13.3,cuda,short fine-tune only; not a reported result,,,,,,,,,,,,,
+shufflenet_v2_x1_0,S2_fp32_onnx,PASS,,,,,,0.998,0.0006,5150227,0.427,,,,,,,,,
+shufflenet_v2_x1_0,S3_ptq_channel,DEGRADED,0.361,,,,act=u8; reduce_range=False,,,1643673,,0.681,57,57,57,0,3.3,,,
+shufflenet_v2_x1_0,S3_ptq_tensor,DEGRADED,0.375,,,,act=u8; reduce_range=False,,,1536674,,0.673,57,57,57,0,2.8,,,
+shufflenet_v2_x1_0,S4_qat_onnx,DEGRADED,,,,,QAT steps are a gate-only budget; see fake_quant vs ort accuracy gap,,,5483987,0.435,,57,57,1,56,,0.442,0.991,37.2
+efficientnet_b0,S1_fp32_build,PASS,0.89,4020358,31.6,cuda,short fine-tune only; not a reported result,,,,,,,,,,,,,
+efficientnet_b0,S2_fp32_onnx,PASS,,,,,,1.0,0.01477,16071436,0.89,,,,,,,,,
+efficientnet_b0,S3_ptq_channel,DEGRADED,0.357,,,,act=u8; reduce_range=False,,,4899103,,0.36,82,82,82,0,7.8,,,
+efficientnet_b0,S3_ptq_tensor,DEGRADED,0.126,,,,act=u8; reduce_range=False,,,4501936,,0.122,82,82,82,0,5.9,,,
+efficientnet_b0,S4_qat_onnx,DEGRADED,,,,,QAT steps are a gate-only budget; see fake_quant vs ort accuracy gap,,,16806422,0.841,,82,82,33,49,,0.836,0.887,66.7
