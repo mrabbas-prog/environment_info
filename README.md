@@ -5,7 +5,17 @@ This project contains the compatibility gate and reproducible CIFAR baseline run
 ## Project layout
 
 ```text
-src/quantbench/       Python package: compatibility gate and baseline training
+src/quantbench/       Python package, split by responsibility:
+  data.py             E1 data loading and shared preprocessing
+  baseline_data.py    CIFAR subsets, stratified split, and E2 loaders
+  models.py           Model construction and QAT preparation
+  training.py         Training-step and epoch loops
+  evaluation.py       Accuracy, macro-F1, and model evaluation
+  onnx_utils.py       ONNX export, PTQ, and ORT utilities
+  reporting.py        Environment report and E1 output logging
+  compat_gate.py      E1 orchestration / CLI
+  baseline_training.py E2 training and checkpoint handling
+  train_baselines.py  E2 CLI
 experiments/          experiment plan and completed tracker snapshot
 data/                 downloaded CIFAR datasets
 results/              E0, E1, and E2 reports, checkpoints, and run artifacts

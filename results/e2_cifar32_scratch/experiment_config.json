@@ -1,0 +1,49 @@
+{
+  "experiment_id": "E2-CIFAR32-SCRATCH",
+  "status": "complete",
+  "description": "Separate native-resolution CIFAR-from-scratch stem ablation; not pooled with pretrained-224 E2.",
+  "architectures": [
+    "resnet18",
+    "mobilenet_v2",
+    "shufflenet_v2_x1_0",
+    "efficientnet_b0"
+  ],
+  "datasets": [
+    "cifar10",
+    "cifar100"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "runs": 24,
+  "input_resolution": 32,
+  "initialization": "random; no ImageNet weights",
+  "stem_policy": {
+    "resnet18": "3x3 stride-1 conv1 and identity maxpool",
+    "mobilenet_v2": "change first feature convolution stride to 1",
+    "shufflenet_v2_x1_0": "change stem convolution stride to 1 and identity maxpool",
+    "efficientnet_b0": "change first feature convolution stride to 1"
+  },
+  "data_split": {
+    "training": 45000,
+    "validation": 5000,
+    "test": 10000,
+    "stratified": true,
+    "split_seed": 42
+  },
+  "normalization": "Per-channel mean and population standard deviation computed using only the 45,000-example training split.",
+  "training": {
+    "epochs": 40,
+    "optimizer": "SGD",
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "scheduler": "CosineAnnealingLR",
+    "augmentation": "Random horizontal flip"
+  },
+  "selection": "Best validation accuracy; test metrics evaluated once after checkpoint selection.",
+  "pilot": "Not run per user decision."
+}

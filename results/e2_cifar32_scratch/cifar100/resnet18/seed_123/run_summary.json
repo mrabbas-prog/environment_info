@@ -1,0 +1,38 @@
+{
+  "experiment": "E2",
+  "dataset": "cifar100",
+  "architecture": "resnet18",
+  "seed": 123,
+  "profile": "cifar32_scratch",
+  "input_pipeline": "CIFAR-native 32x32, random initialization, train-split CIFAR normalization",
+  "resolution": 32,
+  "split_seed": 42,
+  "train_examples": 45000,
+  "validation_examples": 5000,
+  "test_examples": 10000,
+  "epochs": 40,
+  "best_epoch": 34,
+  "best_val_accuracy": 0.648,
+  "test_accuracy": 0.6465,
+  "test_macro_f1": 0.6452744988696815,
+  "parameter_count": 11220132,
+  "checkpoint_bytes": 44955706,
+  "training_time_sec": 1431.0349919,
+  "test_evaluation_time_sec": 3.1628106999996817,
+  "device": "cuda",
+  "batch_size": 128,
+  "optimizer": "SGD",
+  "learning_rate": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "normalization_mean": [
+    0.5070421099662781,
+    0.4866202771663666,
+    0.44129306077957153
+  ],
+  "normalization_std": [
+    0.2672579288482666,
+    0.25643500685691833,
+    0.2761460244655609
+  ]
+}
