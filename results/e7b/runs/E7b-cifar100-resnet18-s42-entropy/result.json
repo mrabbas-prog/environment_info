@@ -1,0 +1,141 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-resnet18-s42-entropy",
+  "pair_id": "cifar100-resnet18-s42",
+  "dataset": "cifar100",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "106d7e8c41160f84e44fc0b64daed4db2b7b79bcbd9f1a10077d9a80ea956906",
+  "status": "PASS",
+  "completed_at": "2026-11-18T20:02:53.089760+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar100\\resnet18\\seed_42\\best_fp32.pt",
+    "sha256": "df974fbd9f89eada1126aef7039586781e8e6a4b1c6da4506027b071d7d58f7a"
+  },
+  "fp32_source": {
+    "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\fp32.onnx",
+    "sha256": "1986653c8451bcd0a425ca38edc5019ceb62557adc95f84ad623166185213ade"
+  },
+  "calibration_indices_sha256": "9e1d9ec881a9478322bbb9a910be5bb731202f0f9ce684591ddf5f88e50bd56c",
+  "config": {
+    "calibration_methods": [
+      "MinMax",
+      "Entropy",
+      "Percentile"
+    ],
+    "calibration_size": 128,
+    "draw_seed": 2218,
+    "weight_granularity": "per-channel",
+    "activation_type": "u8",
+    "weight_type": "s8",
+    "reduce_range": true,
+    "resolution": 224,
+    "split_seed": 42,
+    "batch_size": 4,
+    "calibration_batch_size": 8,
+    "opset": 17,
+    "provider": "CPUExecutionProvider",
+    "validation_thresholds": {
+      "max_accuracy_loss_pp": 2.0,
+      "min_ort_quantized_kernel_coverage": 0.9
+    },
+    "fixed_subset_policy": "Use E7a's first preregistered 128-image draw (seed 2218), train-only and identical across MinMax, Entropy, and Percentile for each dataset.",
+    "selection_policy": "All 24 preregistered conditions are reported; choose algorithms using validation results only.",
+    "test_policy": "Each fixed condition is evaluated once on the official test set after validation; test metrics are report-only.",
+    "paired_outputs": "Store FP32 and PTQ logits with labels and original example IDs for E10.",
+    "protocol_basis": "E3 frozen U8/S8, per-channel weights, reduce_range=True; E7a validation-ranked size 128; only calibration algorithm varies."
+  },
+  "conversion": {
+    "signature": "106d7e8c41160f84e44fc0b64daed4db2b7b79bcbd9f1a10077d9a80ea956906",
+    "fp32_path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\fp32.onnx",
+    "files": [
+      {
+        "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\fp32.onnx",
+        "sha256": "1986653c8451bcd0a425ca38edc5019ceb62557adc95f84ad623166185213ade"
+      },
+      {
+        "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\int8_ptq.onnx",
+        "sha256": "ac1a5a040d0bf88110cd3765235a08ddfae732214e212ac5f3f28ea73231a42f"
+      }
+    ],
+    "calibration_method": "Entropy",
+    "calibration_size": 128,
+    "draw_seed": 2218,
+    "calibration_indices_sha256": "9e1d9ec881a9478322bbb9a910be5bb731202f0f9ce684591ddf5f88e50bd56c",
+    "weight_granularity": "per-channel",
+    "calibration_time_sec": 1.9757604999999785,
+    "calibration_passes": 1,
+    "ptq_conversion_time_sec": 12.829945899999984,
+    "ort_quantized_kernels": 21,
+    "ort_fp32_kernels": 0,
+    "ort_quantized_kernel_coverage": 1.0,
+    "qdq_nodes": 21,
+    "qdq_quantized_nodes": 21,
+    "qdq_coverage": 1.0,
+    "fp32_onnx_bytes": 44901757,
+    "ptq_onnx_bytes": 11346817,
+    "notes": []
+  },
+  "validation": {
+    "signature": "106d7e8c41160f84e44fc0b64daed4db2b7b79bcbd9f1a10077d9a80ea956906",
+    "predictions": {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\validation_predictions.npz",
+      "sha256": "ae5afa3733c3407943b854873f7087ff08896440518dcecc8b8a95ec5e34e664"
+    },
+    "examples": 5000,
+    "elapsed_sec": 251.2904622000001,
+    "fp32_accuracy": 0.8256,
+    "ptq_accuracy": 0.8212,
+    "fp32_macro_f1": 0.825200587682587,
+    "ptq_macro_f1": 0.8210824673276573
+  },
+  "test": {
+    "signature": "106d7e8c41160f84e44fc0b64daed4db2b7b79bcbd9f1a10077d9a80ea956906",
+    "predictions": {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\test_predictions.npz",
+      "sha256": "da7a04c70e4bb280a3d97788aeef320818a52e165f1d8dc4a4b9c3ac8f80e7bc"
+    },
+    "examples": 10000,
+    "elapsed_sec": 503.39552570000023,
+    "fp32_accuracy": 0.8247,
+    "ptq_accuracy": 0.8257,
+    "fp32_macro_f1": 0.8249628771830664,
+    "ptq_macro_f1": 0.8261593342261709
+  },
+  "e2_validation_accuracy": 0.8256,
+  "e2_test_accuracy": 0.8246,
+  "validation_accuracy_loss_pp": 0.43999999999999595,
+  "test_accuracy_delta_vs_e2_pp": 0.10999999999999899,
+  "paired_ort_test_accuracy_delta_pp": 0.10000000000000009,
+  "outputs": [
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\int8_ptq.onnx",
+      "sha256": "ac1a5a040d0bf88110cd3765235a08ddfae732214e212ac5f3f28ea73231a42f"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\conversion.json",
+      "sha256": "29a41797380f29eade943a88ab80f9c73b835b5fa1cca407f7fbfb106e1ce0b9"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\validation_predictions.npz",
+      "sha256": "ae5afa3733c3407943b854873f7087ff08896440518dcecc8b8a95ec5e34e664"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\test_predictions.npz",
+      "sha256": "da7a04c70e4bb280a3d97788aeef320818a52e165f1d8dc4a4b9c3ac8f80e7bc"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\validation_complete.json",
+      "sha256": "a051a1c6547f321a769a9f0700775cc8b371bb806501d09cba2ee1ec5cda8da1"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\test_complete.json",
+      "sha256": "dbc1983e0b4aa319ecf8bc38e5410a9604003c7e577a587c78b195b2824cb85e"
+    }
+  ],
+  "content_sha256": "81f29911bdeac2cc9ebce462f88a4d9f06ea0c6ea8b7e04f3dae2f8b4890f5bd"
+}

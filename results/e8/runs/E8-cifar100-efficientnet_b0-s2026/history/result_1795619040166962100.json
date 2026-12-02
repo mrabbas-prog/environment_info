@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar100-efficientnet_b0-s2026",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 2026,
+  "signature": "48d548380208ce143a6e9457d341294fbace8f0fb02d5c42a4652411ca60d44e",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:36:55.665655+05:00",
+  "error": "RuntimeError: CUDAExecutionProvider unavailable for E8-cifar100-efficientnet_b0-s2026: ['CPUExecutionProvider']",
+  "content_sha256": "47577e3f875c2a6127115beedc51e93810158993ba0f53e2b1039580722e6d84"
+}

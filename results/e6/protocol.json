@@ -1,0 +1,309 @@
+{
+  "experiment": "E6",
+  "config": {
+    "pairs": [
+      {
+        "dataset": "cifar10",
+        "architecture": "resnet18",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar100",
+        "architecture": "efficientnet_b0",
+        "seed": 42
+      }
+    ],
+    "epoch_budgets": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "learning_rate": 0.0001,
+    "batch_size": 16,
+    "optimizer": "SGD",
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "scheduler": "constant",
+    "resolution": 224,
+    "split_seed": 42,
+    "validation_examples": 5000,
+    "test_examples": 10000,
+    "checkpoint_selection": "Highest converted ONNX CPU validation accuracy among completed epochs in each budget; tie keeps earliest epoch.",
+    "thresholds": {
+      "max_accuracy_loss_pp": 2.0,
+      "min_ort_quantized_kernel_coverage": 0.9
+    },
+    "activation_type": "u8",
+    "weight_type": "s8",
+    "weight_granularity": "per-channel",
+    "reduce_range": false,
+    "export": "E3 make_qat_inference_model reference conversion; learned per-channel S8 QDQ; BN folded; stochastic depth disabled for inference",
+    "test_policy": "Each of the eight fixed budgets is evaluated once on official test data only after its validation-selected checkpoint and converted artifact are fixed. Test results do not select budgets.",
+    "paired_data": "All budgets start from the identical E2 seed-42 checkpoint and share the deterministic epoch permutation and per-example horizontal-flip rule.",
+    "evaluation_batch_size": 4,
+    "opset": 17
+  },
+  "runs": [
+    {
+      "run_id": "E6-cifar10-resnet18-s42-ep1",
+      "pair_id": "cifar10-resnet18-s42",
+      "dataset": "cifar10",
+      "architecture": "resnet18",
+      "seed": 42,
+      "epoch_budget": 1,
+      "checkpoint": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+        "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\run_summary.json",
+        "sha256": "a166a6ea286f3771bf801db34aecbc18f85a8fa8e0cfbb898fd638121b001547"
+      }
+    },
+    {
+      "run_id": "E6-cifar10-resnet18-s42-ep3",
+      "pair_id": "cifar10-resnet18-s42",
+      "dataset": "cifar10",
+      "architecture": "resnet18",
+      "seed": 42,
+      "epoch_budget": 3,
+      "checkpoint": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+        "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\run_summary.json",
+        "sha256": "a166a6ea286f3771bf801db34aecbc18f85a8fa8e0cfbb898fd638121b001547"
+      }
+    },
+    {
+      "run_id": "E6-cifar10-resnet18-s42-ep5",
+      "pair_id": "cifar10-resnet18-s42",
+      "dataset": "cifar10",
+      "architecture": "resnet18",
+      "seed": 42,
+      "epoch_budget": 5,
+      "checkpoint": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+        "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\run_summary.json",
+        "sha256": "a166a6ea286f3771bf801db34aecbc18f85a8fa8e0cfbb898fd638121b001547"
+      }
+    },
+    {
+      "run_id": "E6-cifar10-resnet18-s42-ep10",
+      "pair_id": "cifar10-resnet18-s42",
+      "dataset": "cifar10",
+      "architecture": "resnet18",
+      "seed": 42,
+      "epoch_budget": 10,
+      "checkpoint": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+        "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar10\\resnet18\\seed_42\\run_summary.json",
+        "sha256": "a166a6ea286f3771bf801db34aecbc18f85a8fa8e0cfbb898fd638121b001547"
+      }
+    },
+    {
+      "run_id": "E6-cifar100-efficientnet_b0-s42-ep1",
+      "pair_id": "cifar100-efficientnet_b0-s42",
+      "dataset": "cifar100",
+      "architecture": "efficientnet_b0",
+      "seed": 42,
+      "epoch_budget": 1,
+      "checkpoint": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\best_fp32.pt",
+        "sha256": "0b540aed1fe313d95ad6dc146d41f05fbe10a66dec08254f9b0b89bc19497668"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\run_summary.json",
+        "sha256": "eb89b50520e0b187d3fe1684249fb4040a0780f7631e917b14c3bd23778d42d4"
+      }
+    },
+    {
+      "run_id": "E6-cifar100-efficientnet_b0-s42-ep3",
+      "pair_id": "cifar100-efficientnet_b0-s42",
+      "dataset": "cifar100",
+      "architecture": "efficientnet_b0",
+      "seed": 42,
+      "epoch_budget": 3,
+      "checkpoint": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\best_fp32.pt",
+        "sha256": "0b540aed1fe313d95ad6dc146d41f05fbe10a66dec08254f9b0b89bc19497668"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\run_summary.json",
+        "sha256": "eb89b50520e0b187d3fe1684249fb4040a0780f7631e917b14c3bd23778d42d4"
+      }
+    },
+    {
+      "run_id": "E6-cifar100-efficientnet_b0-s42-ep5",
+      "pair_id": "cifar100-efficientnet_b0-s42",
+      "dataset": "cifar100",
+      "architecture": "efficientnet_b0",
+      "seed": 42,
+      "epoch_budget": 5,
+      "checkpoint": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\best_fp32.pt",
+        "sha256": "0b540aed1fe313d95ad6dc146d41f05fbe10a66dec08254f9b0b89bc19497668"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\run_summary.json",
+        "sha256": "eb89b50520e0b187d3fe1684249fb4040a0780f7631e917b14c3bd23778d42d4"
+      }
+    },
+    {
+      "run_id": "E6-cifar100-efficientnet_b0-s42-ep10",
+      "pair_id": "cifar100-efficientnet_b0-s42",
+      "dataset": "cifar100",
+      "architecture": "efficientnet_b0",
+      "seed": 42,
+      "epoch_budget": 10,
+      "checkpoint": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\best_fp32.pt",
+        "sha256": "0b540aed1fe313d95ad6dc146d41f05fbe10a66dec08254f9b0b89bc19497668"
+      },
+      "e2_summary": {
+        "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\run_summary.json",
+        "sha256": "eb89b50520e0b187d3fe1684249fb4040a0780f7631e917b14c3bd23778d42d4"
+      }
+    }
+  ],
+  "software": {
+    "python": "3.11.17",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "numpy": "2.0.1",
+    "onnx": "1.22.0",
+    "onnxruntime": "1.30.0"
+  },
+  "inputs": [
+    {
+      "path": "results\\e3\\selected_settings.json",
+      "sha256": "83af45a796c1e2e5727a498c92b79d9a72a2431f90549eff678c3c6ddf397b67"
+    },
+    {
+      "path": "results\\e3\\completion_manifest.json",
+      "sha256": "8507d2fefd7e67b36cb32f2cd7a04f2978466379c46eafa6f679212614291ada"
+    },
+    {
+      "path": "results\\e3\\audits\\data_manifest.json",
+      "sha256": "d88a12d9e4dc13833c6d375b398148bb77c5e299cf6b83978eb3cbfe5cc63906"
+    },
+    {
+      "path": "results\\e5\\completion_manifest.json",
+      "sha256": "b2c5b07ff49d0023cd25fc5dfc2f7596b3b6bc25257a4bafd5de84bb02284e86"
+    },
+    {
+      "path": "results\\e5\\protocol.json",
+      "sha256": "addf1f622b6a99d84bad8a1474c3c829d2f32f5640e5e0186163fe85295cd4c5"
+    },
+    {
+      "path": "results\\e5\\summary.md",
+      "sha256": "088eadfcf699805a89bf71aec81c7237c032b717fd24df1ed13df3a4684dd377"
+    },
+    {
+      "path": "results\\e5\\records\\e5_summary.csv",
+      "sha256": "fd948fcbc1ecb2346fc19c87fbee859ace8ba9617ae2ce232bfd995595c62e8f"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e6_qat.py",
+      "sha256": "37171ba0fd9f998ff48d21b69be0a4ad4398bd4aaa82a0075fc02ca5db372c8d"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e3_pilot.py",
+      "sha256": "0887ec45300a52a2f25b88417fb4f1ba128b74d7994eb0d0014776360971776b"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e3_review.py",
+      "sha256": "0db9f48022eddd543e0d4f139e6d59d30d617d87926a35e7f0e2a0f943a2ccb5"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\models.py",
+      "sha256": "2e5ab28cd931a301246a28b560b65a21e1a50903b6b69603b9493411a6f3636b"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\training.py",
+      "sha256": "8892a90ac8914fce89309b5dc75374b00b1fd191a23bfc81ff2e814eadd2b8fc"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\baseline_data.py",
+      "sha256": "7d470086a122fbc1ddd0f73279164ae5a7897f281f30529af0d91e131e9200ed"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\data.py",
+      "sha256": "c0134615a1a39624442dc03ddd17e1aa6368a8d47f916e11a05f0f8f2cd22df5"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\evaluation.py",
+      "sha256": "bb4ff4c541718ad39b3d5c2a8324f9d3d045649867fbdcec4f763251372f905a"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\onnx_utils.py",
+      "sha256": "97eb6b5799914a9921c1fd21203fc158cd9924b926ae8b2119a0f6462339380d"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\e6_main_qat.py",
+      "sha256": "f2c31b4f33522b59c54b246c4ecb62358d15929f76ecddb375ab4d918782be67"
+    }
+  ],
+  "data_files": [
+    {
+      "path": "data\\cifar-10-batches-py\\data_batch_1",
+      "sha256": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd"
+    },
+    {
+      "path": "data\\cifar-10-batches-py\\data_batch_2",
+      "sha256": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8"
+    },
+    {
+      "path": "data\\cifar-10-batches-py\\data_batch_3",
+      "sha256": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9"
+    },
+    {
+      "path": "data\\cifar-10-batches-py\\data_batch_4",
+      "sha256": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b"
+    },
+    {
+      "path": "data\\cifar-10-batches-py\\data_batch_5",
+      "sha256": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+    },
+    {
+      "path": "data\\cifar-10-batches-py\\test_batch",
+      "sha256": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831"
+    },
+    {
+      "path": "data\\cifar-100-python\\train",
+      "sha256": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b"
+    },
+    {
+      "path": "data\\cifar-100-python\\test",
+      "sha256": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864"
+    }
+  ],
+  "signature": "4b86692082002a2a846f7fa00761c95c2960d226cfb48b914d782e98f2c26322",
+  "registered_at": "2026-11-07T16:52:14.727851+05:00",
+  "source_e3_dir": "results\\e3",
+  "source_e5_dir": "results\\e5",
+  "data_root": "data",
+  "counts": {
+    "pairs": 2,
+    "budgets_per_pair": 4,
+    "total_runs": 8
+  },
+  "execution": {
+    "device": "cuda",
+    "workers": 1,
+    "worker_cap_gib": 5.0,
+    "system_reserve_gib": 5.0,
+    "minimum_free_memory_before_start_gib": 10.0,
+    "minimum_free_gpu_memory_before_start_gib": 4.0,
+    "process_priority": "below normal",
+    "reason": "Match E3 QAT resource safeguards; enforce a hard 5 GiB process cap, 10 GiB initial RAM headroom, 5 GiB RAM reserve and one worker."
+  }
+}

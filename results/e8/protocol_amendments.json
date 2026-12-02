@@ -1,0 +1,50 @@
+[
+  {
+    "recorded_at": "2026-11-19T17:33:36.756021+05:00",
+    "reason": "Fixed stable topological ordering of converter-added FP16 input casts after the first attempt failed ONNX validation; E2 checkpoints, conversion settings, splits and metrics scope are unchanged.",
+    "previous_signature": "96cf588f8c679253451dde660795df04949b2068264debf44b64363b910f3cc8",
+    "current_signature": "e47d53c9d0600ee6f4f84e21a3ab3e72ce791e5054b85b1141784502e6cad1b4",
+    "previous_runner_sha256": "fb40fc159c17a00c5422a8457082ef7e025c8f20a1e9661c223724856907d6d4",
+    "current_runner_sha256": "458cb823bdc0d2c949d61c70e07f447ae92412853a1312baaf50758c9865f648"
+  },
+  {
+    "recorded_at": "2026-11-19T17:34:51.734839+05:00",
+    "reason": "Fixed stable topological ordering of converter-added FP16 input casts after the first attempt failed ONNX validation; E2 checkpoints, conversion settings, splits and metrics scope are unchanged.",
+    "previous_signature": "96cf588f8c679253451dde660795df04949b2068264debf44b64363b910f3cc8",
+    "current_signature": "515015f92a6c7aac597cb369cca402c27249e8c02de200593b8175e007a13fb7",
+    "previous_runner_sha256": "fb40fc159c17a00c5422a8457082ef7e025c8f20a1e9661c223724856907d6d4",
+    "current_runner_sha256": "4d61ff079c3ae51d8572e9a86cf2eff92f41afcbc16fe449962c2ff0cfbda7e9"
+  },
+  {
+    "recorded_at": "2026-11-19T17:39:39.803808+05:00",
+    "reason": "Fixed stable ordering of converter-added FP16 input casts and added a CUDA provider load preflight after initial attempts failed before inference; E2 checkpoints, conversion settings, splits and metrics scope are unchanged.",
+    "previous_signature": "515015f92a6c7aac597cb369cca402c27249e8c02de200593b8175e007a13fb7",
+    "current_signature": "f422facd6520aa3b2af8ec2518a1760a36f3c69ada31f341b100a81c6231c9da",
+    "previous_runner_sha256": "4d61ff079c3ae51d8572e9a86cf2eff92f41afcbc16fe449962c2ff0cfbda7e9",
+    "current_runner_sha256": "0707cba3c8f00d513126d5163a9860bd3490b5aec318fae8c68910bbe401a77b"
+  },
+  {
+    "recorded_at": "2026-11-25T18:08:25.731856+05:00",
+    "reason": "Fixed stable ordering of converter-added FP16 input casts and added a CUDA provider preflight using the actual E8 FP16 graph after initial attempts failed before inference; E2 checkpoints, conversion settings, splits and metrics scope are unchanged.",
+    "previous_signature": "f422facd6520aa3b2af8ec2518a1760a36f3c69ada31f341b100a81c6231c9da",
+    "current_signature": "c862f61406ef7feeb16064ea1169aefad7f34008125adcd2200645ba4920f80b",
+    "previous_runner_sha256": "0707cba3c8f00d513126d5163a9860bd3490b5aec318fae8c68910bbe401a77b",
+    "current_runner_sha256": "3c858cfab8a08410cf959ebbe6bc0de2b2c373a2486a497550c26367201a821a"
+  },
+  {
+    "recorded_at": "2026-11-25T20:02:00.222634+05:00",
+    "reason": "Fixed stable ordering of converter-added FP16 input casts and isolated ONNX Runtime CUDA evaluation from PyTorch's incompatible CUDA DLLs in separate processes; E2 checkpoints, conversion settings, splits and metrics scope are unchanged.",
+    "previous_signature": "c862f61406ef7feeb16064ea1169aefad7f34008125adcd2200645ba4920f80b",
+    "current_signature": "231c5440170e16f6734484f0aa4811cf189f1f97f31aa9aa341160dd9400e418",
+    "previous_runner_sha256": "3c858cfab8a08410cf959ebbe6bc0de2b2c373a2486a497550c26367201a821a",
+    "current_runner_sha256": "de4771e82252b4ebe36583a870eadcb56e45c13db2889ec1fdc1d3cd4c52ad02"
+  },
+  {
+    "recorded_at": "2026-11-25T20:10:49.303095+05:00",
+    "reason": "Fixed stable ordering of converter-added FP16 input casts, isolated ONNX Runtime CUDA evaluation from PyTorch's incompatible CUDA DLLs, and replaced worker-side torch preprocessing with the same bilinear resize/normalization in NumPy; checkpoints, splits and metrics scope are unchanged.",
+    "previous_signature": "231c5440170e16f6734484f0aa4811cf189f1f97f31aa9aa341160dd9400e418",
+    "current_signature": "ad0b54746291616d88f7432f98524d210b1e95a42334b6ef7f907a417661313a",
+    "previous_runner_sha256": "de4771e82252b4ebe36583a870eadcb56e45c13db2889ec1fdc1d3cd4c52ad02",
+    "current_runner_sha256": "db3c37b28570dbd758e078d91eabcf84b0dfacfb2cb450109679e775f8f0f1d8"
+  }
+]

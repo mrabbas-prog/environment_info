@@ -79,3 +79,88 @@ def make_qat_model(fp32_model, resolution):
         model, qconfig,
         example_inputs=(torch.randn(2, 3, resolution, resolution),),
     )
+
+
+def prepare_qat_eval_model(qat_model):
+    """Make a deterministic evaluation copy of an FX QAT training graph."""
+    import copy
+    import torch
+    from torchvision.ops import stochastic_depth
+
+    model = copy.deepcopy(qat_model).cpu().eval()
+    model.apply(torch.ao.quantization.disable_observer)
+    for node in model.graph.nodes:
+        if node.op == "call_function" and node.target is stochastic_depth:
+            args = list(node.args)
+            if len(args) >= 4:
+                args[3] = False
+                node.args = tuple(args)
+            else:
+                node.kwargs = dict(node.kwargs, training=False)
+    model.recompile()
+    return model
+
+
+def make_qat_inference_model(qat_model):
+    """Fold QAT batch norms and export learned quantizers as ONNX QDQ.
+
+    Work on a copy so the trained fake-quant checkpoint remains unchanged.
+    Reference conversion folds batch norms; ONNX-compatible weight fake-quant
+    operators preserve learned per-channel scales without recalibration.
+    """
+    import torch
+    import torch.nn.functional as F
+    from torch.ao.nn.quantized.reference.modules.utils import ReferenceQuantizedModule
+    from torch.ao.quantization.quantize_fx import convert_to_reference_fx
+
+    model = convert_to_reference_fx(prepare_qat_eval_model(qat_model))
+
+    class ExportWeightQDQ(torch.nn.Module):
+        def __init__(self, reference):
+            super().__init__()
+            if reference.weight_dtype != torch.qint8:
+                raise ValueError("QAT inference export requires signed INT8 weights.")
+            self.weight = reference.weight
+            self.bias = reference.bias
+            self.register_buffer("scale", reference.weight_scale)
+            self.register_buffer("zero_point", reference.weight_zero_point.to(torch.int32))
+            self.axis = reference.weight_axis_int
+            self.qscheme = reference.weight_qscheme
+            self.is_conv = isinstance(reference, torch.nn.Conv2d)
+            if self.is_conv:
+                if reference.padding_mode != "zeros":
+                    raise ValueError("Only zero-padded Conv2d export is supported.")
+                self.stride = reference.stride
+                self.padding = reference.padding
+                self.dilation = reference.dilation
+                self.groups = reference.groups
+
+        def forward(self, inputs):
+            if self.qscheme == torch.per_channel_affine:
+                weight = torch.fake_quantize_per_channel_affine(
+                    self.weight, self.scale, self.zero_point,
+                    self.axis, -128, 127,
+                )
+            elif self.qscheme == torch.per_tensor_affine:
+                weight = torch.fake_quantize_per_tensor_affine(
+                    self.weight, float(self.scale),
+                    int(self.zero_point), -128, 127,
+                )
+            else:
+                raise ValueError(f"Unsupported weight qscheme: {self.qscheme}")
+            if self.is_conv:
+                return F.conv2d(inputs, weight, self.bias, self.stride,
+                                self.padding, self.dilation, self.groups)
+            return F.linear(inputs, weight, self.bias)
+
+    def replace_weights(parent):
+        for name, child in list(parent.named_children()):
+            if isinstance(child, ReferenceQuantizedModule):
+                if not isinstance(child, (torch.nn.Conv2d, torch.nn.Linear)):
+                    raise ValueError(f"Unsupported reference module: {type(child)}")
+                setattr(parent, name, ExportWeightQDQ(child))
+            else:
+                replace_weights(child)
+
+    replace_weights(model)
+    return model.eval()

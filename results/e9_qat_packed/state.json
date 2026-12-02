@@ -1,0 +1,8 @@
+{
+  "experiment": "E9-QAT-packed-supplement",
+  "status": "complete",
+  "planned_sessions": 240,
+  "completed_sessions": 240,
+  "protocol_signature": "a220ae6ee8f371ffd19b8ef6fe1cda364c0b2f7071a5968c585c9321442fb5f8",
+  "updated_at": "2026-12-02T14:56:15.578259+05:00"
+}

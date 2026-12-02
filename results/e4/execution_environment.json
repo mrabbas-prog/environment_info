@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-11-05T15:02:43.593917+05:00",
+  "issue": "Managed Windows execution token cannot access Python 3.11 mode-0700 temporary folders created by ONNX Runtime.",
+  "resolution": "E4 launcher assigns an E4-local temporary directory and uses inherited ACLs only for requested mode-0700 directories within that temporary root.",
+  "launcher": {
+    "path": "e4_main_ptq.py",
+    "sha256": "1f6824ab281a4bf7f329b0b3a39fc7cfa931afdcb86570224e10f4fbda87407b"
+  },
+  "scientific_protocol_unchanged": true,
+  "no_validation_or_test_evaluations_completed_before_correction": true,
+  "affected_attempts_retained": "records/attempts.jsonl and per-run worker.log/history/",
+  "restart": "e4_main_ptq.py --retry-failed"
+}

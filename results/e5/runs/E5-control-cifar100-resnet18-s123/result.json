@@ -1,0 +1,71 @@
+{
+  "experiment": "E5",
+  "run_id": "E5-control-cifar100-resnet18-s123",
+  "pair_id": "cifar100-resnet18-s123",
+  "condition": "control",
+  "dataset": "cifar100",
+  "architecture": "resnet18",
+  "seed": 123,
+  "signature": "eae138408a2b7ade217b5ef65d3f8cb20e68b9505ca8525763712662ee8f919d",
+  "status": "CONTROL",
+  "completed_at": "2026-11-07T04:44:04.556112+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar100\\resnet18\\seed_123\\best_fp32.pt",
+    "sha256": "12129d09edbb546180faa494e3e0ac73b35c3ef640376e42ea0c9878e7ec947b"
+  },
+  "training": {
+    "training_time_sec": 102.55185229999188,
+    "train_loss": 0.13621337057948113,
+    "train_accuracy": 0.9749555555555556,
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "validation": {
+    "accuracy": 0.8188,
+    "macro_f1": 0.8179894746364841,
+    "examples": 5000,
+    "predictions": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\validation_predictions.npz"
+  },
+  "test": {
+    "accuracy": 0.8221,
+    "macro_f1": 0.82122084742358,
+    "examples": 10000
+  },
+  "conversion": {
+    "quantized_kernels": 0,
+    "fp32_kernels": null,
+    "kernel_coverage": null,
+    "qdq_nodes": null,
+    "qdq_quantized_nodes": null,
+    "qdq_coverage": null
+  },
+  "e2_validation_accuracy": 0.8232,
+  "e2_test_accuracy": 0.8252,
+  "validation_accuracy_loss_pp": 0.44000000000000705,
+  "test_accuracy_delta_vs_e2_pp": -0.30999999999999917,
+  "qat_vs_control_validation_delta_pp": null,
+  "qat_vs_control_test_delta_pp": null,
+  "artifact": {
+    "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\continued_fp32.onnx",
+    "sha256": "09e63653103f0cacb52f4334d2a29bc0e45a432873fc5f0b42f8e98385334289"
+  },
+  "outputs": [
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\continued_fp32.onnx",
+      "sha256": "09e63653103f0cacb52f4334d2a29bc0e45a432873fc5f0b42f8e98385334289"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\control_checkpoint.pt",
+      "sha256": "4192f9ca50aa75286e5bb1b2b0c50163e8bddb9b5a27f3353fd56ccbeff6970c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\validation_predictions.npz",
+      "sha256": "5fc619438e051c2891224db93bc3463ac83df768facf0b72501c8dc0ef8cf2a8"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\test_predictions.npz",
+      "sha256": "d261b89212ec08d1a70ac33ea326bb07e26d80f5ac874fad6d8cff6d54d07837"
+    }
+  ],
+  "content_sha256": "502b7059296f1e28aec2140fe73f9930e6491f63e5be0eb33fa9d1baa762da50"
+}

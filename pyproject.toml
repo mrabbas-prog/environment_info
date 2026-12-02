@@ -5,12 +5,38 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "quantization-benchmark"
 version = "0.1.0"
-description = "Reproducible PTQ versus QAT CIFAR benchmark experiments"
-requires-python = ">=3.10"
+description = "Reproducible CIFAR experiments comparing FP32, PTQ, QAT, and FP16 inference"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.5.1",
+    "torchvision==0.20.1",
+    "numpy==2.0.1",
+    "onnx==1.22.0",
+    "onnxruntime==1.30.0",
+    "psutil==7.2.2",
+    "scipy==1.17.1",
+    "openpyxl==3.1.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
 
 [project.scripts]
 quantbench-e1 = "quantbench.compat_gate:main"
 quantbench-e2 = "quantbench.train_baselines:main"
+quantbench-e3 = "quantbench.e3_pilot:main"
+quantbench-e3-finalize = "quantbench.e3_review:main"
+quantbench-e4 = "quantbench.e4_ptq:main"
+quantbench-e5 = "quantbench.e5_qat:main"
+quantbench-e6 = "quantbench.e6_qat:main"
+quantbench-e7a = "quantbench.e7a_ptq:main"
+quantbench-e7b = "quantbench.e7b_ptq:main"
+quantbench-e8 = "quantbench.e8_fp16:main"
+quantbench-e9-0 = "quantbench.e9_protocol:main"
+quantbench-e9 = "quantbench.e9_benchmark:main"
+quantbench-e9-qat-packed = "quantbench.e9_qat_packed:main"
+quantbench-e9-qat-packed-report = "quantbench.e9_qat_packed_report:main"
+quantbench-e10 = "quantbench.e10_analysis:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

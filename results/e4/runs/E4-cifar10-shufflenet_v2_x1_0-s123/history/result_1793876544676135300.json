@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar10-shufflenet_v2_x1_0-s123",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 123,
+  "signature": "9f7bbf8d0259dab0405110a7ea79e6307a558c15ae7756ff0b764ecb29f719c8",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T15:00:47.415718+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\ort.quant.lliuza0l'",
+  "content_sha256": "703e7cd24171062c9c408bb24d799237557bb182abdd6d7e96310a56fdaa9353"
+}

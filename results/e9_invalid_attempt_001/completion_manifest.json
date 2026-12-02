@@ -1,0 +1,20 @@
+{
+  "experiment": "E9-0",
+  "status": "complete",
+  "completed_at": "2026-11-25T21:37:31.778642+05:00",
+  "protocol_signature": "c4e048404dd3f6f9a17d5c9cf6b6c6a9552c4582f8a25c2264133dea4d8a0fd7",
+  "files": [
+    {
+      "path": "results/e9/protocol.json",
+      "sha256": "818c7f6436a6c34990500b922a4e17ba9d204b9d73d0f79b26efb477f9103f18"
+    },
+    {
+      "path": "results/e9/records/e9_0_smoke.csv",
+      "sha256": "c215cffb041810b182d03381ac4ff16aaea0f23e00e49e4684e91665a0fd4004"
+    },
+    {
+      "path": "results/e9/state.json",
+      "sha256": "73b65e3a8dc165b594cb1d4024257082abbff7711010849aab5bbdc2a380bde8"
+    }
+  ]
+}

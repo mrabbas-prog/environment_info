@@ -1,0 +1,117 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar10-shufflenet_v2_x1_0-s2026",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 2026,
+  "signature": "a984330568d8199156cf184727cfcefbd6f32f1996e61f5984b982c12e83b47e",
+  "completed_at": "2026-11-05T16:08:41.350946+05:00",
+  "status": "PASS",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\shufflenet_v2_x1_0\\seed_2026\\best_fp32.pt",
+    "sha256": "a3a335b12cd2baedd6a82e0c3d7ad408280c694f68a24ee70e3a41f59285da41"
+  },
+  "config": {
+    "calibration_method": "MinMax",
+    "calibration_size": 128,
+    "weight_granularity": "per-channel",
+    "activation_type": "u8",
+    "reduce_range": true,
+    "calibration_seed": 2218,
+    "resolution": 224,
+    "opset": 17,
+    "batch_size": 4,
+    "calibration_batch_size": 8,
+    "split_seed": 42,
+    "max_validation_loss_pp": 2.0,
+    "min_quantized_kernel_coverage": 0.9
+  },
+  "conversion": {
+    "signature": "a984330568d8199156cf184727cfcefbd6f32f1996e61f5984b982c12e83b47e",
+    "fp32_path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\fp32.onnx",
+    "ptq_path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\int8_ptq.onnx",
+    "files": [
+      {
+        "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\fp32.onnx",
+        "sha256": "93780529918412e7a982ab10dafa74f906a463588b3fd156ee5772ad3bd6f1c0"
+      },
+      {
+        "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\int8_ptq.onnx",
+        "sha256": "0f707cc5d39a92b3c28bf8872e210f14fadd3935ad89cf069960f795b1936b86"
+      }
+    ],
+    "export_time_sec": 1.0310192999895662,
+    "ptq_conversion_time_sec": 4.062228800001321,
+    "calibration_time_sec": 1.1571657999884337,
+    "calibration_passes": 1,
+    "ort_quantized_kernels": 57,
+    "ort_fp32_kernels": 0,
+    "ort_quantized_kernel_coverage": 1.0,
+    "qdq_coverage": 1.0,
+    "fp32_onnx_bytes": 5150227,
+    "ptq_onnx_bytes": 1643674,
+    "notes": []
+  },
+  "validation": {
+    "signature": "a984330568d8199156cf184727cfcefbd6f32f1996e61f5984b982c12e83b47e",
+    "predictions": {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\validation_predictions.npz",
+      "sha256": "5472c5da8b6ca491929bfa1d056dc7b17ecde2152206928832e1f481bda3e429"
+    },
+    "examples": 5000,
+    "elapsed_sec": 58.746031999995466,
+    "fp32_accuracy": 0.9452,
+    "ptq_accuracy": 0.9372,
+    "fp32_macro_f1": 0.9451506815155772,
+    "ptq_macro_f1": 0.9372770892893199
+  },
+  "test": {
+    "signature": "a984330568d8199156cf184727cfcefbd6f32f1996e61f5984b982c12e83b47e",
+    "predictions": {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\test_predictions.npz",
+      "sha256": "a2506b164ff0325e14e8bce0074689f5127c08898a1af5343a85b9b44efd790a"
+    },
+    "examples": 10000,
+    "elapsed_sec": 117.99108819999674,
+    "fp32_accuracy": 0.9382,
+    "ptq_accuracy": 0.9284,
+    "fp32_macro_f1": 0.9381604057663087,
+    "ptq_macro_f1": 0.9286193823869426
+  },
+  "e2_validation_accuracy": 0.9452,
+  "e2_test_accuracy": 0.9383,
+  "validation_accuracy_loss_pp": 0.8000000000000007,
+  "test_accuracy_delta_vs_e2_pp": -0.990000000000002,
+  "paired_ort_test_accuracy_delta_pp": -0.9800000000000031,
+  "outputs": [
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\fp32.onnx",
+      "sha256": "93780529918412e7a982ab10dafa74f906a463588b3fd156ee5772ad3bd6f1c0"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\int8_ptq.onnx",
+      "sha256": "0f707cc5d39a92b3c28bf8872e210f14fadd3935ad89cf069960f795b1936b86"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\validation_predictions.npz",
+      "sha256": "5472c5da8b6ca491929bfa1d056dc7b17ecde2152206928832e1f481bda3e429"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\test_predictions.npz",
+      "sha256": "a2506b164ff0325e14e8bce0074689f5127c08898a1af5343a85b9b44efd790a"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\conversion.json",
+      "sha256": "a90fdf9ded4da4582e8eee4fbb97b547d9f6dc7ef5e361ef02ce7313ef310337"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\validation_complete.json",
+      "sha256": "f9e0da3d571554cba5a11163c225deb9dcd814b4c1a9d90b01831b2178d389e5"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-shufflenet_v2_x1_0-s2026\\test_complete.json",
+      "sha256": "23e5db72fbc91758bd69fd916ab56ec74bb512f3c8a6274bc3ee308251990d49"
+    }
+  ],
+  "content_sha256": "c05ce6cfabadbc7b791b936ca6f8cb756dab865bd2a49420959132755b7e93ce"
+}

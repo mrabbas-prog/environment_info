@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "signature": "ba705e841febc16b33d4e768a51888ef6da2e252425e9571acbb794cd28b38be",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:36:16.339057+05:00",
+  "error": "RuntimeError: CUDAExecutionProvider unavailable for E8-cifar10-resnet18-s42: ['CPUExecutionProvider']",
+  "content_sha256": "f16cec95a2f9fd3dee2a3902932b5cd98ee66c551141cf7eb306c7f379b4a1a7"
+}

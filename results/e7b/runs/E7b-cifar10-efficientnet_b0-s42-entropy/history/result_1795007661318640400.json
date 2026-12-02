@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-efficientnet_b0-s42-entropy",
+  "pair_id": "cifar10-efficientnet_b0-s42",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "5a859b51317d57b7035ab5d0e900eb06856c43a4405825ebb276421e743081cd",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T15:40:55.646600+05:00",
+  "error": "RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Conv node. Name:'/features/features.3/features.3.0/block/block.1/block.1.0/Conv' Status Message: bad allocation",
+  "content_sha256": "119e612c564bd9bcd54bab85e03cb40f1db1f2dce40a0266a90c444214d36781"
+}

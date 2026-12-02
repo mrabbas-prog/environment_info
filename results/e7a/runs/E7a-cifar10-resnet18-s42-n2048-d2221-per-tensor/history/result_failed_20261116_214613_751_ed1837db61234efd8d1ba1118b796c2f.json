@@ -1,0 +1,16 @@
+{
+  "experiment": "E7a",
+  "run_id": "E7a-cifar10-resnet18-s42-n2048-d2221-per-tensor",
+  "pair_id": "cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_size": 2048,
+  "draw_seed": 2221,
+  "weight_granularity": "per-tensor",
+  "signature": "c21442682380ecdcd547774513a1f029ad4a72ba63358085e6fa7722e10bffae",
+  "status": "FAIL",
+  "completed_at": "2026-11-16T17:35:59.904034+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'results\\\\e7a\\\\runs\\\\E7a-cifar10-resnet18-s42-n2048-d2221-per-tensor\\\\state.json.tmp' -> 'results\\\\e7a\\\\runs\\\\E7a-cifar10-resnet18-s42-n2048-d2221-per-tensor\\\\state.json'",
+  "content_sha256": "ddaa908b7826f4b0ae1bfbb67abb1315ee29fefc74a931fd5cf9384af979f91d"
+}

@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar100-shufflenet_v2_x1_0-s2026",
+  "dataset": "cifar100",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 2026,
+  "signature": "ba396be7551972cb412e62abc1f2b7ce0a1217a70f955a41f1359d5aa4cc8d8a",
+  "status": "FAIL",
+  "completed_at": "2026-11-25T20:03:56.979472+05:00",
+  "error": "CalledProcessError: Command '['C:\\\\Users\\\\ASUS\\\\anaconda3\\\\envs\\\\quantenv\\\\python.exe', 'D:\\\\Bilal Ahmad\\\\environment_info\\\\e8_main_fp16.py', '--worker-eval-run-id', 'E8-cifar100-shufflenet_v2_x1_0-s2026', '--out-dir', 'results/e8', '--data-root', 'data']' returned non-zero exit status 1.",
+  "content_sha256": "357cf1345c0fbd9624d60e04aeac8bab43e20b95aa72ea66f39a53b130f6f271"
+}

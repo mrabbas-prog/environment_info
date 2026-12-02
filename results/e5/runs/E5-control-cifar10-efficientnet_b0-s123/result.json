@@ -1,0 +1,71 @@
+{
+  "experiment": "E5",
+  "run_id": "E5-control-cifar10-efficientnet_b0-s123",
+  "pair_id": "cifar10-efficientnet_b0-s123",
+  "condition": "control",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 123,
+  "signature": "a629013e13c96196edeb7ad6f862010e8403ee8b3bc9beb5bcbbd0bed03acf25",
+  "status": "CONTROL",
+  "completed_at": "2026-11-07T01:12:38.562790+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\efficientnet_b0\\seed_123\\best_fp32.pt",
+    "sha256": "606fdf9708e519f1384e54bd7ad12c05235268c916d5746df2044b9dc05a8825"
+  },
+  "training": {
+    "training_time_sec": 158.3579602999962,
+    "train_loss": 0.1227057814635026,
+    "train_accuracy": 0.9581111111111111,
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "validation": {
+    "accuracy": 0.9688,
+    "macro_f1": 0.968753849373052,
+    "examples": 5000,
+    "predictions": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\validation_predictions.npz"
+  },
+  "test": {
+    "accuracy": 0.9656,
+    "macro_f1": 0.9654995829149227,
+    "examples": 10000
+  },
+  "conversion": {
+    "quantized_kernels": 0,
+    "fp32_kernels": null,
+    "kernel_coverage": null,
+    "qdq_nodes": null,
+    "qdq_quantized_nodes": null,
+    "qdq_coverage": null
+  },
+  "e2_validation_accuracy": 0.9728,
+  "e2_test_accuracy": 0.9683,
+  "validation_accuracy_loss_pp": 0.40000000000000036,
+  "test_accuracy_delta_vs_e2_pp": -0.27000000000000357,
+  "qat_vs_control_validation_delta_pp": null,
+  "qat_vs_control_test_delta_pp": null,
+  "artifact": {
+    "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\continued_fp32.onnx",
+    "sha256": "38714f78f311174aeffd474a3de528b9a8c97ad6880718c390156c359a38c53e"
+  },
+  "outputs": [
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\continued_fp32.onnx",
+      "sha256": "38714f78f311174aeffd474a3de528b9a8c97ad6880718c390156c359a38c53e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\control_checkpoint.pt",
+      "sha256": "3894a2e7e8dafd8ac16aa0e7fbc61968848f9353413044191ea0b6e9c338ade2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\validation_predictions.npz",
+      "sha256": "c8dcb0aad4bf937f1639f01838d146136ee2d1e98c080cae9b0821a18a44be45"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\test_predictions.npz",
+      "sha256": "e11805e40ee952b33a055400ad9b2ad942af200df09643e8d70f23d2261412b3"
+    }
+  ],
+  "content_sha256": "5586b55df51c730e714f0461570bab10baa0653a6b6f09461d4ae20c39196563"
+}

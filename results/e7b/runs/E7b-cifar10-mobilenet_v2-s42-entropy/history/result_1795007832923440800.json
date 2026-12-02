@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-mobilenet_v2-s42-entropy",
+  "pair_id": "cifar10-mobilenet_v2-s42",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "9fe764185ef75066b598bf56ef042145f4253acfb5dd233ec0fa0ce3128dce51",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:14:08.803048+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "8201532513f6ec7e0fd7a72d9df0579b16f751b0fceb195a58a46701c0f2db13"
+}

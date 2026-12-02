@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar100-mobilenet_v2-s123",
+  "dataset": "cifar100",
+  "architecture": "mobilenet_v2",
+  "seed": 123,
+  "signature": "0e8a020efdc7d2cbad2248c883464e9d23546c6503e6604a5d1e8010036eb4d2",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T15:01:55.208520+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\ort.quant.eaiy1zno'",
+  "content_sha256": "b8222447e54515577a1508e6d555565a43d2edc028f4e3859949c5e9f967fc46"
+}

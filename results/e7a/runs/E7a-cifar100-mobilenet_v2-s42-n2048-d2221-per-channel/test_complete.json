@@ -1,0 +1,13 @@
+{
+  "signature": "a393a9b167655b0ed10107479f3cb027bf8aa2632e893c45937e55b1d5358f44",
+  "predictions": {
+    "path": "results\\e7a\\runs\\E7a-cifar100-mobilenet_v2-s42-n2048-d2221-per-channel\\test_predictions.npz",
+    "sha256": "48728a63b80271a6905d08c7766b9f3a659bc914032a50adb2a0f3808645cfb7"
+  },
+  "examples": 10000,
+  "elapsed_sec": 194.97689640000044,
+  "fp32_accuracy": 0.8166,
+  "ptq_accuracy": 0.7916,
+  "fp32_macro_f1": 0.8169636215664663,
+  "ptq_macro_f1": 0.7929553735459841
+}

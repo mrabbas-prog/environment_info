@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-efficientnet_b0-s42-entropy",
+  "pair_id": "cifar100-efficientnet_b0-s42",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "cf1774193b1187cec328a2b87e9765bfbf61ebcda22fd97abccc687ce6a24764",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T20:22:26.988603+05:00",
+  "error": "RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Sigmoid node. Name:'/features/features.4/features.4.0/block/block.0/block.0.2/Sigmoid' Status Message: bad allocation",
+  "content_sha256": "3e22704c38d4e860f5b9eae8a82cba6cba2bcfbb212bd59f080b457bc47643cf"
+}

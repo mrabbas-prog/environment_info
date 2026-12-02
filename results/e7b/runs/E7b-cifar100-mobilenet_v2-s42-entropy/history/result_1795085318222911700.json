@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-mobilenet_v2-s42-entropy",
+  "pair_id": "cifar100-mobilenet_v2-s42",
+  "dataset": "cifar100",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "9efc5ce4fa85c95ea1f189c28ca89ef0b4a07b9e64bdf2f07eddd1bbf9cec65b",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T14:49:49.501508+05:00",
+  "error": "Fail: [ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running Clip node. Name:'/features/features.3/conv/conv.1/conv.1.2/Clip' Status Message: C:\\Users\\task_179120881530290\\croot\\onnxruntime-split_1791209005681\\work\\onnxruntime\\core\\framework\\bfc_arena.cc:360 onnxruntime::BFCArena::AllocateRawInternal Failed to allocate memory for requested buffer of size 14450688\n",
+  "content_sha256": "1dd8bb6adeff5a03030441f1bda8f800d6c4d306531ef9c4062347e0eddb52f6"
+}

@@ -1,0 +1,30 @@
+{
+  "signature": "65e89b065a23374fef1a0ecb8a77b6046d36a1710c8f85e2e0e4f2fe538a0b53",
+  "fp32_path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\fp32.onnx",
+  "files": [
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\fp32.onnx",
+      "sha256": "a0722cc75af0b8f56c1b7be4b89f8c0bac57815635ff8b64f0805cb6d104233a"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-resnet18-s42-n2048-d2219-per-channel\\int8_ptq.onnx",
+      "sha256": "e7fa91e4128a5b3437f2a6a1204d0bbdb652153ba4164820b41711f61785f17f"
+    }
+  ],
+  "calibration_size": 2048,
+  "draw_seed": 2219,
+  "calibration_indices_sha256": "42af8986d771746ef0531c454169af92db94e86cb7897b0405cd997fa8da0ee1",
+  "weight_granularity": "per-channel",
+  "calibration_time_sec": 33.774222799998824,
+  "calibration_passes": 1,
+  "ptq_conversion_time_sec": 37.48599650000688,
+  "ort_quantized_kernels": 21,
+  "ort_fp32_kernels": 0,
+  "ort_quantized_kernel_coverage": 1.0,
+  "qdq_nodes": 21,
+  "qdq_quantized_nodes": 21,
+  "qdq_coverage": 1.0,
+  "fp32_onnx_bytes": 44717075,
+  "ptq_onnx_bytes": 11299194,
+  "notes": []
+}

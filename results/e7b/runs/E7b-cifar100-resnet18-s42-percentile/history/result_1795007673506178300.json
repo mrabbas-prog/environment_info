@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-resnet18-s42-percentile",
+  "pair_id": "cifar100-resnet18-s42",
+  "dataset": "cifar100",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "e25a7634477389934b2ae4434e684aed2a4cee6e3f8c2416ac8a2a4713ba1381",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T15:54:21.492314+05:00",
+  "error": "MemoryError: Unable to allocate 98.0 MiB for an array with shape (16, 8, 64, 56, 56) and data type float32",
+  "content_sha256": "84c3fd9aafb2a7d5996c68f8274797e6fc3984d6c56bed0b6af9fac34e38592f"
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-shufflenet_v2_x1_0-s42-entropy",
+  "pair_id": "cifar10-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "e3de45319f794f5f75cd1017ca70cf7520796ec4f3eac7b91de49a221ec2c53c",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T19:43:03.968497+05:00",
+  "error": "No result was committed for this registered condition; it will be rerun.",
+  "content_sha256": "e4764591ff685be49f3089f0a9453b19dbe47c695902281b464dfa3386f3b6c5"
+}

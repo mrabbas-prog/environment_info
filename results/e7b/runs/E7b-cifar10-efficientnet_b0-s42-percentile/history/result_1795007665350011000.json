@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-efficientnet_b0-s42-percentile",
+  "pair_id": "cifar10-efficientnet_b0-s42",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "c818ea1ea6e13907f7325d9698c64741e0e86664c1b9a48e46867c6853970f99",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T15:41:02.943467+05:00",
+  "error": "RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Conv node. Name:'/features/features.3/features.3.0/block/block.1/block.1.0/Conv' Status Message: bad allocation",
+  "content_sha256": "8c33515d9ed7c951995ae8dd1666356f0ef7e4a2890cf210eb58f40afe8e21ab"
+}

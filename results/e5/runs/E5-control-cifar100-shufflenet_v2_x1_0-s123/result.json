@@ -1,0 +1,71 @@
+{
+  "experiment": "E5",
+  "run_id": "E5-control-cifar100-shufflenet_v2_x1_0-s123",
+  "pair_id": "cifar100-shufflenet_v2_x1_0-s123",
+  "condition": "control",
+  "dataset": "cifar100",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 123,
+  "signature": "f36fa95e73ac02a8d0e1540f4c8a2214a83899f38a5ffc2de3dd6b70796c7638",
+  "status": "CONTROL",
+  "completed_at": "2026-11-07T09:36:31.154351+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar100\\shufflenet_v2_x1_0\\seed_123\\best_fp32.pt",
+    "sha256": "fdeb7c0fa654d97a4e1fe9a9594a6ffb52dbe6006cb1782b315f65132f651bb6"
+  },
+  "training": {
+    "training_time_sec": 71.12927369997487,
+    "train_loss": 1.7855370367050172,
+    "train_accuracy": 0.5312,
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "validation": {
+    "accuracy": 0.5976,
+    "macro_f1": 0.5799774485646811,
+    "examples": 5000,
+    "predictions": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\validation_predictions.npz"
+  },
+  "test": {
+    "accuracy": 0.5964,
+    "macro_f1": 0.5787148474143715,
+    "examples": 10000
+  },
+  "conversion": {
+    "quantized_kernels": 0,
+    "fp32_kernels": null,
+    "kernel_coverage": null,
+    "qdq_nodes": null,
+    "qdq_quantized_nodes": null,
+    "qdq_coverage": null
+  },
+  "e2_validation_accuracy": 0.6106,
+  "e2_test_accuracy": 0.6099,
+  "validation_accuracy_loss_pp": 1.3000000000000012,
+  "test_accuracy_delta_vs_e2_pp": -1.3499999999999956,
+  "qat_vs_control_validation_delta_pp": null,
+  "qat_vs_control_test_delta_pp": null,
+  "artifact": {
+    "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\continued_fp32.onnx",
+    "sha256": "d5962f1ae7d323143d3c870499d275a55cd4a967c9629db1e543e9f7f53151f0"
+  },
+  "outputs": [
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\continued_fp32.onnx",
+      "sha256": "d5962f1ae7d323143d3c870499d275a55cd4a967c9629db1e543e9f7f53151f0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\control_checkpoint.pt",
+      "sha256": "a766fc03249b9eb69cc31fbb81f70c545e3bb81131a409edade4a3ce9d6efcca"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\validation_predictions.npz",
+      "sha256": "081efafc6d93daba2f54d1bc4f02183999d38deaf88aa4d6830caa32b4104927"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\test_predictions.npz",
+      "sha256": "7eba0c7c1621d0391558f15dc9201f7ac5fc859832316f6db53e2e6331f3ee16"
+    }
+  ],
+  "content_sha256": "d2cf6906969e750b35615a6e60ee5ef6e00734fc4deb5eb92d0c836b26c0c3f1"
+}

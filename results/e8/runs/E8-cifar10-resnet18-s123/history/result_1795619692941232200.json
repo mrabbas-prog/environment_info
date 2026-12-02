@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar10-resnet18-s123",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 123,
+  "signature": "18a3b5a773c63fbffe026cf82313226907d19877f979eaa06ff986b359c0c99f",
+  "status": "FAIL",
+  "completed_at": "2026-11-25T20:03:24.966550+05:00",
+  "error": "CalledProcessError: Command '['C:\\\\Users\\\\ASUS\\\\anaconda3\\\\envs\\\\quantenv\\\\python.exe', 'D:\\\\Bilal Ahmad\\\\environment_info\\\\e8_main_fp16.py', '--worker-eval-run-id', 'E8-cifar10-resnet18-s123', '--out-dir', 'results/e8', '--data-root', 'data']' returned non-zero exit status 1.",
+  "content_sha256": "3023f60f1e0373c8ad6f64b9a6583f32e665368debb6afaf66e452c824aa78bc"
+}

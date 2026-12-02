@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-efficientnet_b0-s42-entropy",
+  "pair_id": "cifar10-efficientnet_b0-s42",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "be49e98ecc87ed633a93e6a43edeec104a5609b373a06dc9e4ecfd6565e42c8b",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T15:55:19.946745+05:00",
+  "error": "Fail: [ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running Mul node. Name:'/features/features.2/features.2.0/block/block.0/block.0.2/Mul' Status Message: C:\\Users\\task_179120881530290\\croot\\onnxruntime-split_1791209005681\\work\\onnxruntime\\core\\framework\\bfc_arena.cc:360 onnxruntime::BFCArena::AllocateRawInternal Failed to allocate memory for requested buffer of size 38535168\n",
+  "content_sha256": "45a68e4e7fc5026f1abcf4036715ac4776c1f02cd0c74926a5731b7019404324"
+}

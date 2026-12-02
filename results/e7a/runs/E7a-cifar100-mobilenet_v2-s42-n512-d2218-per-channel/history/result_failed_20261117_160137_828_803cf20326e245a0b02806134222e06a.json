@@ -1,0 +1,16 @@
+{
+  "experiment": "E7a",
+  "run_id": "E7a-cifar100-mobilenet_v2-s42-n512-d2218-per-channel",
+  "pair_id": "cifar100-mobilenet_v2-s42",
+  "dataset": "cifar100",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "calibration_size": 512,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "dfcb682fe7544f5a52c1e64d5329850adcbc14b7ef6105afe6837e59aaadfc46",
+  "status": "FAIL",
+  "completed_at": "2026-11-17T14:51:27.263895+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'results\\\\e7a\\\\runs\\\\E7a-cifar100-mobilenet_v2-s42-n512-d2218-per-channel\\\\state.json.tmp' -> 'results\\\\e7a\\\\runs\\\\E7a-cifar100-mobilenet_v2-s42-n512-d2218-per-channel\\\\state.json'",
+  "content_sha256": "636365fac56e9a4764c3b50ee835cb05e2b895d109d95d1a6968ad081a9694cf"
+}

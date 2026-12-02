@@ -1,0 +1,71 @@
+{
+  "experiment": "E5",
+  "run_id": "E5-control-cifar10-mobilenet_v2-s123",
+  "pair_id": "cifar10-mobilenet_v2-s123",
+  "condition": "control",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 123,
+  "signature": "9fda81d46f40fdf1458a61fe62f6ca916a9e757185d1e147c5f2e1c8bf8f2509",
+  "status": "CONTROL",
+  "completed_at": "2026-11-06T18:04:21.354679+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\mobilenet_v2\\seed_123\\best_fp32.pt",
+    "sha256": "66b0f021589023f410b2abb3d9ec52bac270324553902acbd542cf795e0eed04"
+  },
+  "training": {
+    "training_time_sec": 119.61737110000104,
+    "train_loss": 0.05390986786548747,
+    "train_accuracy": 0.9812888888888889,
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "validation": {
+    "accuracy": 0.961,
+    "macro_f1": 0.9609123588932992,
+    "examples": 5000,
+    "predictions": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\validation_predictions.npz"
+  },
+  "test": {
+    "accuracy": 0.9595,
+    "macro_f1": 0.9593570276815576,
+    "examples": 10000
+  },
+  "conversion": {
+    "quantized_kernels": 0,
+    "fp32_kernels": null,
+    "kernel_coverage": null,
+    "qdq_nodes": null,
+    "qdq_quantized_nodes": null,
+    "qdq_coverage": null
+  },
+  "e2_validation_accuracy": 0.959,
+  "e2_test_accuracy": 0.9599,
+  "validation_accuracy_loss_pp": 0.0,
+  "test_accuracy_delta_vs_e2_pp": -0.039999999999995595,
+  "qat_vs_control_validation_delta_pp": null,
+  "qat_vs_control_test_delta_pp": null,
+  "artifact": {
+    "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\continued_fp32.onnx",
+    "sha256": "e0ec719dc80982e76ffe35985ef424b8720a1144633b8bc7e602aa4e8ff5b775"
+  },
+  "outputs": [
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\continued_fp32.onnx",
+      "sha256": "e0ec719dc80982e76ffe35985ef424b8720a1144633b8bc7e602aa4e8ff5b775"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\control_checkpoint.pt",
+      "sha256": "90ec464b4dcfa0f55cb3099926d3ea7210bc2ce49aa0a65b7470a113bfd4584a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\validation_predictions.npz",
+      "sha256": "6376e5e46a68008e3e1a70efba270c414e86732cb33c17d9efce42818d295d61"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\test_predictions.npz",
+      "sha256": "b0b7282add036d5d5c9cd6789bb6d16344759a835cb5647a88e0472224fe6314"
+    }
+  ],
+  "content_sha256": "05bbd5eb4cf143c2e18f1b09ce9b69e44a29d132e7c3a27da6bcbd66a3f1524e"
+}

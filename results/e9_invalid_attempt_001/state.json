@@ -1,0 +1,9 @@
+{
+  "status": "e9_0_complete",
+  "candidate_artifacts": 96,
+  "cpu_supported_artifacts": 0,
+  "cpu_unsupported_artifacts": 96,
+  "planned_sessions": 0,
+  "maximum_sessions": 960,
+  "updated_at": "2026-11-25T21:37:31.778642+05:00"
+}

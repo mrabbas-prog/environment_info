@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "analysis_protocol_signature": "1f7def8d8cc62498e113894327ed5fc79d1230223673f896fa93b0ed7625df1a",
+  "started_at": "2026-11-26T20:27:51.592693+05:00",
+  "completed_at": "2026-11-26T20:28:01.220437+05:00",
+  "models": 384,
+  "paired_comparisons": 396,
+  "per_class_rows": 21120,
+  "e7b_valid_conditions": 16,
+  "e7b_exclusions": 8,
+  "e7a_conditions": 240,
+  "pareto_rows": 192,
+  "qat_cost_rows": 32
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-resnet18-s42-percentile",
+  "pair_id": "cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "2260752490a4dc5175e3cdebf3a5626579b46fce834f3c0741e359b6171a3913",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T19:18:52.138028+05:00",
+  "error": "System shutdown interrupted this condition before its result was committed. It will be rerun from the beginning.",
+  "content_sha256": "4a222d9ccff3191e399ab123846ffce92e6b78eeca251cc82e5d3f840a904829"
+}

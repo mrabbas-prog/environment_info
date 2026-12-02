@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-mobilenet_v2-s42-entropy",
+  "pair_id": "cifar100-mobilenet_v2-s42",
+  "dataset": "cifar100",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "506aafde2fb92d0029b6f41f6566bd720528f875b8c7b778ea4152dc29b6c722",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T15:59:24.926565+05:00",
+  "error": "MemoryError: Unable to allocate 4.59 MiB for an array with shape (8, 3, 224, 224) and data type float32",
+  "content_sha256": "832cba1481974be49b1b50062e875a93a6334ac08c5a7ff2101ab9ce0b04b455"
+}

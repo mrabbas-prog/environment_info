@@ -1,0 +1,12 @@
+{
+  "status": "e9_0_complete",
+  "candidate_artifacts": 96,
+  "cpu_supported_artifacts": 96,
+  "cpu_unsupported_artifacts": 0,
+  "planned_sessions": 960,
+  "maximum_sessions": 960,
+  "updated_at": "2026-11-26T17:46:20+05:00",
+  "note": "The timed E9 runner is ready; no timed benchmark sessions have started.",
+  "runner_smoke": "PASS",
+  "timed_e9_sessions": 0
+}

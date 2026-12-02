@@ -1,0 +1,13 @@
+{
+  "signature": "fa96b11d77f0611d9bfb419c2fc71ca1b46d9621abdcce3d20972a60feadaed6",
+  "predictions": {
+    "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-percentile\\test_predictions.npz",
+    "sha256": "0b1e4c12abac2cc2aed8dae207e3b7690b1f9cbcf7314df1f528c87312eae5fd"
+  },
+  "examples": 10000,
+  "elapsed_sec": 503.91847789999974,
+  "fp32_accuracy": 0.8247,
+  "ptq_accuracy": 0.825,
+  "fp32_macro_f1": 0.8249628771830664,
+  "ptq_macro_f1": 0.8255529409746097
+}

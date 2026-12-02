@@ -1,0 +1,8 @@
+{
+  "process_id": 17368,
+  "exit_code": 1,
+  "peak_process_memory_bytes": 9639366656,
+  "worker_cap_bytes": 9663676416,
+  "system_reserve_bytes": 2147483648,
+  "completed_at": "2026-11-19T15:56:52.715466+05:00"
+}

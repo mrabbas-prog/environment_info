@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar100-shufflenet_v2_x1_0-s123",
+  "dataset": "cifar100",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 123,
+  "signature": "051d363eb8b0d949f2706d45935f6ee1ef14df7445f5f004283c00e617606beb",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:36:49.391370+05:00",
+  "error": "RuntimeError: CUDAExecutionProvider unavailable for E8-cifar100-shufflenet_v2_x1_0-s123: ['CPUExecutionProvider']",
+  "content_sha256": "f64170ec517f62e6a215ddd911630760dbd86989ea19d4df6dce93b7b17895e7"
+}

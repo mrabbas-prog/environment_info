@@ -1,0 +1,174 @@
+{
+  "experiment": "E6",
+  "run_id": "E6-cifar10-resnet18-s42-ep10",
+  "pair_id": "cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "epoch_budget": 10,
+  "signature": "a328a9ded13287f0ac88dbf6c1049df7a526a9fa7878cf4944cf15f6d55bdb3a",
+  "status": "PASS",
+  "completed_at": "2026-11-07T19:31:02.867161+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+    "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+  },
+  "training": {
+    "training_time_sec": 3092.7604441999574,
+    "selection_export_and_eval_time_sec": 1001.3226712000032,
+    "epochs_completed": 10,
+    "selected_epoch": 5,
+    "device": "cuda"
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.04237050369889734,
+      "train_accuracy": 0.9858666666666667,
+      "epoch_training_time_sec": 308.8910249999899,
+      "converted_validation_accuracy": 0.9576,
+      "selection_export_and_eval_time_sec": 100.17952309999964
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.036965968231026394,
+      "train_accuracy": 0.9878444444444444,
+      "epoch_training_time_sec": 308.73010899999645,
+      "converted_validation_accuracy": 0.959,
+      "selection_export_and_eval_time_sec": 100.2470161000092
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.033430163006034366,
+      "train_accuracy": 0.9895333333333334,
+      "epoch_training_time_sec": 309.0227482999908,
+      "converted_validation_accuracy": 0.961,
+      "selection_export_and_eval_time_sec": 100.71988550000242
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.02864002972253236,
+      "train_accuracy": 0.9906888888888888,
+      "epoch_training_time_sec": 309.7008091000025,
+      "converted_validation_accuracy": 0.9594,
+      "selection_export_and_eval_time_sec": 100.04731090000132
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.025177548847321627,
+      "train_accuracy": 0.9925555555555555,
+      "epoch_training_time_sec": 310.5898038999876,
+      "converted_validation_accuracy": 0.9618,
+      "selection_export_and_eval_time_sec": 100.1084273000015
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.025696646187656248,
+      "train_accuracy": 0.9923111111111111,
+      "epoch_training_time_sec": 309.195509400015,
+      "converted_validation_accuracy": 0.959,
+      "selection_export_and_eval_time_sec": 100.01657070001238
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.02266619711944109,
+      "train_accuracy": 0.9934888888888889,
+      "epoch_training_time_sec": 309.0308718000015,
+      "converted_validation_accuracy": 0.9574,
+      "selection_export_and_eval_time_sec": 99.9357641999959
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.021731055778425393,
+      "train_accuracy": 0.9939777777777777,
+      "epoch_training_time_sec": 309.65973459999077,
+      "converted_validation_accuracy": 0.96,
+      "selection_export_and_eval_time_sec": 100.07577530000708
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.019977983840360928,
+      "train_accuracy": 0.9942888888888889,
+      "epoch_training_time_sec": 309.01710349999485,
+      "converted_validation_accuracy": 0.9612,
+      "selection_export_and_eval_time_sec": 99.98926489998121
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.018071851972917406,
+      "train_accuracy": 0.9958666666666667,
+      "epoch_training_time_sec": 308.9227295999881,
+      "converted_validation_accuracy": 0.9606,
+      "selection_export_and_eval_time_sec": 100.00313319999259
+    }
+  ],
+  "selected_epoch": 5,
+  "validation": {
+    "accuracy": 0.9618,
+    "macro_f1": 0.9618296144310028,
+    "examples": 5000,
+    "selected_epoch": 5,
+    "selection_validation_accuracy": 0.9618,
+    "e5_qat_accuracy": 0.9568,
+    "delta_vs_e5_qat_pp": 0.5000000000000004
+  },
+  "test": {
+    "accuracy": 0.9581,
+    "macro_f1": 0.9580581955802379,
+    "examples": 10000,
+    "e5_qat_accuracy": 0.9565,
+    "delta_vs_e5_qat_pp": 0.15999999999999348
+  },
+  "conversion": {
+    "quantized_kernels": 21,
+    "fp32_kernels": 0,
+    "kernel_coverage": 1.0,
+    "qdq_nodes": 21,
+    "qdq_quantized_nodes": 21,
+    "qdq_coverage": 1.0,
+    "artifact_bytes": 44767177
+  },
+  "e2_validation_accuracy": 0.9634,
+  "e2_test_accuracy": 0.9624,
+  "validation_accuracy_loss_pp": 0.16000000000000458,
+  "test_accuracy_delta_vs_e2_pp": -0.43000000000000815,
+  "artifact": {
+    "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\qat_int8.onnx",
+    "sha256": "ed8926533c0f55259a44bd34df7de1ca5b5f637de673deb88c6d22d5d64c96f9"
+  },
+  "outputs": [
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\qat_int8.onnx",
+      "sha256": "ed8926533c0f55259a44bd34df7de1ca5b5f637de673deb88c6d22d5d64c96f9"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\selected_qat_checkpoint.pt",
+      "sha256": "02df1f591a3b37cd43c752dc9fcb52fc917529bbd845056dce4a81ae1ab40a9c"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\training_checkpoint.pt",
+      "sha256": "a26304152e031de826028852ae7bdd000ba6480f0ba82dd03df931e59eb85cbe"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\epoch_metrics.json",
+      "sha256": "2582e42fd3498df6099e47fda3364cc4a1dc4fc5d94aaad06233fe5c46b46781"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\validation_predictions.npz",
+      "sha256": "612c293b83a6885fc8b1e288691c8076f789716c7bf185f021e12769b2e2da33"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\test_predictions.npz",
+      "sha256": "b2d8609acc4f9cc8952974daace79e70f655fe68f383b2c345fa87cda40898e0"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\paired_validation_vs_e5.npz",
+      "sha256": "df6e71fd07b64b452e13ea88a2896c8143279653782c597a116908239f0585ae"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep10\\paired_test_vs_e5.npz",
+      "sha256": "15c24d85c6f7092e9ce3255a36c92f5871f3e398e3d1190bdd62898241c33d2c"
+    }
+  ],
+  "content_sha256": "67e8eda6d1beba1b0e237988db15cc033c2d4b0eb56417e833dfd18c31b2fb24"
+}

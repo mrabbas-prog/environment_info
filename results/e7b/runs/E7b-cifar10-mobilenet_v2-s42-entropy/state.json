@@ -1,0 +1,5 @@
+{
+  "phase": "calibrate_and_quantize",
+  "updated_at": "2026-11-19T15:54:48.076495+05:00",
+  "calibration_method": "Entropy"
+}

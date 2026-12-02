@@ -5,3 +5,26 @@ __pycache__/
 build/
 dist/
 data/
+
+# Local caches and editor/OS temporary files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+Thumbs.db
+Desktop.ini
+~$*
+
+# Experiment runtime state and logs
+runtime_tmp/
+.e8-preflight-tmp/
+*.log
+
+# Regenerable model and prediction artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.onnx.data
+*.npy
+*.npz

@@ -1,0 +1,1173 @@
+{
+  "experiment": "E5",
+  "status": "complete",
+  "completed_at": "2026-11-07T14:58:03.510065+05:00",
+  "signature": "0b47a17b49d19c380099c739c9603efbd5315b48b524f387b7e3591cc53e56c6",
+  "files": [
+    {
+      "path": "results\\e5\\protocol.json",
+      "sha256": "addf1f622b6a99d84bad8a1474c3c829d2f32f5640e5e0186163fe85295cd4c5"
+    },
+    {
+      "path": "results\\e5\\records\\e5_summary.csv",
+      "sha256": "fd948fcbc1ecb2346fc19c87fbee859ace8ba9617ae2ce232bfd995595c62e8f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\continued_fp32.onnx",
+      "sha256": "38714f78f311174aeffd474a3de528b9a8c97ad6880718c390156c359a38c53e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\control_checkpoint.pt",
+      "sha256": "3894a2e7e8dafd8ac16aa0e7fbc61968848f9353413044191ea0b6e9c338ade2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\result.json",
+      "sha256": "3f51f13e3b11c47a00e92ec743f5ad63ea735179f24368f064bc28491ac7d1a1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\test_predictions.npz",
+      "sha256": "e11805e40ee952b33a055400ad9b2ad942af200df09643e8d70f23d2261412b3"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s123\\validation_predictions.npz",
+      "sha256": "c8dcb0aad4bf937f1639f01838d146136ee2d1e98c080cae9b0821a18a44be45"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s2026\\continued_fp32.onnx",
+      "sha256": "9016e6b035f85b097326b5c1b77baf07cf954ccd17b7dd4cfc663c52cef4a44a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s2026\\control_checkpoint.pt",
+      "sha256": "4d3eff2c02f884fe97c11eb4490236f123b1a1db94b7e433da9970c781f01cdb"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s2026\\result.json",
+      "sha256": "cd0a0bbffedf92a4d59097f87f1b90acb9f9e9ef38b50e044b168f9a28aba374"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s2026\\test_predictions.npz",
+      "sha256": "cd39ef5b3eb73b0e160a59c5e9ed7a1c37489f195f7adf425c2decbb590d16aa"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s2026\\validation_predictions.npz",
+      "sha256": "ebc9cf26720973a18bb13438c68e4ccbe0d41b750f72f9683a8b37f13e81b198"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s42\\continued_fp32.onnx",
+      "sha256": "def6d9e50e28f0f613dbf0657dd3845015f35eeb7c2b3875df5aca0de953dbd0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s42\\control_checkpoint.pt",
+      "sha256": "b09386d0dba68ecc2e662b7c0c6fef166c6c43f7cd56a45e52f2c555088c9184"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s42\\result.json",
+      "sha256": "8a87bc4be7468df41ffee66e4ad9175159d6f323c4e196e8daff5f5568b58396"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s42\\test_predictions.npz",
+      "sha256": "517f06c1314e39e1bc9b1933020886b89ab023ceac140b629c3793704a7ccfa3"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-efficientnet_b0-s42\\validation_predictions.npz",
+      "sha256": "ac49b815d1716535438eb69ef9ff109b3db1b786541c08e77e468d083913a4e7"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\continued_fp32.onnx",
+      "sha256": "e0ec719dc80982e76ffe35985ef424b8720a1144633b8bc7e602aa4e8ff5b775"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\control_checkpoint.pt",
+      "sha256": "90ec464b4dcfa0f55cb3099926d3ea7210bc2ce49aa0a65b7470a113bfd4584a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\result.json",
+      "sha256": "2c9843c2b6cc10f31eec100b416afb9256b77e596286f05679cfcda43ceab5f1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\test_predictions.npz",
+      "sha256": "b0b7282add036d5d5c9cd6789bb6d16344759a835cb5647a88e0472224fe6314"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s123\\validation_predictions.npz",
+      "sha256": "6376e5e46a68008e3e1a70efba270c414e86732cb33c17d9efce42818d295d61"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s2026\\continued_fp32.onnx",
+      "sha256": "af47407a8e7f8a8eaa31ef92608ef15c5c44965c22f11526697e8d202ddabfc5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s2026\\control_checkpoint.pt",
+      "sha256": "b27f28f468c7a292b1da007fe8f368b6d931685398b1dc3b811e87ce021667b2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s2026\\result.json",
+      "sha256": "63858ed415308c307e623eb08aea9cea5c2f9d70899ebed545671bb83d2f9a9a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s2026\\test_predictions.npz",
+      "sha256": "0ab2d9e24e50a621a84e22cad13e20ebf7b33dc6ca581108bfd7d6127b600e9e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s2026\\validation_predictions.npz",
+      "sha256": "865b8eda7c67b0e8909f189bf08b971c6774491992e69278bab7769d7bb1d3da"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\continued_fp32.onnx",
+      "sha256": "9ebda8bcab833467a1136215509ae87d4e470b1cfa7cd964b1586de514da2c72"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\control_checkpoint.pt",
+      "sha256": "5c18d5e9d37dfd2b29e43c7c67fbc3ae02af44e779bb21884feba3c93fe9014a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\result.json",
+      "sha256": "82257c74201323562f5ba04ca2f52225efc94096575f184670f1a78598aa6df8"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\test_predictions.npz",
+      "sha256": "35bd95ff25c91493cc6de0622f4fb4e647efa8373b6715b7dbce8410b58dc6aa"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\validation_predictions.npz",
+      "sha256": "1589d64b1a07cd4cf050c8e8a2945294a0ab429869108bdeb8df43866502f2ac"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s123\\continued_fp32.onnx",
+      "sha256": "08c4c96ebc8e3564b3d396263a95cc4b7f528954474e56b93f8ebb84ac1306f9"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s123\\control_checkpoint.pt",
+      "sha256": "1d7bc2ec265607ac4788f2cfe06e5bbaf7fe731f3e840f835df28525615e776e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s123\\result.json",
+      "sha256": "9a7d2bb1f89b5156871cb90491133b058cf185d9d9fb25f2d5e3d3897980ae0b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s123\\test_predictions.npz",
+      "sha256": "f2cfdc762113804a942223fce59b31ede7c17875b6024d955ffd6cc3db00268a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s123\\validation_predictions.npz",
+      "sha256": "3a2ef3f472c84761adb55c96cd17b9b22bbe9a9b070f6fb27e600f0338e71433"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s2026\\continued_fp32.onnx",
+      "sha256": "308e10608070438ec0c0b7e52bd45a6e2cf0862dcccd86caa8d8f79650e3956e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s2026\\control_checkpoint.pt",
+      "sha256": "3eeb5923de488726fb2aecb7c55e632aad8fdebbdb07e350584bb2a5efaaf3c1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s2026\\result.json",
+      "sha256": "ebe1913ab2d5ebc92b4ae85f789bd45c098797081c0d7f2792987b353c726223"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s2026\\test_predictions.npz",
+      "sha256": "b914296353f1e0f1cab88f6c3741b129003e9983a94cfc534da461ec7b55bd5b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s2026\\validation_predictions.npz",
+      "sha256": "65694c94fd5dccd9f0c8dc9b1a56f2a4586af84310197be456e87d269c218120"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s42\\continued_fp32.onnx",
+      "sha256": "f00e9b4b2f977cc35552855449146b50ee936fe1b4b4aed970928499950b30e0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s42\\control_checkpoint.pt",
+      "sha256": "2f1d58efec5244b0cea688e199ed107c01dc2544b9519aea6213fdef044a2038"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s42\\result.json",
+      "sha256": "077be2f71e1ff593aaede02ace57f020545dd1065283ebf7124e392d9dfe8b14"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s42\\test_predictions.npz",
+      "sha256": "536eb11ef96dfc94681df2b87279afe789543dc7beaa424dd686cac7ebd21fdf"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-resnet18-s42\\validation_predictions.npz",
+      "sha256": "271984f3c60f375087b27e1d7711e703beeee5cce25a5bc63b79f2bf36ce96c5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s123\\continued_fp32.onnx",
+      "sha256": "9f7c49b444f2c71a8dfbd0a2cff4b035b51afda38ba89f96dfdefba3d95ba942"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s123\\control_checkpoint.pt",
+      "sha256": "519c2870188368780bdc22aa201e0afbe19d6b4dfa99acb0a9d02b59cb226953"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s123\\result.json",
+      "sha256": "199c8dcfd9ce19eb7317953e0e1fa8e71768c2bcd1965f90c9f0f10aae747f71"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s123\\test_predictions.npz",
+      "sha256": "c9109cf8aeb897328d0d9bf835fe2b95f25ddc29f4acf4ba975e56401d191a46"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s123\\validation_predictions.npz",
+      "sha256": "717e59dd4ab09a310987d11c3031324f9801a4a75a9573a2314f59783cf63d71"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s2026\\continued_fp32.onnx",
+      "sha256": "cbf028bcc6e823886a548477fa0be39595a55228b228606a914573874ca433e0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s2026\\control_checkpoint.pt",
+      "sha256": "eea91b9da2f46d309a3544fae1069668adc1f0298e0cd78734fe2464905346bc"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s2026\\result.json",
+      "sha256": "0fa164791a817d46fa6f398f9b7300d10376d0ae24af06bdd34bb7dfb2165203"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s2026\\test_predictions.npz",
+      "sha256": "d1d77d0155eb2efe1db3e13947e72e0c80724649f82f4868735a32c0d207812d"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s2026\\validation_predictions.npz",
+      "sha256": "ce4544fa0489b6295bfdd515892e8433d25da05c1ade9607b205ae8af4bf9b86"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s42\\continued_fp32.onnx",
+      "sha256": "43072abea71d3b2938c4ea006e9f6fbf46ebbd224eb0bcf1ab12025d4660a021"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s42\\control_checkpoint.pt",
+      "sha256": "d69b599f31bfa7630aeb89bf53f03d49bcec3c25c825193eccc70ddc7bb48fe6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s42\\result.json",
+      "sha256": "232de4572d537de8e2f6b22ca49ca6468fac71f7e43d21a5a85fdb89d91b6b71"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s42\\test_predictions.npz",
+      "sha256": "b5ef69c2b7d2fd0ac8bcf38c062455f3d41e5b3acb3c58482c5d21135636997a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-shufflenet_v2_x1_0-s42\\validation_predictions.npz",
+      "sha256": "7a16fb21e738660b05ecdbc6dd58ab67e221b1d2b2ac30bebf949f2b0fc648e7"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s123\\continued_fp32.onnx",
+      "sha256": "7d04300c402566c02b54ceb36bc704c9027a1457b0099fe99c9ec2c79bbe1a1f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s123\\control_checkpoint.pt",
+      "sha256": "b776e654e663fba677fe27f2186030a22c17c4d32f6c9852726657df44d3a55e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s123\\result.json",
+      "sha256": "5b73fdb075ed80c72b3d928d48b21c469c5249789d75446af800dea5f5091591"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s123\\test_predictions.npz",
+      "sha256": "4e04cead9b5cfc47936c2be8f04d9a54f5fca730feafdb30a78b0d2648060182"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s123\\validation_predictions.npz",
+      "sha256": "68a2442f6d51508e7d8a893405dc26037430d7271b68a543755c4a2cc3aceed2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s2026\\continued_fp32.onnx",
+      "sha256": "52d7ee08384b94d2c701f38c7e26e95e2ee1e1b18d90d2f645217148a9dd81b1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s2026\\control_checkpoint.pt",
+      "sha256": "3e126fc9db96df9c3019c63c825c4763d9e81e39a5e8aeff3b7b85ed7650d8bc"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s2026\\result.json",
+      "sha256": "3eb0fc88c7ae2c3d3c8aa1e1ffc3338313d6dce442fcdf3d13b6817346ef1f70"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s2026\\test_predictions.npz",
+      "sha256": "4eb921e5210f19ac65e54ecb394de8ecaf359bf7f56537db94dae54cd8287f99"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s2026\\validation_predictions.npz",
+      "sha256": "09b063d51fa9d74449daa994b08f721e25662f5714e18a963d9568584c8dd4f6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s42\\continued_fp32.onnx",
+      "sha256": "4601b3367c1c40c14ed4d67dc040681c2e3e41b55685e654cd47e827adefc8c7"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s42\\control_checkpoint.pt",
+      "sha256": "a182127b4ae614f4fce4977446b0637ccd604ca951a1dfa122507a00d5444ca0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s42\\result.json",
+      "sha256": "1fa6a34eb16f1fc73cad72124c4a1c6baeed4d62c1ddf01a68049be78231aead"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s42\\test_predictions.npz",
+      "sha256": "6bcd40314a8733131e0f281480faf667e2d20b243ed5dc677ed7bd111d2ca38b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-efficientnet_b0-s42\\validation_predictions.npz",
+      "sha256": "c6863a27e9292a6ce304fd37f90be6c5077a3c8f61d48a07627e0a8f5a61b00e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s123\\continued_fp32.onnx",
+      "sha256": "0bfa66ae3222fbeb079e73348dcbc778d65e20e23ad2c174b5d9816314f62133"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s123\\control_checkpoint.pt",
+      "sha256": "797cd02c2933ab8747cf2c3b464148d42b5f873a5ec6246b80380f0269ff0961"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s123\\result.json",
+      "sha256": "eca97b35af0b4fa7fa5d4e62ea0f3723eaf215da61c2cf1548d4fd36e32a10a2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s123\\test_predictions.npz",
+      "sha256": "77d9ac8a3a59a47959aa58d0c5d9a47411dd4da606ce642ba2fe11341b93a8b5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s123\\validation_predictions.npz",
+      "sha256": "ca3700b2c8b43232e1185f147bec710ed5ad312e0034d5548122f2dfb3a13455"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s2026\\continued_fp32.onnx",
+      "sha256": "c872b7b72fe9e021afc861bec72fec57960521d27db9eff8500197f600fa3aea"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s2026\\control_checkpoint.pt",
+      "sha256": "13e35affd8866a4e731eab93fa39c219cd001f65a13df1b62be6b6d9967e91d2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s2026\\result.json",
+      "sha256": "47aa1c660348564d7cfece48cf52781b2808b0b0ef28ec5354cc57c19041d262"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s2026\\test_predictions.npz",
+      "sha256": "66fb246e7bb4c34632fcf8806b4a3aa0b5648dd92557a3f0fe39c58c507c2546"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s2026\\validation_predictions.npz",
+      "sha256": "6bf53c94c3ddd7738f433a5937b49cbf18ddb24be79859527f25584a07e9cb19"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s42\\continued_fp32.onnx",
+      "sha256": "98baf9fe43a0ea21c4fff30ea16f3c4f1c734e90d4089d61a6ce60c8737972b8"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s42\\control_checkpoint.pt",
+      "sha256": "df2dabac559ff6ee4d1d1a1f01abd2d0b65928546bc94e845545ab54e19d1872"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s42\\result.json",
+      "sha256": "b2fa30c17eb78f83da6a7283efc565496f874b81c105d7706d07e766cd69c01e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s42\\test_predictions.npz",
+      "sha256": "b0ef0c31f858916581cb8653604dda929cf34b9db27ff977d214ff1a78d16958"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-mobilenet_v2-s42\\validation_predictions.npz",
+      "sha256": "20ce9ff1e27f82d734b8dda8dc4a082b284f8a9a00094a751d7b5eca7e3c2250"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\continued_fp32.onnx",
+      "sha256": "09e63653103f0cacb52f4334d2a29bc0e45a432873fc5f0b42f8e98385334289"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\control_checkpoint.pt",
+      "sha256": "4192f9ca50aa75286e5bb1b2b0c50163e8bddb9b5a27f3353fd56ccbeff6970c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\result.json",
+      "sha256": "762106dc403e785cb7f0b7c81e8c234144899ac55a18909995ded7c72fa86520"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\test_predictions.npz",
+      "sha256": "d261b89212ec08d1a70ac33ea326bb07e26d80f5ac874fad6d8cff6d54d07837"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s123\\validation_predictions.npz",
+      "sha256": "5fc619438e051c2891224db93bc3463ac83df768facf0b72501c8dc0ef8cf2a8"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\continued_fp32.onnx",
+      "sha256": "a87e757e41641645c97d10d66d5f17b5b27049fcc6e5a8df6e9c711a2db5e42f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\control_checkpoint.pt",
+      "sha256": "370a511a06592eeb0a39e47bf173dcb22ab21f6172b90003e01cfb6be2c03ff6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\result.json",
+      "sha256": "bd571fa63eac53fc69162fb8635b90a8e0cc8fd393649c9d47a320cc7a8e83e4"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\test_predictions.npz",
+      "sha256": "d326ca9808b21ead65238fc553c9be18bce52004187cbe3a23ef5a070ff29b00"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\validation_predictions.npz",
+      "sha256": "29b05e5120224250f0db65322d77c2351bda188888e2a55846e45b685849383f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s42\\continued_fp32.onnx",
+      "sha256": "b91330419780864f33195570c07e0f942b762388f9a5d16bde211b69c331888c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s42\\control_checkpoint.pt",
+      "sha256": "614c7e198a3bca78451253bb1ab0777ccb46d8d7578b66bfdf293072364f5aab"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s42\\result.json",
+      "sha256": "1406b74aabaa14b6bd869c22dc6c5dc911c387e8d757edb80de7569d935f13ac"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s42\\test_predictions.npz",
+      "sha256": "0af4c8524dc78e29a8cf6627df7625dad35b5f5db44a7e42f7745437302be033"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s42\\validation_predictions.npz",
+      "sha256": "da8e2aafa3586b0717e64b77bec8d6d1e29ad4738fb74db21a79082961c17b04"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\continued_fp32.onnx",
+      "sha256": "d5962f1ae7d323143d3c870499d275a55cd4a967c9629db1e543e9f7f53151f0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\control_checkpoint.pt",
+      "sha256": "a766fc03249b9eb69cc31fbb81f70c545e3bb81131a409edade4a3ce9d6efcca"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\result.json",
+      "sha256": "240455f63720932d4db4f6e83226240d87db5911697ee86ad01e097d1b4e5610"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\test_predictions.npz",
+      "sha256": "7eba0c7c1621d0391558f15dc9201f7ac5fc859832316f6db53e2e6331f3ee16"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s123\\validation_predictions.npz",
+      "sha256": "081efafc6d93daba2f54d1bc4f02183999d38deaf88aa4d6830caa32b4104927"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s2026\\continued_fp32.onnx",
+      "sha256": "abd7aca620de648aef5df25e9577a3a83e019ce19e3ca40fd196db9f12bdb512"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s2026\\control_checkpoint.pt",
+      "sha256": "78ff9849b46af93de18bd4963078a6d3d52ba5f470302bc183fb09e52a369175"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s2026\\result.json",
+      "sha256": "4aeff37c06d18ef7adc08b6eee1357e403f8d6cb592ae7c5727cf02c7befaf09"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s2026\\test_predictions.npz",
+      "sha256": "c3a39894f5b09ec84a8a107a498e42abfa890cf9171fe0e399f3f101ad1b7f5b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s2026\\validation_predictions.npz",
+      "sha256": "870ca2e7d784604c82560cf8f08d25547645b96ff498129cbe95f6624ad8ed63"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s42\\continued_fp32.onnx",
+      "sha256": "04a90da87eaef4d3be45e0443b85b58113c5c788c7a9d696346c18412e90345c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s42\\control_checkpoint.pt",
+      "sha256": "bd093324b848aa8bab65d5dcb0da9d04ff1c758fd812601ba11f532f11a44956"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s42\\result.json",
+      "sha256": "1d637924c06e6beaabc4901392ddaed468537ec93d3837abea4d904ff0885924"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s42\\test_predictions.npz",
+      "sha256": "91ea7738fffe0058ea30b274ddb8fe91ce07610202c2921714d2509b136ee1e1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-shufflenet_v2_x1_0-s42\\validation_predictions.npz",
+      "sha256": "f44ef424254e5121700fd62305f22c8e4e606083c5cf1344278ad30733f00e46"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s123\\paired_test_predictions.npz",
+      "sha256": "faa576760b3fec45d4da11ecaf63594a82039e2cd2ac7d33776e984ea596a5c1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s123\\paired_validation_predictions.npz",
+      "sha256": "2c1fbe8d90f4f5e9404597a78966d5476bcd3a86eb7e63bf38b12492a09cf0ff"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s123\\qat_checkpoint.pt",
+      "sha256": "39e8af628bb173ee3e44b8e937ccd352201a980c3cb72841e2579adfa90579df"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s123\\qat_int8.onnx",
+      "sha256": "a36c9f188d0a55316ec5da5f8ee37dc932b1a09fc3277f1fbde32fcc615674e1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s123\\result.json",
+      "sha256": "11f67e0468a7166b5199efdb479241e1d4c3bb7f4252e29332d658f958c920a3"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s123\\test_predictions.npz",
+      "sha256": "fff92ac7713789cacc5ece65e9f5e2fe50db2699f1e377a2c3d1f3f06f6a7789"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s123\\validation_predictions.npz",
+      "sha256": "4d326b912c6fa0db17a417ce453590b59a49796961f673b179dac1dfe7e087e6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s2026\\paired_test_predictions.npz",
+      "sha256": "eb642e2b773bf9a62248b1cabb07686b9a206eb64c4de65734f7d95379e8a50e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s2026\\paired_validation_predictions.npz",
+      "sha256": "a254de36c8aecea195fdf2c26b658c5fad6e25ba36a1bb966281a1047a83c64a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s2026\\qat_checkpoint.pt",
+      "sha256": "a15b0061fd2cc6fbb816d995fcd5abaf165d2575563db2760898cc18bc10335c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s2026\\qat_int8.onnx",
+      "sha256": "745ebf3bf5c5babd602b57d4a1b57509e7dbaa3adba098f0770dcb9c3be36261"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s2026\\result.json",
+      "sha256": "4393160e84e1ea4fbb48d087a332e47779d3eba36866489e3e5448e3fedd4028"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s2026\\test_predictions.npz",
+      "sha256": "1da63e5002575147f56a6b0017ad3a32e13fb095c66613a76d4194ce534507a6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s2026\\validation_predictions.npz",
+      "sha256": "76a0ab1a8095d5304410fdaa4a4b4dd4f0f9e5530ce05fd83394ed02bb6cde18"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\paired_test_predictions.npz",
+      "sha256": "f8785173c11d39a85ad6508384adeb7dce04ffc44937b57b2de1b5273ed589b7"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\paired_validation_predictions.npz",
+      "sha256": "baf600e7934f13bbceaef37578bcfae31e15d3e5206ad89c52e2256a1c5b8b6b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\qat_checkpoint.pt",
+      "sha256": "c5db56053bd47c034b2e98551fa596e4bd48aafdd7d1a080023d47b0d1225042"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\qat_int8.onnx",
+      "sha256": "4b138cbf160611f169b2600195f3ac1868d0d4e5de51e77970ac797c28517929"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\result.json",
+      "sha256": "b2d4658f5ebf4f332ff7311383bf58f07df9a9b978a807a494caa966d2cf0baf"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\test_predictions.npz",
+      "sha256": "038e27baed2521911b68066ba28ef43bf9983608c93c5d06e69874a46352b7d5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\validation_predictions.npz",
+      "sha256": "dfee813d307d8f837810d3e4e11f95786059bb297e7bfc4bb1a1fcc294c0e5cb"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s123\\paired_test_predictions.npz",
+      "sha256": "c1a684119ec2aea3e2ef5e62901385df33f0d13e7c08869dab53b07d99338ec8"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s123\\paired_validation_predictions.npz",
+      "sha256": "9122f5c9dabfc0df7a2d85d893bf940edb3516b717f2e0e71ec1390142795fd7"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s123\\qat_checkpoint.pt",
+      "sha256": "b4ec8f2c334d4700a6601f8605f1a6898d43fe1eb7dc4639de93364c86d25285"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s123\\qat_int8.onnx",
+      "sha256": "5729ddd25f1b875ae7088e61760721605300c110d84e75dda27e81799d8f6d6a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s123\\result.json",
+      "sha256": "018b8c1ccd14205459d7a5fca7f58ab02f4f4bbe139ca81acbb61ac63fbc455c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s123\\test_predictions.npz",
+      "sha256": "3490c179fb828dec8adffe79c4d61248bb60c642739d912673891947eeac5547"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s123\\validation_predictions.npz",
+      "sha256": "dfa270d8504aaeb7c43b44f214fd4358670aba5b1c0c947ae6bde69ac920e2b0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s2026\\paired_test_predictions.npz",
+      "sha256": "c22580406191fcfa58fd26a39cbcbe85f6bccbcd939b702abc50d66e60b88f42"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s2026\\paired_validation_predictions.npz",
+      "sha256": "d7e68f00a05558444636b1dfb343d12cc41ed83d366851878615ec76392d7ea1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s2026\\qat_checkpoint.pt",
+      "sha256": "f46cb9507887f431399bbeed850f592fc657f842fbb7140b284255f17867690e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s2026\\qat_int8.onnx",
+      "sha256": "1fb4c426390991b5bfac676e2fae808aca5fc8593fe4350f1522fa125a15ee5b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s2026\\result.json",
+      "sha256": "092c49ef7d4f51c3f08e128bd439ab054f84a705f094538ebf702dd4988f6cfe"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s2026\\test_predictions.npz",
+      "sha256": "149d84f819f66f40332e6269b6edbb021d0bfc23d30020bae70e354d9f502fae"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s2026\\validation_predictions.npz",
+      "sha256": "7d07e86939aa13d47395ebc7070cee58a45f87ff742259449e94c5724c36a188"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s42\\paired_test_predictions.npz",
+      "sha256": "21de26549d00b92666f99ce9c09687e90fc95038e8a59f0f7ecd9daffc4be384"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s42\\paired_validation_predictions.npz",
+      "sha256": "fec3b4377476875edcde4016782ea757512a7b41e062ca78a52bca136d91f664"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s42\\qat_checkpoint.pt",
+      "sha256": "f336280106e8a66ccf275fe32385e419556360693098c857813796611dea9215"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s42\\qat_int8.onnx",
+      "sha256": "3924e062a49b639540493fdd5513d87126cf8cbb026f13899a1428b34b069a70"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s42\\result.json",
+      "sha256": "465af450b7c4f20dde2533d32dbe8316bab33670b080f1c5d3a98ed0f210b85b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s42\\test_predictions.npz",
+      "sha256": "f4b7c40f0407cf9aba06750608ad2857e9dcf9552c8bfaa7f0cde6742a6f7963"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-mobilenet_v2-s42\\validation_predictions.npz",
+      "sha256": "09d8d9e499379e3c5c3f10e16a93703944f0ad587d325fdd016993ec311c7209"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s123\\paired_test_predictions.npz",
+      "sha256": "793c74ecac16004e46f621675af5d95ad8f0d69492a8085fc9d7bf5705bcfe56"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s123\\paired_validation_predictions.npz",
+      "sha256": "a206792f83ca45ae18fedf1a80f975eec7f3640248fb5fe9a4752381686166fc"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s123\\qat_checkpoint.pt",
+      "sha256": "302822b3551d878e258200578e31f76b4efd1b131f92bf8709ac992392039974"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s123\\qat_int8.onnx",
+      "sha256": "12fb50241b6f6e598323d3a3183b0e7f3c8b0a3036858453d55e84e2159f2bb1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s123\\result.json",
+      "sha256": "e5b246234542c38fd31fbfef7978d4ae14cae7254b14a7201f73c6d807f3bc6a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s123\\test_predictions.npz",
+      "sha256": "6c695bcc7521ce27f13d7ab6f8bb58ba7a101b11c9fa9c62892d7ef467846616"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s123\\validation_predictions.npz",
+      "sha256": "c98dbd2c0c01dcb2679e3e221609f0ef2aa5f6b5e96aeb3268d86156dc0032b4"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s2026\\paired_test_predictions.npz",
+      "sha256": "bf103de642c03f3a46a315958cf8431b98a1ea8db21937fdb2c465081cf6bde1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s2026\\paired_validation_predictions.npz",
+      "sha256": "d38a0ef1195aa201b57860328e1dfcdff69b335d31d512e26db4fcca66056a95"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s2026\\qat_checkpoint.pt",
+      "sha256": "54eb48402d72e766756bf06a1979bf30b5109a40743baea926d8470abcd2251a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s2026\\qat_int8.onnx",
+      "sha256": "6b076f3a3efe3159d9fe503e761dbef54256fb3b8cb0219188f92ca0a4687bd8"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s2026\\result.json",
+      "sha256": "09417562d7d52d76da0b3bd89087b8b53e02614f09a326062f8f343b7017cf64"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s2026\\test_predictions.npz",
+      "sha256": "1e58667566a0e00e887eb1e086ece4a421552a0c940534c86746cb42e9ef9556"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s2026\\validation_predictions.npz",
+      "sha256": "0a6d270213e64faed3a484d392f9719112ed38356d4d96a020e9bb5e75fb0e53"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s42\\paired_test_predictions.npz",
+      "sha256": "b7a2de0b066be498023e9ab6c1026df6e6ccb18d5dd1f867d87f30e8db70bbb5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s42\\paired_validation_predictions.npz",
+      "sha256": "95921b02dc5cfc3f13bc66a0e8fb0afa81d308ae5624be477d808d0ce82a1e02"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s42\\qat_checkpoint.pt",
+      "sha256": "b7e02e0bbdea31dbc6f05184e9ebfc919f0ac99e04091c1c99437ad75af0b5ef"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s42\\qat_int8.onnx",
+      "sha256": "66d61f1352d2fb1be412d23e9d6004cab1fcce925e823bb4c33f9237dbe1e994"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s42\\result.json",
+      "sha256": "3080ac474ecf180a2d4c4c8fa8443dd581f550cc1ac35fac91153653ac7d6202"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s42\\test_predictions.npz",
+      "sha256": "c883d46a0ca2196ac0800dad6bd6f610578a7120cb58eea4af3678dd5e23c12a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-resnet18-s42\\validation_predictions.npz",
+      "sha256": "f06b927dd9187732d1f42b60f9f785e8bcc697e1a776a723e37997b51ba4f3f9"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s123\\paired_test_predictions.npz",
+      "sha256": "fa939e327795001cabae84b4794e78be408121e5d663c0c029080330dca50077"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s123\\paired_validation_predictions.npz",
+      "sha256": "79aabdc11124f0c2826f3a1caa15df430be83f6c29f964b4934618933e61d07f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s123\\qat_checkpoint.pt",
+      "sha256": "f4dd65c8af708f92e1271f0c0a60020a7fea3c6576f43824fdd494eccefb03c0"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s123\\qat_int8.onnx",
+      "sha256": "83a322971ad23274f4cb80f9aab049d482417cddc791f7b3041bd7fa3e62917c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s123\\result.json",
+      "sha256": "c2e4015a0cadb7523379d9df4ab3a634430616d69f3619bf01851d2a73fdcacf"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s123\\test_predictions.npz",
+      "sha256": "97afb3a4fc5ccdcbdd087ab09c4e76ec3557dc0c6522e0cf2e6d52fa382e8018"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s123\\validation_predictions.npz",
+      "sha256": "486398b4369e79ccf999e7fd199f78567ba5603773d7a4c3a92d1034f31310fe"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s2026\\paired_test_predictions.npz",
+      "sha256": "d962a4767130acca82cdd7c00a09e30206948e40ca388cad1465520d69110769"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s2026\\paired_validation_predictions.npz",
+      "sha256": "effa34c9f034b3d3ca7d1ff782488ead97894e819112908d144277a375ca7657"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s2026\\qat_checkpoint.pt",
+      "sha256": "e58bc4f0f6b921003b79bc98eeff045a0165a1868e8ff9fe7646bcb48c4aaf5e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s2026\\qat_int8.onnx",
+      "sha256": "33e2800c3ee7c2c3434310041e063591c61f7a9cbc918c0511815eaf02015d62"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s2026\\result.json",
+      "sha256": "a86ddad29955ac01d68311b71565886a482db91e28c03558272a11d03665c104"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s2026\\test_predictions.npz",
+      "sha256": "189564999a9883bc75b8a06c0a69793eeab0cecc670fa05592f50a7d29ad12ae"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s2026\\validation_predictions.npz",
+      "sha256": "9ab0d81b43c06cace0263c776ad31d9f492ef317edcd0793b7de9e898ee7a918"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s42\\paired_test_predictions.npz",
+      "sha256": "bc63878fb150bb49a2454c83a3c5bbbdb450dae3cc73c5651dd9f46fcbee5f7d"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s42\\paired_validation_predictions.npz",
+      "sha256": "591f011a9b4a43ef89a9780c0d0d93826c140080bc8b85c2c2fc0b8230d01132"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s42\\qat_checkpoint.pt",
+      "sha256": "4db846a9e89b7516ee68e247a91b5390ef3978d1693da45cf61f58d435d5fbf5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s42\\qat_int8.onnx",
+      "sha256": "66d73a680f29407ef4ea80187b16c90dceb0e952ea743df9df63d2052a60cd7f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s42\\result.json",
+      "sha256": "264cdaf05b24101b7129314b587ee288056f742b734a6ee43cb05094ddcd3588"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s42\\test_predictions.npz",
+      "sha256": "4865f8e0bc23eb970555563953ad2e96880e0c44b5e84761f643ab5024b87372"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-shufflenet_v2_x1_0-s42\\validation_predictions.npz",
+      "sha256": "f81528c0c23f113a028ed701ff182784d8ba885bbf90f067a0707fe37526de3a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s123\\paired_test_predictions.npz",
+      "sha256": "8eba09d21e26e575d77b71ad0d55e8ba4e51b50ab803f6e3f283cbb1a34e69ec"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s123\\paired_validation_predictions.npz",
+      "sha256": "d5b91d924e494c49cf3c10ac299a02c38cfbeaa5ee172179bbefc6e5ddc6265f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s123\\qat_checkpoint.pt",
+      "sha256": "5defceabfa38000c095b1edc596d4bcfc5ef62891aa1fd266f0e895125ff622f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s123\\qat_int8.onnx",
+      "sha256": "b4d8441bd11d2f33c72c9f2b657d7c2b8bde4205d3685bd83fbf5597d4704d2f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s123\\result.json",
+      "sha256": "6ce851fb32b4b7d577937389c92b52aef6c0bf68cf58c4e7baddb5f9588b62ca"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s123\\test_predictions.npz",
+      "sha256": "da0e740300d0ea7e4ffd6cb94ec6697db61d6a6c6c269442b4422678467523e6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s123\\validation_predictions.npz",
+      "sha256": "23a97bd6b2dee3004dd8cb5328b0974c047be2970c3a8a35ac2e1a28b7fcdaa9"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s2026\\paired_test_predictions.npz",
+      "sha256": "e8289c5adc75b90297968188f2f527a1b737e58e3bb62bec03ca1582ef64f8a1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s2026\\paired_validation_predictions.npz",
+      "sha256": "f45f799437553b4297654273293901c33fa17e65a5a5e4d2a550bf66424f468d"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s2026\\qat_checkpoint.pt",
+      "sha256": "b791c1401743f938bef60928358d8770db50733164d6e20e3dd9eb9622dba7cd"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s2026\\qat_int8.onnx",
+      "sha256": "24b20a7701062ac08db805f6ff947f165f05ad35ef8c8dd2192c7d4e11c22fcd"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s2026\\result.json",
+      "sha256": "de9fa4bc4cbe2fd4589353c03417f2373fdbadb221c45e28cb8770d57eff2424"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s2026\\test_predictions.npz",
+      "sha256": "627f502561874caad5e1aae1471a67a3704819955869655526405de489db5026"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s2026\\validation_predictions.npz",
+      "sha256": "1e128c6e76f55a38c55a3c6d4a93ec6f15ad172fbd5f716951c381294d2088b3"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s42\\paired_test_predictions.npz",
+      "sha256": "1fdda67449e827ce44a1bf155c7443227f648fd9782bd18ce655ff8c084f78c2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s42\\paired_validation_predictions.npz",
+      "sha256": "f74bc689dae657664afdc378476180152bd70236ffe0abbbfd6ea755f542ac17"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s42\\qat_checkpoint.pt",
+      "sha256": "48b6ef83142d89945dc0fede3664554b0bbd2022ac0de2d4b311c6decc3b712d"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s42\\qat_int8.onnx",
+      "sha256": "d1cf6446812f4653d184cc1ce845de66cd5ee7d982501578369bb83a23480042"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s42\\result.json",
+      "sha256": "5c007aa8c08310364229f6e1c5856967e107d2a03423f4c4037a328be4d9def6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s42\\test_predictions.npz",
+      "sha256": "d78f85e28de209e6b1e5825d210523e1ae4864df2db53fea9204472834cf7467"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-efficientnet_b0-s42\\validation_predictions.npz",
+      "sha256": "dc3f1d8bfafa180a3e7e62595d3557c2681ab30f3fe9b5492184c7fd649e269f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s123\\paired_test_predictions.npz",
+      "sha256": "9b70ea84d41d41d8c869c588ca7732eebf258eb129729695a9636e7d7aea0a7f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s123\\paired_validation_predictions.npz",
+      "sha256": "0e63de4c4136ec80d486d4303f425c783d7deac4cdf21acd2da228b746cdbe4c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s123\\qat_checkpoint.pt",
+      "sha256": "6700772dc9b28be455c6875339843cb12dc91c362a55a555f6b2f829fd8f31b1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s123\\qat_int8.onnx",
+      "sha256": "fce4c5b81e7c673153a0de9b185891c2db2153de27ea1ca814d64020ad5cbb5b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s123\\result.json",
+      "sha256": "b8e05a4c6c28823e2646b6da7791ec9dc5658e39cc93ef681dd98e52e8648bd3"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s123\\test_predictions.npz",
+      "sha256": "25f775f79e1742bdcd4a335af409f6517e6122b7f98536ff71b70cf7c31b0c58"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s123\\validation_predictions.npz",
+      "sha256": "217b4cac16680ed72fcbff3162b997c0483296033ea1c27c1044df2e6a6e52cd"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s2026\\paired_test_predictions.npz",
+      "sha256": "e4cae7605d9af3ab70af774b5f9233a395e46a57bcae6d9928a92a23f877c5c1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s2026\\paired_validation_predictions.npz",
+      "sha256": "fb235a82d9d8d529e053d15771d84f4ec71dff55e42452379c6bafbfd5a0b6cb"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s2026\\qat_checkpoint.pt",
+      "sha256": "57cc191b2b7006a98dc5894d748acf99d25166e868634bc9ba28cca1a9672c3c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s2026\\qat_int8.onnx",
+      "sha256": "0cb2be4d2b195b2e78aa1adf97b293a8b1d4045c9e622425e6561bca2ea2027e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s2026\\result.json",
+      "sha256": "1bf456615cd631a41833671a6075d12ef15af1bd20a125486e13ae33706cf3d5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s2026\\test_predictions.npz",
+      "sha256": "3ba9b57396045959873c410c03bc45aa1c94ddef54c18919973471b58f3cfb42"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s2026\\validation_predictions.npz",
+      "sha256": "6ef547a0b07cdf62e1dbd986ebf7f91ebace1102e7ca4e432857e0b11ca0e091"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s42\\paired_test_predictions.npz",
+      "sha256": "9890be935e11543b0d8bcbcb62c02e540cbf04779e36ceb9806a117f8dc1924e"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s42\\paired_validation_predictions.npz",
+      "sha256": "73cefdddb7c0791855439f1387ebd862df5aab7c3932148d370a0735abc17965"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s42\\qat_checkpoint.pt",
+      "sha256": "3b9d33c2a5d9562e70c6a37f30927e22e36a929bce8f996cbee3acd6dd9d81c7"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s42\\qat_int8.onnx",
+      "sha256": "00878acd08232fd71826c7f905ed7ae71e300aa92d6dd7944ce8406631627bf9"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s42\\result.json",
+      "sha256": "2c5e7464c6617c3dea506f059803c3dc568041a4995de6c6980259dfe13f5517"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s42\\test_predictions.npz",
+      "sha256": "f86db63203df7943ca7999fc31b9265647a6033aaa41c29a8280d470515db800"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-mobilenet_v2-s42\\validation_predictions.npz",
+      "sha256": "3b943d82adc387cf1b2cdd75392495c921fca11b30788a12ae637bb82ecc0e97"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s123\\paired_test_predictions.npz",
+      "sha256": "2b1b8f45e95845ccfe04370aed5ee7841b6593ae9b9c972d7912919e349edd32"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s123\\paired_validation_predictions.npz",
+      "sha256": "2199dfd19525a914ad09b015f9ee4c4d1fb7fab2e1fcc1e2e63eb6f937697fb2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s123\\qat_checkpoint.pt",
+      "sha256": "d2f2e288f75416ab5393533225aa3dce2e307419f4c7bd147c17b748d0cc2cd1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s123\\qat_int8.onnx",
+      "sha256": "7d5ae47238fe3a7715001405abf082b14ec7a9ef08d4c8394f0ddcfe53ca5907"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s123\\result.json",
+      "sha256": "dacee967f508b2ae62870850e6bc833cf063055ee85d289562cba4991955a4aa"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s123\\test_predictions.npz",
+      "sha256": "22392d7cfe4697a9c7931c2f8cf098a9e6551cdc07f265b62c34bfceb61e3e2a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s123\\validation_predictions.npz",
+      "sha256": "07dd04fb167446047d1ea765c09591af1f0ced69c59d0ce211c7aca0a21cec0a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s2026\\paired_test_predictions.npz",
+      "sha256": "1b4e8851fa549773f7c08daa6b16718d0a11bd19cfcdb3dfb37b56b903fecd41"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s2026\\paired_validation_predictions.npz",
+      "sha256": "da42a0b60ea8026240becbc0a3a1f007f69eaa4822be60e7e9ef75d98e0de223"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s2026\\qat_checkpoint.pt",
+      "sha256": "90868bb74c87f67d7af3b8c3fe88431a4f59c602cc034d4c7deb24ae68aba12c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s2026\\qat_int8.onnx",
+      "sha256": "d3fea8e64cfdb8189729843dbb89bdb210eab2ba6a4f689758a8c6bee5a1c540"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s2026\\result.json",
+      "sha256": "31f563f794acbdbdce33bfd73e19aef12733e0cc77cfdc351d3666b9f9bda319"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s2026\\test_predictions.npz",
+      "sha256": "aa26cbd1911b51440a23c390bfbb73734f1c27dc65cac70854e870fe85d6b786"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s2026\\validation_predictions.npz",
+      "sha256": "329c5ed00f200d7932844b3d1a5477380bf40be85c0dc542263bc8a69bca74cc"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s42\\paired_test_predictions.npz",
+      "sha256": "ccc8d7ec22678c52130a7ffd611fc76fd03e99c52647b20d44800720ecc2be00"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s42\\paired_validation_predictions.npz",
+      "sha256": "53d70ea7cca3eebc8deb7c03a58d117eb57d9f520b263372b38bcadecac1f2bc"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s42\\qat_checkpoint.pt",
+      "sha256": "df3cda8b95bf5ef7c7cb23949002beb0a6653b4a6f1d874dde366493781d9067"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s42\\qat_int8.onnx",
+      "sha256": "8f83dc9a0ca515a0b102792801b95dd8611af5e78a3cb8857b68d84547701ff2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s42\\result.json",
+      "sha256": "405e369d84e89921afa44405911633eca0f2331733ebe8436967a41f4d2587a9"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s42\\test_predictions.npz",
+      "sha256": "9f049a46bc40c76dd99e3f54fb79e1c908de81b78aad8b6f92eaa3baa9fa9574"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-resnet18-s42\\validation_predictions.npz",
+      "sha256": "d33b902ae745a0bfaf7c4e85a5d8c38716891f65eea4b7ae4e24c9a28752d9a1"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s123\\paired_test_predictions.npz",
+      "sha256": "d4ec67224d29914404483f72482f430c7cefa7a38a4e00b998ae6012232b3086"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s123\\paired_validation_predictions.npz",
+      "sha256": "048d599d30bf9a37e5a11bfdbe5b307afef89f250dd4202207180fd994e6b899"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s123\\qat_checkpoint.pt",
+      "sha256": "cbb67c4c05b6787817c1cebf3aae897d367ee013921c846ae3dec8d10e0d369f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s123\\qat_int8.onnx",
+      "sha256": "06eeac8b511a4275ad4d0a51d52b809d7d976feadf00d1f735554bac449d2948"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s123\\result.json",
+      "sha256": "3d315231bfd5e830666e4c5cf2195fc449fe196a7551c9a7c9b6c60be9701f1d"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s123\\test_predictions.npz",
+      "sha256": "ba41a09ced8a96bb00ed2d2370c89b31e4ab072fd0c94fb955cdb4adcbe77df8"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s123\\validation_predictions.npz",
+      "sha256": "41c5bcd6c4c14ed109af4b4e8f3580a3ca9532372537f2ca4813cf0d3a29dc41"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s2026\\paired_test_predictions.npz",
+      "sha256": "c0cc037f7b303b17bfd88275ef8050da7c60af19c27d1ab5d8f51a6ce6f00f50"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s2026\\paired_validation_predictions.npz",
+      "sha256": "58c2b8be6a4512db61c4ec0d620f7906b02cc1347ccf04fe4a4104ed8f0690c3"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s2026\\qat_checkpoint.pt",
+      "sha256": "7570c097e053848888b2e9850d551cb986746b14f0ba435e5b3ae88f054e29c9"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s2026\\qat_int8.onnx",
+      "sha256": "62b741814372046209d43e8a574d1c3168ebb074241da06dc35978fd8cb5520d"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s2026\\result.json",
+      "sha256": "070048f94f7e2aa8382186a63d796ba9f977e9fcbf7fdd262f88eb7286651309"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s2026\\test_predictions.npz",
+      "sha256": "59e4e1052338ff5807e2f567a967186ca86c5e01458938ba43b2bcfc20c87d52"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s2026\\validation_predictions.npz",
+      "sha256": "59601c2ff1e3d4f032620b2995d568d157edbd37fbd509a19d1d18ed0870d0db"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s42\\paired_test_predictions.npz",
+      "sha256": "95274cf01498b84e611ec436b9ad1eeff4a19931cb26f86e2e3b92ee19d63510"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s42\\paired_validation_predictions.npz",
+      "sha256": "eec035b4bfaa10530157eda9856d1cacd867cc7656782ddd0dfbdedd8b16f803"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s42\\qat_checkpoint.pt",
+      "sha256": "1b0efa2ea286feff1bc206649af844077a7758d9d1f5200c838a40312086e4a5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s42\\qat_int8.onnx",
+      "sha256": "1a6a3a523e6bdcfcc7585c4f630f0cac5b0b76b07cab893deb9ed96414b2c5d4"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s42\\result.json",
+      "sha256": "14e264a000e0a1fa62199bf3ab4ec0c6e565e694b75b59f0a59dc3a173a0d27c"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s42\\test_predictions.npz",
+      "sha256": "d92d36ced85f96db29fd6ce0bdef313bf8184aad52e1f1328622f056298a6cc2"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar100-shufflenet_v2_x1_0-s42\\validation_predictions.npz",
+      "sha256": "799b815aa60ade42087db907cc5f6d30bdb949d6856b99fe84a7ca289862be9a"
+    },
+    {
+      "path": "results\\e5\\summary.md",
+      "sha256": "088eadfcf699805a89bf71aec81c7237c032b717fd24df1ed13df3a4684dd377"
+    }
+  ],
+  "report_updated_at": "2026-11-07T16:37:11.980022+05:00"
+}

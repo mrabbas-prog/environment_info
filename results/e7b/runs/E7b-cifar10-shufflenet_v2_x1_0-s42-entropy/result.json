@@ -1,0 +1,141 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-shufflenet_v2_x1_0-s42-entropy",
+  "pair_id": "cifar10-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "e3de45319f794f5f75cd1017ca70cf7520796ec4f3eac7b91de49a221ec2c53c",
+  "status": "PASS",
+  "completed_at": "2026-11-18T19:46:35.049273+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\shufflenet_v2_x1_0\\seed_42\\best_fp32.pt",
+    "sha256": "3e736c0e3c68c6ede3256f79f4cae65b53c4fcfa902fbcf930ec06610ad0192e"
+  },
+  "fp32_source": {
+    "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+    "sha256": "5074865afd6c8e95a941313cf9179359656bf3bb0b1b8e9f23efb39f6ce6bfbf"
+  },
+  "calibration_indices_sha256": "f5192ce0a4301745ea110719a5837daceff56bbff08443536fbe954291d8759e",
+  "config": {
+    "calibration_methods": [
+      "MinMax",
+      "Entropy",
+      "Percentile"
+    ],
+    "calibration_size": 128,
+    "draw_seed": 2218,
+    "weight_granularity": "per-channel",
+    "activation_type": "u8",
+    "weight_type": "s8",
+    "reduce_range": true,
+    "resolution": 224,
+    "split_seed": 42,
+    "batch_size": 4,
+    "calibration_batch_size": 8,
+    "opset": 17,
+    "provider": "CPUExecutionProvider",
+    "validation_thresholds": {
+      "max_accuracy_loss_pp": 2.0,
+      "min_ort_quantized_kernel_coverage": 0.9
+    },
+    "fixed_subset_policy": "Use E7a's first preregistered 128-image draw (seed 2218), train-only and identical across MinMax, Entropy, and Percentile for each dataset.",
+    "selection_policy": "All 24 preregistered conditions are reported; choose algorithms using validation results only.",
+    "test_policy": "Each fixed condition is evaluated once on the official test set after validation; test metrics are report-only.",
+    "paired_outputs": "Store FP32 and PTQ logits with labels and original example IDs for E10.",
+    "protocol_basis": "E3 frozen U8/S8, per-channel weights, reduce_range=True; E7a validation-ranked size 128; only calibration algorithm varies."
+  },
+  "conversion": {
+    "signature": "e3de45319f794f5f75cd1017ca70cf7520796ec4f3eac7b91de49a221ec2c53c",
+    "fp32_path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+    "files": [
+      {
+        "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+        "sha256": "5074865afd6c8e95a941313cf9179359656bf3bb0b1b8e9f23efb39f6ce6bfbf"
+      },
+      {
+        "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\int8_ptq.onnx",
+        "sha256": "fd53d4233e3755c9e69e54d716e84ce77caf982596e3f8a454bcec673ac777de"
+      }
+    ],
+    "calibration_method": "Entropy",
+    "calibration_size": 128,
+    "draw_seed": 2218,
+    "calibration_indices_sha256": "f5192ce0a4301745ea110719a5837daceff56bbff08443536fbe954291d8759e",
+    "weight_granularity": "per-channel",
+    "calibration_time_sec": 1.014080599999943,
+    "calibration_passes": 1,
+    "ptq_conversion_time_sec": 11.931631599999946,
+    "ort_quantized_kernels": 57,
+    "ort_fp32_kernels": 0,
+    "ort_quantized_kernel_coverage": 1.0,
+    "qdq_nodes": 57,
+    "qdq_quantized_nodes": 57,
+    "qdq_coverage": 1.0,
+    "fp32_onnx_bytes": 5150227,
+    "ptq_onnx_bytes": 1643672,
+    "notes": []
+  },
+  "validation": {
+    "signature": "e3de45319f794f5f75cd1017ca70cf7520796ec4f3eac7b91de49a221ec2c53c",
+    "predictions": {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\validation_predictions.npz",
+      "sha256": "02a4013acb4bb9cef5c040cdc93118460d37eea593c586946b1feb058f4c02e0"
+    },
+    "examples": 5000,
+    "elapsed_sec": 55.96613369999977,
+    "fp32_accuracy": 0.9456,
+    "ptq_accuracy": 0.9376,
+    "fp32_macro_f1": 0.9455667568662655,
+    "ptq_macro_f1": 0.937601396934254
+  },
+  "test": {
+    "signature": "e3de45319f794f5f75cd1017ca70cf7520796ec4f3eac7b91de49a221ec2c53c",
+    "predictions": {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\test_predictions.npz",
+      "sha256": "3faed8d28e3cb00ffebbc20d8183c89f8646dfc577a25b88b42b08660bc5c31a"
+    },
+    "examples": 10000,
+    "elapsed_sec": 110.74364049999986,
+    "fp32_accuracy": 0.9406,
+    "ptq_accuracy": 0.9333,
+    "fp32_macro_f1": 0.9405891902587218,
+    "ptq_macro_f1": 0.9333311369315744
+  },
+  "e2_validation_accuracy": 0.9458,
+  "e2_test_accuracy": 0.9407,
+  "validation_accuracy_loss_pp": 0.8199999999999985,
+  "test_accuracy_delta_vs_e2_pp": -0.7399999999999962,
+  "paired_ort_test_accuracy_delta_pp": -0.7299999999999973,
+  "outputs": [
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\int8_ptq.onnx",
+      "sha256": "fd53d4233e3755c9e69e54d716e84ce77caf982596e3f8a454bcec673ac777de"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\conversion.json",
+      "sha256": "970ff6033d4fb56fa8225e16105fe280b5dcc863f3d804cac3a67ec45cfd9766"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\validation_predictions.npz",
+      "sha256": "02a4013acb4bb9cef5c040cdc93118460d37eea593c586946b1feb058f4c02e0"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\test_predictions.npz",
+      "sha256": "3faed8d28e3cb00ffebbc20d8183c89f8646dfc577a25b88b42b08660bc5c31a"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\validation_complete.json",
+      "sha256": "e58ad4fe8be2c7b969555e60d80b4cbb5de2c5e63ffe9b7d73dff271131b2d34"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar10-shufflenet_v2_x1_0-s42-entropy\\test_complete.json",
+      "sha256": "802333b03d63ae089c0ef38880ef45a2370a86d25f09de5628753de6c040e7d2"
+    }
+  ],
+  "content_sha256": "90f3b9caa00d6eb6214b52ba384cb18f29fdc44e71d6b50efbec2fd76d99c44b"
+}

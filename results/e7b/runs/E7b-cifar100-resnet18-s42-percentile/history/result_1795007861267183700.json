@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-resnet18-s42-percentile",
+  "pair_id": "cifar100-resnet18-s42",
+  "dataset": "cifar100",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "e25a7634477389934b2ae4434e684aed2a4cee6e3f8c2416ac8a2a4713ba1381",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:14:37.162426+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "3d2281432c0984422c494964837f0ef898069d9f12936bd7d050731a852feb78"
+}

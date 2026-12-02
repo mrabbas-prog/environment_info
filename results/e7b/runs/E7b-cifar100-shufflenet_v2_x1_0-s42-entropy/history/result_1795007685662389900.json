@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-shufflenet_v2_x1_0-s42-entropy",
+  "pair_id": "cifar100-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar100",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "3c346ab827fb84682875ed2abc3a9fc5eb00e372cfcb9c305e58c1ec77cf718d",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T16:02:38.528959+05:00",
+  "error": "Fail: [ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running Reshape node. Name:'/stage2/stage2.2/Reshape' Status Message: C:\\Users\\task_179120881530290\\croot\\onnxruntime-split_1791209005681\\work\\onnxruntime\\core\\framework\\bfc_arena.cc:360 onnxruntime::BFCArena::AllocateRawInternal Failed to allocate memory for requested buffer of size 2910208\n",
+  "content_sha256": "f55810a517174b98113c76e024f8519130724762dcd11ffe289d3709fb0b0163"
+}

@@ -1,0 +1,32 @@
+{
+  "source_protocol_signature": "a220ae6ee8f371ffd19b8ef6fe1cda364c0b2f7071a5968c585c9321442fb5f8",
+  "paired_sessions": 240,
+  "files": [
+    {
+      "path": "results/e9_qat_packed/records/packed_qat_vs_references.csv",
+      "bytes": 61824,
+      "sha256": "7a12562a131060167f640be850435e8e086b577491a875adb6145ceabfa91238"
+    },
+    {
+      "path": "results/e9_qat_packed/report.md",
+      "bytes": 3325,
+      "sha256": "108df3796c1211bdabb7d5de31b529734a8b1dff7d67b1ee4279ace7ca11fd07"
+    },
+    {
+      "path": "results/e9_qat_packed/conversion_report.json",
+      "bytes": 396952,
+      "sha256": "bdb47475a123da37242c6aa08a59a14877dcc218be03e2046e5c31ba6b43d96a"
+    },
+    {
+      "path": "results/e9_qat_packed/records/session_results.csv",
+      "bytes": 277890,
+      "sha256": "dceb54cb76bb9c2b943047eeb2b32a109375969674ed3af361ff0948b38306f8"
+    },
+    {
+      "path": "results/e9_qat_packed/records/latency_samples.csv",
+      "bytes": 1967901,
+      "sha256": "066bfa7977188c3b0c3c59d2feb429938c5c19d1efbfa7a9fbdbd24de1b1619c"
+    }
+  ],
+  "updated_at": "2026-12-02T14:56:15.578259+05:00"
+}

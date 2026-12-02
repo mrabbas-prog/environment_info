@@ -1,0 +1,49 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar10-shufflenet_v2_x1_0-s123",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 123,
+  "signature": "7a4a4cab230817c82a870b45b89ffaccb2b3983416ec0e2a98798e1e07fdda78",
+  "status": "COMPLETE",
+  "completed_at": "2026-11-25T20:26:46.885682+05:00",
+  "validation": {
+    "accuracy": 0.9452,
+    "macro_f1": 0.9451457475266134
+  },
+  "test": {
+    "accuracy": 0.9399,
+    "macro_f1": 0.9398911287472232
+  },
+  "e2_validation_accuracy": 0.9452,
+  "e2_test_accuracy": 0.94,
+  "validation_accuracy_delta_pp": 0.0,
+  "test_accuracy_delta_vs_e2_pp": -0.009999999999998899,
+  "artifact_bytes": 2689969,
+  "provider_chain": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "gpu_batch1_latency_ms": {
+    "median": 2.7842999988934025,
+    "p95": 5.827824989682994,
+    "warmup_runs": 30,
+    "timed_runs": 100,
+    "label": "CUDA end-to-end incl. host output transfer; not E9 CPU timing"
+  },
+  "outputs": [
+    {
+      "path": "results\\e8\\runs\\E8-cifar10-shufflenet_v2_x1_0-s123\\fp16.onnx",
+      "sha256": "3572c1596d555d3a0e328df4eb1fbd4ab195f018914de88e21cb45906fc29ddc"
+    },
+    {
+      "path": "results\\e8\\runs\\E8-cifar10-shufflenet_v2_x1_0-s123\\validation_predictions.npz",
+      "sha256": "36e6b6e85d57d107efc09a9498d366430a52dbd54d15f8827aa3a196aac9524f"
+    },
+    {
+      "path": "results\\e8\\runs\\E8-cifar10-shufflenet_v2_x1_0-s123\\test_predictions.npz",
+      "sha256": "cda6c2c0b8b1dcfcb1da21ee2fe77690617e06f85efedc808f2f831c8b33793a"
+    }
+  ],
+  "content_sha256": "3cc7f2c491a967141828800d64f9a549d4f810a4efe9c852c6483efcfd927ca9"
+}

@@ -1,0 +1,71 @@
+{
+  "experiment": "E5",
+  "run_id": "E5-control-cifar100-resnet18-s2026",
+  "pair_id": "cifar100-resnet18-s2026",
+  "condition": "control",
+  "dataset": "cifar100",
+  "architecture": "resnet18",
+  "seed": 2026,
+  "signature": "d413f8a1ed6d289c37c1cfbe0a16ea8a00e38c7f1cba05e68b4b96540332f3e3",
+  "status": "CONTROL",
+  "completed_at": "2026-11-07T05:29:20.842100+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar100\\resnet18\\seed_2026\\best_fp32.pt",
+    "sha256": "52edf07afb270fd5300f48f4d6b82ac6d126b03bb329ca06fbade727a0def540"
+  },
+  "training": {
+    "training_time_sec": 102.58317050000187,
+    "train_loss": 0.13419299658669365,
+    "train_accuracy": 0.9755111111111111,
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "validation": {
+    "accuracy": 0.8168,
+    "macro_f1": 0.8159864462546937,
+    "examples": 5000,
+    "predictions": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\validation_predictions.npz"
+  },
+  "test": {
+    "accuracy": 0.8188,
+    "macro_f1": 0.8181920422174959,
+    "examples": 10000
+  },
+  "conversion": {
+    "quantized_kernels": 0,
+    "fp32_kernels": null,
+    "kernel_coverage": null,
+    "qdq_nodes": null,
+    "qdq_quantized_nodes": null,
+    "qdq_coverage": null
+  },
+  "e2_validation_accuracy": 0.8232,
+  "e2_test_accuracy": 0.825,
+  "validation_accuracy_loss_pp": 0.6400000000000072,
+  "test_accuracy_delta_vs_e2_pp": -0.6199999999999983,
+  "qat_vs_control_validation_delta_pp": null,
+  "qat_vs_control_test_delta_pp": null,
+  "artifact": {
+    "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\continued_fp32.onnx",
+    "sha256": "a87e757e41641645c97d10d66d5f17b5b27049fcc6e5a8df6e9c711a2db5e42f"
+  },
+  "outputs": [
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\continued_fp32.onnx",
+      "sha256": "a87e757e41641645c97d10d66d5f17b5b27049fcc6e5a8df6e9c711a2db5e42f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\control_checkpoint.pt",
+      "sha256": "370a511a06592eeb0a39e47bf173dcb22ab21f6172b90003e01cfb6be2c03ff6"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\validation_predictions.npz",
+      "sha256": "29b05e5120224250f0db65322d77c2351bda188888e2a55846e45b685849383f"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar100-resnet18-s2026\\test_predictions.npz",
+      "sha256": "d326ca9808b21ead65238fc553c9be18bce52004187cbe3a23ef5a070ff29b00"
+    }
+  ],
+  "content_sha256": "56d6eaa6c1be6af787afc13bfc2e76b298b593c886e58783f51376e35334c6a5"
+}

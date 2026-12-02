@@ -1,0 +1,50 @@
+{
+  "experiment": "E9-QAT-packed-supplement",
+  "status": "complete",
+  "successful_sessions": 240,
+  "planned_sessions": 240,
+  "protocol_signature": "a220ae6ee8f371ffd19b8ef6fe1cda364c0b2f7071a5968c585c9321442fb5f8",
+  "files": [
+    {
+      "path": "results/e9_qat_packed/protocol.json",
+      "bytes": 417804,
+      "sha256": "89f38556f5198ea35e4c645ce813d179900559d41f30d5711bd1bd3684e95968"
+    },
+    {
+      "path": "results/e9_qat_packed/state.json",
+      "bytes": 279,
+      "sha256": "bb2fa975fb18fc23939d0f0343642005c331a471389e66de85f883ba97021b4f"
+    },
+    {
+      "path": "results/e9_qat_packed/conversion_report.json",
+      "bytes": 396952,
+      "sha256": "bdb47475a123da37242c6aa08a59a14877dcc218be03e2046e5c31ba6b43d96a"
+    },
+    {
+      "path": "results/e9_qat_packed/records/session_results.csv",
+      "bytes": 277890,
+      "sha256": "dceb54cb76bb9c2b943047eeb2b32a109375969674ed3af361ff0948b38306f8"
+    },
+    {
+      "path": "results/e9_qat_packed/records/latency_samples.csv",
+      "bytes": 1967901,
+      "sha256": "066bfa7977188c3b0c3c59d2feb429938c5c19d1efbfa7a9fbdbd24de1b1619c"
+    },
+    {
+      "path": "results/e9_qat_packed/records/idle_log.csv",
+      "bytes": 800,
+      "sha256": "d127306d57dec8e214b50d65172dcfbbf3a1ee081c646d1920c99ca7f13246e9"
+    },
+    {
+      "path": "results/e9_qat_packed/records/paired_export_comparison.csv",
+      "bytes": 25716,
+      "sha256": "bae1e8e600ef1684d45dfa485e07c9ff80b103ce352d733213e16c73156a7b19"
+    },
+    {
+      "path": "results/e9_qat_packed/summary.md",
+      "bytes": 614,
+      "sha256": "a6d19bcfb7d5ad9f6155afdc6a77b4366087f4db45a03e8194d6981ca5634963"
+    }
+  ],
+  "updated_at": "2026-12-02T14:56:15.645038+05:00"
+}

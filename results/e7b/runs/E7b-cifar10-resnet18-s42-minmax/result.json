@@ -1,0 +1,141 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-resnet18-s42-minmax",
+  "pair_id": "cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_method": "MinMax",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "e2fa0cf3ae77c0b1efd90ae5739a14f7ef99f8177c89fb79d6b29a545092a1e4",
+  "status": "PASS",
+  "completed_at": "2026-11-18T15:23:13.319456+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+    "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+  },
+  "fp32_source": {
+    "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\fp32.onnx",
+    "sha256": "a0722cc75af0b8f56c1b7be4b89f8c0bac57815635ff8b64f0805cb6d104233a"
+  },
+  "calibration_indices_sha256": "f5192ce0a4301745ea110719a5837daceff56bbff08443536fbe954291d8759e",
+  "config": {
+    "calibration_methods": [
+      "MinMax",
+      "Entropy",
+      "Percentile"
+    ],
+    "calibration_size": 128,
+    "draw_seed": 2218,
+    "weight_granularity": "per-channel",
+    "activation_type": "u8",
+    "weight_type": "s8",
+    "reduce_range": true,
+    "resolution": 224,
+    "split_seed": 42,
+    "batch_size": 4,
+    "calibration_batch_size": 8,
+    "opset": 17,
+    "provider": "CPUExecutionProvider",
+    "validation_thresholds": {
+      "max_accuracy_loss_pp": 2.0,
+      "min_ort_quantized_kernel_coverage": 0.9
+    },
+    "fixed_subset_policy": "Use E7a's first preregistered 128-image draw (seed 2218), train-only and identical across MinMax, Entropy, and Percentile for each dataset.",
+    "selection_policy": "All 24 preregistered conditions are reported; choose algorithms using validation results only.",
+    "test_policy": "Each fixed condition is evaluated once on the official test set after validation; test metrics are report-only.",
+    "paired_outputs": "Store FP32 and PTQ logits with labels and original example IDs for E10.",
+    "protocol_basis": "E3 frozen U8/S8, per-channel weights, reduce_range=True; E7a validation-ranked size 128; only calibration algorithm varies."
+  },
+  "conversion": {
+    "signature": "f83fc27a762036ba3d0cccdf7cfc16f8b5fb7501dc8999a513088568fc7937c3",
+    "fp32_path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\fp32.onnx",
+    "files": [
+      {
+        "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\fp32.onnx",
+        "sha256": "a0722cc75af0b8f56c1b7be4b89f8c0bac57815635ff8b64f0805cb6d104233a"
+      },
+      {
+        "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\int8_ptq.onnx",
+        "sha256": "16566ce29c8f8bfe26be994f349d0cf0d1ce2b2cfb4f954ca7610b0384eeb114"
+      }
+    ],
+    "calibration_method": "MinMax",
+    "calibration_size": 128,
+    "draw_seed": 2218,
+    "calibration_indices_sha256": "f5192ce0a4301745ea110719a5837daceff56bbff08443536fbe954291d8759e",
+    "weight_granularity": "per-channel",
+    "calibration_time_sec": 2.7702398000001267,
+    "calibration_passes": 1,
+    "ptq_conversion_time_sec": 7.824333700000352,
+    "ort_quantized_kernels": 21,
+    "ort_fp32_kernels": 0,
+    "ort_quantized_kernel_coverage": 1.0,
+    "qdq_nodes": 21,
+    "qdq_quantized_nodes": 21,
+    "qdq_coverage": 1.0,
+    "fp32_onnx_bytes": 44717075,
+    "ptq_onnx_bytes": 11299195,
+    "notes": []
+  },
+  "validation": {
+    "signature": "f83fc27a762036ba3d0cccdf7cfc16f8b5fb7501dc8999a513088568fc7937c3",
+    "predictions": {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\validation_predictions.npz",
+      "sha256": "1b7f4ba376ba688e1d9999e0ef8986bb14092f4d41fb08017620d7fd62efc19d"
+    },
+    "examples": 5000,
+    "elapsed_sec": 257.9723354000007,
+    "fp32_accuracy": 0.9634,
+    "ptq_accuracy": 0.962,
+    "fp32_macro_f1": 0.9634872413738977,
+    "ptq_macro_f1": 0.962110290117
+  },
+  "test": {
+    "signature": "f83fc27a762036ba3d0cccdf7cfc16f8b5fb7501dc8999a513088568fc7937c3",
+    "predictions": {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\test_predictions.npz",
+      "sha256": "e562cbb5a018ff05335d3e0496e46eeaa880d405697f7b210ea31c0dcfc6365c"
+    },
+    "examples": 10000,
+    "elapsed_sec": 510.73925229999986,
+    "fp32_accuracy": 0.9622,
+    "ptq_accuracy": 0.9608,
+    "fp32_macro_f1": 0.962201987013635,
+    "ptq_macro_f1": 0.9608245576155332
+  },
+  "e2_validation_accuracy": 0.9634,
+  "e2_test_accuracy": 0.9624,
+  "validation_accuracy_loss_pp": 0.14000000000000679,
+  "test_accuracy_delta_vs_e2_pp": -0.16000000000000458,
+  "paired_ort_test_accuracy_delta_pp": -0.14000000000000679,
+  "outputs": [
+    {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\int8_ptq.onnx",
+      "sha256": "16566ce29c8f8bfe26be994f349d0cf0d1ce2b2cfb4f954ca7610b0384eeb114"
+    },
+    {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\conversion.json",
+      "sha256": "2929e62a17a9c52468dd72a84eff3ad06ad230804a42a8b5750c5ca884c00be7"
+    },
+    {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\validation_predictions.npz",
+      "sha256": "1b7f4ba376ba688e1d9999e0ef8986bb14092f4d41fb08017620d7fd62efc19d"
+    },
+    {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\test_predictions.npz",
+      "sha256": "e562cbb5a018ff05335d3e0496e46eeaa880d405697f7b210ea31c0dcfc6365c"
+    },
+    {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\validation_complete.json",
+      "sha256": "4a3de89a62675c69f85ad458310e5147fdf2965b842b188e625e53d0627e8b6d"
+    },
+    {
+      "path": "results\\e7b\\runs\\E7b-cifar10-resnet18-s42-minmax\\test_complete.json",
+      "sha256": "819c09c128e9aac19db9d49b3d4bd88b3bb14de24e3bef9fbb017d6d46ff90d5"
+    }
+  ],
+  "content_sha256": "348afd76ba160642172af3ccfbba9a5a0221d0debbe5cb8d554639041c60e6b3"
+}

@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar10-mobilenet_v2-s123",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 123,
+  "signature": "1feb3b0a97bd05e3afa40f3ff52c4c790b87487b0afe8d1d4384b29358e6a213",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:36:23.947987+05:00",
+  "error": "RuntimeError: CUDAExecutionProvider unavailable for E8-cifar10-mobilenet_v2-s123: ['CPUExecutionProvider']",
+  "content_sha256": "cdd556cf6029caedebca2f7d4f261b0bbc94f847d45562df9b58ae59bdb22f77"
+}

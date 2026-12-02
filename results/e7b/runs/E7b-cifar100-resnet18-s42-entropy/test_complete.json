@@ -1,0 +1,13 @@
+{
+  "signature": "106d7e8c41160f84e44fc0b64daed4db2b7b79bcbd9f1a10077d9a80ea956906",
+  "predictions": {
+    "path": "D:\\Bilal Ahmad\\environment_info\\results\\e7b\\runs\\E7b-cifar100-resnet18-s42-entropy\\test_predictions.npz",
+    "sha256": "da7a04c70e4bb280a3d97788aeef320818a52e165f1d8dc4a4b9c3ac8f80e7bc"
+  },
+  "examples": 10000,
+  "elapsed_sec": 503.39552570000023,
+  "fp32_accuracy": 0.8247,
+  "ptq_accuracy": 0.8257,
+  "fp32_macro_f1": 0.8249628771830664,
+  "ptq_macro_f1": 0.8261593342261709
+}

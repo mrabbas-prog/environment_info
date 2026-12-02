@@ -1,0 +1,10 @@
+{
+  "experiment": "E9",
+  "status": "complete",
+  "protocol_signature": "554d94d16bfe9b8a2e6105bb2eea8c22ba4973cf1da0f5bd20fbf2e8580d8828",
+  "planned_sessions": 960,
+  "updated_at": "2026-11-26T19:31:37.474376+05:00",
+  "successful_sessions": 960,
+  "record_rows": 960,
+  "failed_attempts": 0
+}

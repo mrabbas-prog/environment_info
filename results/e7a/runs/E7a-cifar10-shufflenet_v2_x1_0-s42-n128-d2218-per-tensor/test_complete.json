@@ -1,0 +1,13 @@
+{
+  "signature": "2b9ec4a358936aec330a5d27aa0be51711f487c55dd8e130338ef3de28008004",
+  "predictions": {
+    "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n128-d2218-per-tensor\\test_predictions.npz",
+    "sha256": "508038ce443e8cbe7def4d49dcd1c4317b216296a6b29bdfeb73d839fed6b22e"
+  },
+  "examples": 10000,
+  "elapsed_sec": 113.69665969999915,
+  "fp32_accuracy": 0.9406,
+  "ptq_accuracy": 0.6336,
+  "fp32_macro_f1": 0.9405891902587218,
+  "ptq_macro_f1": 0.6200846568122595
+}

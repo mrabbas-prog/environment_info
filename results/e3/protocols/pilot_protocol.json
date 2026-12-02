@@ -1,0 +1,176 @@
+{
+  "experiment_id": "E3",
+  "status": "complete_frozen_with_degraded_conditions",
+  "created_at": "2026-11-04",
+  "purpose": "Bounded validation-only pilot to select main PTQ and QAT settings before E4 and E5.",
+  "execution_decision": {
+    "scope": "Full matrix",
+    "confirmed_by_user": true,
+    "confirmed_at": "2026-11-04",
+    "note": "The user chose to continue the full candidate matrix after being informed that an initial 512-image entropy conversion took about 312 seconds and the full screen may take several hours."
+  },
+  "resource_safeguards": {
+    "pytorch_cpu_threads": 1,
+    "onnxruntime_intra_op_threads": 1,
+    "onnxruntime_inter_op_threads": 1,
+    "onnxruntime_execution_mode": "sequential",
+    "process_priority_windows": "below normal",
+    "calibration_preprocessing": "stream calibration batches instead of retaining all resized tensors in memory",
+    "default_calibration_batch_size": 8,
+    "default_validation_batch_size": 4,
+    "validation_onnxruntime_memory_arena": false,
+    "validation_onnxruntime_memory_pattern": false,
+    "candidate_process_isolation": "one candidate per fresh child process; wait for child exit before launching the next",
+    "controller_preloads_candidate_datasets": false,
+    "windows_job_object_process_memory_limit_gib": 5,
+    "minimum_free_physical_memory_gib_before_start": 10,
+    "minimum_free_physical_memory_gib_while_running": 5,
+    "terminate_worker_when_free_memory_below_reserve": true,
+    "refuse_to_run_without_hard_memory_limit": true,
+    "worker_verifies_job_membership_before_loading_pytorch": true,
+    "cuda_allocator": "expandable_segments enabled for workers unless explicitly configured",
+    "failed_candidate_resume": "do not retry failed rows by default; retry only with --retry-failed-stage"
+  },
+  "invariants": {
+    "primary_profile": "ImageNet-pretrained E2 checkpoints at 224x224",
+    "training_split": "Stratified 45,000-example CIFAR training partition from the fixed split seed 42",
+    "validation_split": "Fixed stratified 1,000-example subset of the 5,000-example validation partition; 100 examples per class for CIFAR-10 and 10 per class for CIFAR-100",
+    "test_data": "Not loaded or accessed during E3 selection",
+    "checkpoint_seed": 42,
+    "calibration_source": "Training partition only; exact class-stratified subsets",
+    "ptq_weight_granularity": "Per-channel (granularity comparison is reserved for E7a)",
+    "accuracy_gate": "Validation accuracy loss no greater than 2 percentage points versus matching E2 FP32 checkpoint",
+    "quantized_kernel_gate": "At least 90 percent of counted Conv/Gemm kernels in the ONNX Runtime optimized graph are quantized",
+    "gate_handling": "Runnable candidates missing either gate remain in the results and are labelled DEGRADED; thresholds are not used on test data and do not imply a latency speedup"
+  },
+  "ptq_screen": {
+    "scope": "All 8 architecture/dataset pairs using their seed-42 E2 checkpoint",
+    "stage_1": {
+      "name": "calibration_algorithm",
+      "candidates": [
+        "MinMax",
+        "Entropy",
+        "Percentile"
+      ],
+      "calibration_size": 512,
+      "activation_type": "u8",
+      "reduce_range": false,
+      "weight_granularity": "per-channel",
+      "maximum_conversions": 24
+    },
+    "stage_2": {
+      "name": "calibration_size",
+      "candidates": [
+        128,
+        512,
+        2048
+      ],
+      "algorithm": "Selected in stage 1",
+      "activation_type": "u8",
+      "reduce_range": false,
+      "weight_granularity": "per-channel",
+      "maximum_additional_conversions": 16
+    },
+    "stage_3": {
+      "name": "activation_type_and_reduce_range",
+      "candidates": [
+        {
+          "activation_type": "u8",
+          "reduce_range": false
+        },
+        {
+          "activation_type": "s8",
+          "reduce_range": false
+        },
+        {
+          "activation_type": "u8",
+          "reduce_range": true
+        },
+        {
+          "activation_type": "s8",
+          "reduce_range": true
+        }
+      ],
+      "algorithm": "Selected in stage 1",
+      "calibration_size": "Selected in stage 2",
+      "weight_granularity": "per-channel",
+      "maximum_conversions": 32
+    },
+    "selection_rule": "At each stage, rank common settings across all 8 pairs by (1) most pairs passing both frozen validation gates, (2) lowest mean non-negative validation accuracy loss in percentage points, then (3) highest mean ONNX Runtime quantized-kernel coverage. Preserve all per-pair outcomes and exceptions."
+  },
+  "qat_learning_rate_screen": {
+    "pairs": [
+      {
+        "architecture": "resnet18",
+        "dataset": "cifar10",
+        "seed": 42
+      },
+      {
+        "architecture": "efficientnet_b0",
+        "dataset": "cifar100",
+        "seed": 42
+      }
+    ],
+    "learning_rates": [
+      0.001,
+      0.0001
+    ],
+    "epochs_per_candidate": 1,
+    "batch_size": 16,
+    "batch_size_note": "Reduced from 128 after the QAT probes exceeded available CUDA memory at 224x224; fixed across both architectures and learning rates, and recorded per result row.",
+    "optimizer": "SGD",
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "maximum_runs": 4,
+    "selection_rule": "Rank common learning rates across the two pairs by (1) most pairs passing both frozen validation gates, (2) lowest mean non-negative validation accuracy loss, then (3) lower mean QAT training time. E6 separately evaluates the 1/3/5/10 epoch budgets."
+  },
+  "expected_run_count": {
+    "ptq_maximum": 72,
+    "qat_maximum": 4,
+    "total_maximum": 76,
+    "note": "The PTQ stage-3 maximum includes rerunning all four runtime settings when the selected calibration size is not 512; already-run equivalent candidates are reused."
+  },
+  "status_fields": {
+    "ptq_selection": "MinMax",
+    "calibration_size_selection": 128,
+    "runtime_selection": {
+      "activation_type": "u8",
+      "reduce_range": true
+    },
+    "qat_learning_rate_selection": 0.0001,
+    "qat_epochs": 1,
+    "frozen_for_e4_e5": true
+  },
+  "started_at": "2026-11-04",
+  "completed_at": "2026-11-05T13:38:35.624517+05:00",
+  "historical_execution_notes": [
+    {
+      "field": "pause_note",
+      "value": "Resume through the controller; failed candidate rows are skipped unless their stage is explicitly named with --retry-failed-stage."
+    },
+    {
+      "field": "paused_at",
+      "value": "2026-11-04T20:49:00+05:00"
+    },
+    {
+      "field": "latest_pause_note",
+      "value": "All 68 result rows are saved; all four QAT probes failed with CUDA OOM at batch size 128 (ResNet-18 requested another 98 MiB; EfficientNet-B0 requested another 588 MiB). QAT now uses batch size 16, fixed across pairs and learning rates, and records the batch size per row. The repeated FixedQParamsObserver QConfig messages are warnings from FX preparation and are separate from the CUDA OOM. Retry QAT with --retry-failed-stage qat_learning_rate only after the 10 GiB system memory preflight passes. No selected_settings.json exists."
+    }
+  ],
+  "completion_review": {
+    "protocol_amendment": "results/e3/protocols/qat_inference_review.json",
+    "settings": "results\\e3\\selected_settings.json",
+    "main_qat_epochs": 1,
+    "main_epoch_policy": "One epoch is the only E3 training budget evaluated. E6 is a later sensitivity study; it cannot retune this main budget after test evaluation.",
+    "original_status_counts": {
+      "PASS": 15,
+      "FAIL": 14,
+      "DEGRADED": 39
+    },
+    "corrected_export_status_counts": {
+      "DEGRADED": 3,
+      "PASS": 1
+    },
+    "test_evaluations": 0
+  }
+}

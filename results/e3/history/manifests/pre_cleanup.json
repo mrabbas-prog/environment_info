@@ -1,0 +1,471 @@
+{
+  "experiment_id": "E3",
+  "completed_at": "2026-11-05T13:38:35.624517+05:00",
+  "test_evaluations": 0,
+  "files": [
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\ptq-cifar10-mobilenet_v2-minmax-n512-u8-rr0.onnx",
+      "sha256": "4a1dc18e2bc1a9b3058d7a01e199fe6a960c5793432d01ece653952d8c5829d1"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-entropy-n512-u8-rr0.onnx",
+      "sha256": "4ee19ce60e29cede87115482d7cc99bcda6fe78bbcda77bc26d8dcae990791c0"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-minmax-n128-u8-rr0.onnx",
+      "sha256": "e421690699f9f73d1b1c64115ba9c9caff8f46e4bffe895a5ce385ef12f47446"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-minmax-n512-u8-rr0.onnx",
+      "sha256": "4ee19ce60e29cede87115482d7cc99bcda6fe78bbcda77bc26d8dcae990791c0"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-percentile-n512-u8-rr0.onnx",
+      "sha256": "74112552ac494618834899c8b813c38de6e5451175c69f2fbe2b9c2177bf0144"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\baseline_data.py",
+      "sha256": "7d470086a122fbc1ddd0f73279164ae5a7897f281f30529af0d91e131e9200ed"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\data.py",
+      "sha256": "c0134615a1a39624442dc03ddd17e1aa6368a8d47f916e11a05f0f8f2cd22df5"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e3_pilot.py",
+      "sha256": "32a1dea66ee927ecd5bef6259a5351b973cfd0f76217374a3b041cf57729c244"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e3_review.py",
+      "sha256": "0db9f48022eddd543e0d4f139e6d59d30d617d87926a35e7f0e2a0f943a2ccb5"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\evaluation.py",
+      "sha256": "bb4ff4c541718ad39b3d5c2a8324f9d3d045649867fbdcec4f763251372f905a"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\models.py",
+      "sha256": "2e5ab28cd931a301246a28b560b65a21e1a50903b6b69603b9493411a6f3636b"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\onnx_utils.py",
+      "sha256": "97eb6b5799914a9921c1fd21203fc158cd9924b926ae8b2119a0f6462339380d"
+    },
+    {
+      "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\training.py",
+      "sha256": "8892a90ac8914fce89309b5dc75374b00b1fd191a23bfc81ff2e814eadd2b8fc"
+    },
+    {
+      "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\best_fp32.pt",
+      "sha256": "0b540aed1fe313d95ad6dc146d41f05fbe10a66dec08254f9b0b89bc19497668"
+    },
+    {
+      "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\run_summary.json",
+      "sha256": "eb89b50520e0b187d3fe1684249fb4040a0780f7631e917b14c3bd23778d42d4"
+    },
+    {
+      "path": "results\\e2\\cifar100\\mobilenet_v2\\seed_42\\best_fp32.pt",
+      "sha256": "38ca7627df97aea58b09584b233c84e641ef58b1880d5d014a017ce06e8dccfd"
+    },
+    {
+      "path": "results\\e2\\cifar100\\mobilenet_v2\\seed_42\\run_summary.json",
+      "sha256": "8d9a7a431cd17e763237a8b454926b20945c640dc2ccd126d46ee625945522d5"
+    },
+    {
+      "path": "results\\e2\\cifar100\\resnet18\\seed_42\\best_fp32.pt",
+      "sha256": "df974fbd9f89eada1126aef7039586781e8e6a4b1c6da4506027b071d7d58f7a"
+    },
+    {
+      "path": "results\\e2\\cifar100\\resnet18\\seed_42\\run_summary.json",
+      "sha256": "f4df599c42e8049adefaec19ea94c29c974d04f49a83792d4dbc00f71942d65e"
+    },
+    {
+      "path": "results\\e2\\cifar100\\shufflenet_v2_x1_0\\seed_42\\best_fp32.pt",
+      "sha256": "c5cfb2ad5342455a4c665c83533e8cdde9e40b181c72594e61c444a7e800e76a"
+    },
+    {
+      "path": "results\\e2\\cifar100\\shufflenet_v2_x1_0\\seed_42\\run_summary.json",
+      "sha256": "cc01ae09435720bd0ea0e4021f3431804e187cba480d73576c4f3c1b46589b3d"
+    },
+    {
+      "path": "results\\e2\\cifar10\\efficientnet_b0\\seed_42\\best_fp32.pt",
+      "sha256": "083467a6b74c6ee9cdde501e73ee026d2b213a8380bdc082916329c5754c105d"
+    },
+    {
+      "path": "results\\e2\\cifar10\\efficientnet_b0\\seed_42\\run_summary.json",
+      "sha256": "1f32ed244fcd0342761f36cb557f378f6bb74a22e5904004d6b510307ecb68ad"
+    },
+    {
+      "path": "results\\e2\\cifar10\\mobilenet_v2\\seed_42\\best_fp32.pt",
+      "sha256": "3be6a8981f90ea8c5ee35d98d4b10a12864ad7400dfb30ff724e07698e05f1eb"
+    },
+    {
+      "path": "results\\e2\\cifar10\\mobilenet_v2\\seed_42\\run_summary.json",
+      "sha256": "3b13784d00f67f1641ea4cc7fc8644305210227192b956555c6957dbda97c491"
+    },
+    {
+      "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+      "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+    },
+    {
+      "path": "results\\e2\\cifar10\\resnet18\\seed_42\\run_summary.json",
+      "sha256": "a166a6ea286f3771bf801db34aecbc18f85a8fa8e0cfbb898fd638121b001547"
+    },
+    {
+      "path": "results\\e2\\cifar10\\shufflenet_v2_x1_0\\seed_42\\best_fp32.pt",
+      "sha256": "3e736c0e3c68c6ede3256f79f4cae65b53c4fcfa902fbcf930ec06610ad0192e"
+    },
+    {
+      "path": "results\\e2\\cifar10\\shufflenet_v2_x1_0\\seed_42\\run_summary.json",
+      "sha256": "92a618bacce9b82daeb2f8042f50159b6b49a5a0172dbcb9ab282ed5e14501c7"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\fp32.onnx",
+      "sha256": "3f61a28b268c29d446e302c3c23f7190e6dd0e8222d8ae4555380f9fd014700f"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\ptq-cifar100-efficientnet_b0-minmax-n128-s8-rr0.onnx",
+      "sha256": "fe3e006cb67a562a8efa0302ea71516b8fec30ea5500366519dd3a7faa6a1604"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\ptq-cifar100-efficientnet_b0-minmax-n128-s8-rr1.onnx",
+      "sha256": "2b697814c5db033d2fb4162a964a18662c639356a323387421c001dbc8edbe7f"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\ptq-cifar100-efficientnet_b0-minmax-n128-u8-rr0.onnx",
+      "sha256": "b8bc7cef68c45c3d61acbc5dc9c4f43e81a50b699bf968065196b9f117ae8e48"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\ptq-cifar100-efficientnet_b0-minmax-n128-u8-rr1.onnx",
+      "sha256": "ad3a96fb315c5f12c62499b1385374099cc0013c84925e26cfcf2bac19330b4d"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\ptq-cifar100-efficientnet_b0-minmax-n2048-u8-rr0.onnx",
+      "sha256": "003445317f57dec3384e8cc7005e240711ea6c73312eb0d7f41c41b46e1d7274"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\ptq-cifar100-efficientnet_b0-minmax-n512-u8-rr0.onnx",
+      "sha256": "7ec49e9e3c493d3a2b28a8fc0458fc385c5499b316fb22cacf425cfa471e72f9"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "sha256": "b5200c5e8d75ac3e28b46b4446a22f6b43b7cb7583d3b21ea3207e26ce7861b4"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "sha256": "1e2468587191cd265d9bc715e0070de3d160880567e9e4be23954bd39a5c95e6"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "sha256": "6df1b2839b9b128da26ca1cec6289dd0c4d7906a407bc34e5ba429890574c26e"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "sha256": "b8d27b191b975d744815c108deea515363303f41ec5e6cf8e7d15af549dce20e"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\mobilenet_v2\\seed_42\\fp32.onnx",
+      "sha256": "fc4257695a8d02c057c194e4f32c556b314b1ea3e55510d1b973b94429a2d5c9"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\mobilenet_v2\\seed_42\\ptq-cifar100-mobilenet_v2-minmax-n128-s8-rr0.onnx",
+      "sha256": "9a04a2e9822659350ff2bb8eaaf94d19b4a8dc7a8f3b5b798a33ceae6de21e3b"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\mobilenet_v2\\seed_42\\ptq-cifar100-mobilenet_v2-minmax-n128-s8-rr1.onnx",
+      "sha256": "445b91a0d1b6593fe02f0e4d2f8ff51ad26c5b3f4ceac9716ee5743fc35538d8"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\mobilenet_v2\\seed_42\\ptq-cifar100-mobilenet_v2-minmax-n128-u8-rr0.onnx",
+      "sha256": "515c0ea1dea153dcc5476e65c5d48dd8022a381714570bd23c11ab29a0654ad4"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\mobilenet_v2\\seed_42\\ptq-cifar100-mobilenet_v2-minmax-n128-u8-rr1.onnx",
+      "sha256": "95c51c1e1ada4e7181e6d3e6f62607ec17328a639322e8b2b0f918bd53223d14"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\mobilenet_v2\\seed_42\\ptq-cifar100-mobilenet_v2-minmax-n2048-u8-rr0.onnx",
+      "sha256": "62dfbcb98a4a9054cf83ba2ebf29db228d128105d43a2b9708383f8950196a42"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\mobilenet_v2\\seed_42\\ptq-cifar100-mobilenet_v2-minmax-n512-u8-rr0.onnx",
+      "sha256": "afd3fd6778e8fd7577cd08541c6e724a5d0a8c6fb4c9f70c1a27114310316800"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\fp32.onnx",
+      "sha256": "1986653c8451bcd0a425ca38edc5019ceb62557adc95f84ad623166185213ade"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\ptq-cifar100-resnet18-minmax-n128-s8-rr0.onnx",
+      "sha256": "fd554d297eafa36427904b4e1e5f21a88b72782e6346b54b063da490897544ee"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\ptq-cifar100-resnet18-minmax-n128-s8-rr1.onnx",
+      "sha256": "d36bdf300ef9884eb54fb6cd8244ad71fc72fc906c9d93ac2ff2be18b0173b65"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\ptq-cifar100-resnet18-minmax-n128-u8-rr0.onnx",
+      "sha256": "81cec53c989dc76ef970f4209b8d33b3f58f9068f9dfd4751cb7de7b36782200"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\ptq-cifar100-resnet18-minmax-n128-u8-rr1.onnx",
+      "sha256": "ac1a5a040d0bf88110cd3765235a08ddfae732214e212ac5f3f28ea73231a42f"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\ptq-cifar100-resnet18-minmax-n2048-u8-rr0.onnx",
+      "sha256": "9bc0dc4f5e8070b05664bc169c5024a3891be54053e953ce15ae6d6682477eec"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\resnet18\\seed_42\\ptq-cifar100-resnet18-minmax-n512-u8-rr0.onnx",
+      "sha256": "fd7a2d61ca536c91dff3c65053d8a5c016327c9c5fb75c1fd1d26e36a931bd30"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+      "sha256": "abd609d0a2d2130c9d1f1cee86deefeedd4aebb1e4f710d59bd79ca9834d6dd1"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar100-shufflenet_v2_x1_0-minmax-n128-s8-rr0.onnx",
+      "sha256": "5df1295450a70fe641ba9f7ec98a11502c423c61f8b667f00c9af4b7776f9f71"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar100-shufflenet_v2_x1_0-minmax-n128-s8-rr1.onnx",
+      "sha256": "7a9d0157f0e2c930ccb0a73f5e9c0472798232dca0ef50f1c40adde52d2c47df"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar100-shufflenet_v2_x1_0-minmax-n128-u8-rr0.onnx",
+      "sha256": "0e9ae0a7d1b2a423b66cc50275335790bd194d5b07677555502d40d4b9aec3d1"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar100-shufflenet_v2_x1_0-minmax-n128-u8-rr1.onnx",
+      "sha256": "b1e434a8f7eca3019ed3113c48125ec487326d510d4f5b6178dc1b48ff5472c1"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar100-shufflenet_v2_x1_0-minmax-n2048-u8-rr0.onnx",
+      "sha256": "3d4f3db6e6700ae0e946565e04941577c037b40a507aec538a272f2774ae1727"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar100-shufflenet_v2_x1_0-minmax-n512-u8-rr0.onnx",
+      "sha256": "11197f5ee1988b19b665fe8cc6668ecfbfb9bb5aee81e1b497fa346c65dc717d"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\fp32.onnx",
+      "sha256": "73973cbceebe762d310676919e7309705dcbbaaddec46352a3e9ebd7976efaba"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\ptq-cifar10-efficientnet_b0-minmax-n128-s8-rr0.onnx",
+      "sha256": "5b617b1f5fe5f6c53eedc034a8022677854d7c733cb43be60b5b487cb9f81493"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\ptq-cifar10-efficientnet_b0-minmax-n128-s8-rr1.onnx",
+      "sha256": "878e95f4130fe000eefaf4773f6cf5592af44fc77eab4a6af105226d15c3a08c"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\ptq-cifar10-efficientnet_b0-minmax-n128-u8-rr0.onnx",
+      "sha256": "8f2c54ff644bc92fc10913850d7a9e04eedf23c192810e19b94f093353b574e3"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\ptq-cifar10-efficientnet_b0-minmax-n128-u8-rr1.onnx",
+      "sha256": "05c7b1668fe89481474afc82344a984cc89febdf79154244e06efc62c59b244c"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\ptq-cifar10-efficientnet_b0-minmax-n2048-u8-rr0.onnx",
+      "sha256": "cbd3527b5d5c5cf82995397f6611a6a855eef340aa8348d4df4f46650873e744"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\ptq-cifar10-efficientnet_b0-minmax-n512-u8-rr0.onnx",
+      "sha256": "0c3b0b6722455e4fc59a213b18028e9e3654f189e09c848b677f51e3bcb8e07a"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\fp32.onnx",
+      "sha256": "3f96e5664f6cc05087426162d498b4fea8e9a6fa07c73b57ea260fd5f6102797"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\ptq-cifar10-mobilenet_v2-minmax-n128-s8-rr0.onnx",
+      "sha256": "2a76661ad0af1d4590009d99fd2b372389c936f0f284beed515f7bebd2a2ddf8"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\ptq-cifar10-mobilenet_v2-minmax-n128-s8-rr1.onnx",
+      "sha256": "6247d312ec8b88653adb6a0287a9c5793ade34e5dc97dad598691feaa4bf9df5"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\ptq-cifar10-mobilenet_v2-minmax-n128-u8-rr0.onnx",
+      "sha256": "d1e45d5725c1fd313a46d91f4f233cfd9238f116641ce06819bfa2606620c60d"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\ptq-cifar10-mobilenet_v2-minmax-n128-u8-rr1.onnx",
+      "sha256": "a9e71c6bbb1e733ebecbd159c84a4ced48b8928a6833b1d01613093cdbd10c51"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\ptq-cifar10-mobilenet_v2-minmax-n2048-u8-rr0.onnx",
+      "sha256": "c06908008492f33214861d692eff93c3ebb0b253cf612733db51f2f1df106f18"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\fp32.onnx",
+      "sha256": "a0722cc75af0b8f56c1b7be4b89f8c0bac57815635ff8b64f0805cb6d104233a"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-minmax-n128-s8-rr0.onnx",
+      "sha256": "da952be8742bf83f641fca0501ec446a1a29dd4abbd6d8a200574ecbc8f277b8"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-minmax-n128-s8-rr1.onnx",
+      "sha256": "0fc9058ac2a99715aee0e3393669b93e5ef05d98e9942c5a392d1c8a9e72e3bf"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-minmax-n128-u8-rr1.onnx",
+      "sha256": "16566ce29c8f8bfe26be994f349d0cf0d1ce2b2cfb4f954ca7610b0384eeb114"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-minmax-n2048-u8-rr0.onnx",
+      "sha256": "ea4f741999497fd1d1e6dde64d2a0f449f84bf607479d995b4931bd3f6de007c"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.0001-cifar10-resnet18-seed42-epoch1.onnx",
+      "sha256": "3aefd17ac63c43ee2a1f0e8c709cb84c7e309caf98cf7e16f1776216856517d6"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.0001-cifar10-resnet18-seed42-epoch1.pt",
+      "sha256": "a4a578a702c921f20c4492f58e212898bbbbe6fb5594bb4afd1182bd523a714a"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.001-cifar10-resnet18-seed42-epoch1.onnx",
+      "sha256": "c1dcc7fcb8ee603c9b0658a788012bea6ac70ba53913310cca2e012b516be682"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.001-cifar10-resnet18-seed42-epoch1.pt",
+      "sha256": "dc031146f1c86e75878a4cf32b4a8245ed9b816a851d324d6a79d956a2fe8cb5"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+      "sha256": "5074865afd6c8e95a941313cf9179359656bf3bb0b1b8e9f23efb39f6ce6bfbf"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar10-shufflenet_v2_x1_0-minmax-n128-s8-rr0.onnx",
+      "sha256": "69f554b40b7d30ffbe474e3b00dc45ed3590dd2337a1c1e9953ee236b44312a8"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar10-shufflenet_v2_x1_0-minmax-n128-s8-rr1.onnx",
+      "sha256": "b8f1d6f3b0f75b3bcfd16ea7596b684f8221e13e4092abc39382bc5843351e24"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar10-shufflenet_v2_x1_0-minmax-n128-u8-rr0.onnx",
+      "sha256": "c5471bf39953737bbdbab62683ef4c43ac8e611ffaecc0a84f76851d3992cbe0"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar10-shufflenet_v2_x1_0-minmax-n128-u8-rr1.onnx",
+      "sha256": "fd53d4233e3755c9e69e54d716e84ce77caf982596e3f8a454bcec673ac777de"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar10-shufflenet_v2_x1_0-minmax-n2048-u8-rr0.onnx",
+      "sha256": "89199680e9af82f5faf0f7a1cb5d7ce11dfc76e996a552d034eb2e2527f063d2"
+    },
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\ptq-cifar10-shufflenet_v2_x1_0-minmax-n512-u8-rr0.onnx",
+      "sha256": "5c87ea52c7a2b843362ec195067d4e909bcf71c4c0778a121470e8507d3e1ab7"
+    },
+    {
+      "path": "results\\e3\\data_manifest.json",
+      "sha256": "d88a12d9e4dc13833c6d375b398148bb77c5e299cf6b83978eb3cbfe5cc63906"
+    },
+    {
+      "path": "results\\e3\\failure_log.csv",
+      "sha256": "ffd3a9221f638b3caa70ef85c68d98053c6816fd73e3765dda9b538463d4064f"
+    },
+    {
+      "path": "results\\e3\\inference_graph_audit.json",
+      "sha256": "3bf02ea7006a0396d2c1a2ad7f97d4cbeb6d45105df30e7b012eb76f505a1bab"
+    },
+    {
+      "path": "results\\e3\\pilot_protocol.json",
+      "sha256": "a97207a918bfa3ca6846468d6f7840372752353418837befc10632cc860cefbe"
+    },
+    {
+      "path": "results\\e3\\pilot_results.csv",
+      "sha256": "8d2da73d4bc9befaaa278355aa10e6d0e6c54388e9bd44c0388ef22187882d36"
+    },
+    {
+      "path": "results\\e3\\pilot_state.json",
+      "sha256": "94aae84e754cefe86f4e8a9723f3c726d3a2434faa639347df89a841cc6eb08c"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "sha256": "1d019e7534452a4c84f1aa01973c0cff24e271002f8ff226eabb1681371a771c"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "sha256": "1e2468587191cd265d9bc715e0070de3d160880567e9e4be23954bd39a5c95e6"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "sha256": "3c4bdeb07d2bea4027baf7cf7281defb29c45029c592eed4ce68adf5bfe3fa14"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "sha256": "b8d27b191b975d744815c108deea515363303f41ec5e6cf8e7d15af549dce20e"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.0001-cifar10-resnet18-seed42-epoch1.onnx",
+      "sha256": "7a5febaf32aac43f8cb78067974abcafd006c32f3cb2954e5953b36bb56ac10d"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.0001-cifar10-resnet18-seed42-epoch1.pt",
+      "sha256": "a4a578a702c921f20c4492f58e212898bbbbe6fb5594bb4afd1182bd523a714a"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.001-cifar10-resnet18-seed42-epoch1.onnx",
+      "sha256": "f288682cef3aed334c9807ec9945f8affc67f52e7c03a28f1fb0d41633c28794"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.001-cifar10-resnet18-seed42-epoch1.pt",
+      "sha256": "dc031146f1c86e75878a4cf32b4a8245ed9b816a851d324d6a79d956a2fe8cb5"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\pilot_protocol.json",
+      "sha256": "1f80584afadd2b386b50cf797d71fbdf02595126e7da4e2ecdc05a3e25287b4b"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\pilot_results.csv",
+      "sha256": "8654bb229aa255a9ef1468f82171146523527c5b9ed62ae44d12a38927d392de"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\pilot_state.json",
+      "sha256": "1656caf3fd5aeefdde30f10396a227de4206b65d89d84c6d7fd2555951fd4f2e"
+    },
+    {
+      "path": "results\\e3\\qat_inference_review\\review_protocol.json",
+      "sha256": "131dd8fe6f857ec8f5252f32edec3882a60541d89e5bc971521b5fc7913a2919"
+    },
+    {
+      "path": "results\\e3\\selected_settings.json",
+      "sha256": "e01436caee489b4ddbd219e1ba05bd0b539acc2ed75cae1f08a5243cb1bc7cb3"
+    },
+    {
+      "path": "results\\e3\\summary.md",
+      "sha256": "24ef01ba255e2c0b16c87ddc2ae8ffedfcadd80025f657c1b324470e22dfe79d"
+    },
+    {
+      "path": "results\\e3\\completion_manifest_revision1.json",
+      "sha256": "ccfcb23e5d696f1c818939f56ef560df04557b4dd0b8bd9142d6df0aa0ad395b"
+    }
+  ],
+  "editorial_revisions": [
+    {
+      "recorded_at": "2026-11-05T13:42:11.730226+05:00",
+      "previous_manifest_sha256": "ccfcb23e5d696f1c818939f56ef560df04557b4dd0b8bd9142d6df0aa0ad395b",
+      "previous_manifest_path": "results\\e3\\completion_manifest_revision1.json",
+      "reason": "Clarify that CPU re-evaluations are raw measurements while final rankings retain the original E3 FP32 accuracy anchors. Outcomes, thresholds, rankings and frozen settings are unchanged.",
+      "changed_files": [
+        {
+          "path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e3_review.py",
+          "previous_sha256": "e2d0ffabb9028b4bb02a22134b6f79e44ff558bf3947d69ee4d2791bdf06174b",
+          "new_sha256": "0db9f48022eddd543e0d4f139e6d59d30d617d87926a35e7f0e2a0f943a2ccb5"
+        },
+        {
+          "path": "results\\e3\\summary.md",
+          "previous_sha256": "3dfb13dd10f9308144e6845ff822e467858a1c2610d8386abcdfd2de15423895",
+          "new_sha256": "24ef01ba255e2c0b16c87ddc2ae8ffedfcadd80025f657c1b324470e22dfe79d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "recorded_at": "2026-11-18T18:28:56.430107+05:00",
+    "reason": "Recovery controller changes required updating the runner input hash; fixed scientific settings and run grid are unchanged.",
+    "input_path": "D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+    "previous_input_sha256": "0a52d55407bfcd0cac93110214cf2bfe671c43fae1026948fa42ae980b8e7cad",
+    "current_input_sha256": "c6e2c9cd84cc47cf6919a754697aa8562b03076365b00fdb23d0c4ebd126db7f",
+    "previous_signature": "fb2e9b37b81d8531c71e57a7a568d8580215168eca2f57da6c2fe77e37d8ffe5",
+    "current_signature": "76abcd4a8985225788713737c6b79ba5e64a12ce41f35caa6739f719112e51ec",
+    "retry_worker_cap_gib": 6.0,
+    "system_reserve_gib": 5.0,
+    "recovery_launcher_sha256": "5daa64e8e8ac3a55def8437674136d54190d8cbe19eba74a636d2c7323ea5842"
+  }
+]

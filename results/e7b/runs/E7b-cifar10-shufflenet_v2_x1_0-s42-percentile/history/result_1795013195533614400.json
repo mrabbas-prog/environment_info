@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-shufflenet_v2_x1_0-s42-percentile",
+  "pair_id": "cifar10-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "5c23575c6f516f3faac73e58081719ba0c4562069007e5cdd62a3c68b74ebce2",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:17:28.689024+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "c5ffa7084223021e864147af136e342c88b621450c9b7c8b7f60cc22ed663786"
+}

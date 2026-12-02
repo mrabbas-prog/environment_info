@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar10-resnet18-s2026",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 2026,
+  "signature": "e09a3e1fc0d60804c9572449078df2c9ca7fdf650f691dad7d0b31b998a0f23d",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:29:46.571923+05:00",
+  "error": "ValidationError: Nodes in a graph must be topologically sorted, however input 'graph_input_cast_0' of node: \nname: /conv1/Conv OpType: Conv\n is not output of any previous nodes.",
+  "content_sha256": "648976a65669010362f59eda3b1830784bad59a251041d36182ae89ea75a2eb3"
+}

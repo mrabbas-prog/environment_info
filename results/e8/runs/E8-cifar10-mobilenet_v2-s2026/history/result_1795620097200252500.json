@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar10-mobilenet_v2-s2026",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 2026,
+  "signature": "8e7f81b913990a6c5b8ff0420b6e59b090d0ea2ece508b430e6ef242882005cf",
+  "status": "FAIL",
+  "completed_at": "2026-11-25T20:03:31.747808+05:00",
+  "error": "CalledProcessError: Command '['C:\\\\Users\\\\ASUS\\\\anaconda3\\\\envs\\\\quantenv\\\\python.exe', 'D:\\\\Bilal Ahmad\\\\environment_info\\\\e8_main_fp16.py', '--worker-eval-run-id', 'E8-cifar10-mobilenet_v2-s2026', '--out-dir', 'results/e8', '--data-root', 'data']' returned non-zero exit status 1.",
+  "content_sha256": "86e97e63d190b6ea585de618d511acff6517eda06cba861eeb95a1b4746bcfde"
+}

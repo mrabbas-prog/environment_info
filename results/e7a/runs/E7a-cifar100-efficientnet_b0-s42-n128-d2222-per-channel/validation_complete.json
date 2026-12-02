@@ -1,0 +1,13 @@
+{
+  "signature": "69ca7aca15010820105115d12390af3207824bd0e777ed9e219e6de8df55d6a5",
+  "predictions": {
+    "path": "results\\e7a\\runs\\E7a-cifar100-efficientnet_b0-s42-n128-d2222-per-channel\\validation_predictions.npz",
+    "sha256": "8d84f1d02175205b767a8ca9360562e3c12498a7369888a50fee3f93c3c7abdd"
+  },
+  "examples": 5000,
+  "elapsed_sec": 166.96708779999972,
+  "fp32_accuracy": 0.8538,
+  "ptq_accuracy": 0.1814,
+  "fp32_macro_f1": 0.8534269754248003,
+  "ptq_macro_f1": 0.16511889882827724
+}

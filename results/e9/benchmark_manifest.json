@@ -1,0 +1,102 @@
+{
+  "experiment": "E9",
+  "status": "complete",
+  "completed_at": "2026-11-26T19:31:37.474376+05:00",
+  "protocol_signature": "554d94d16bfe9b8a2e6105bb2eea8c22ba4973cf1da0f5bd20fbf2e8580d8828",
+  "planned_sessions": 960,
+  "successful_sessions": 960,
+  "failed_attempts": 0,
+  "latency_sample_rows": 96000,
+  "files": [
+    {
+      "path": "results/e9/protocol.json",
+      "bytes": 53617,
+      "sha256": "3072b5f31268cff440b968f06512c273ff984f494c4006c4d5a8acdeb2bca480"
+    },
+    {
+      "path": "results/e9/benchmark_state.json",
+      "bytes": 306,
+      "sha256": "2e5581db850dada3fcabdf4369804f7633f9e57a562bb0a0667c3731b06f53c8"
+    },
+    {
+      "path": "results/e9/records/session_results.csv",
+      "bytes": 1049129,
+      "sha256": "21e4260468d70714b77c47b68834414ed67c90fd1c4f3423168a37b7ed2f5023"
+    },
+    {
+      "path": "results/e9/records/latency_samples.csv",
+      "bytes": 6705879,
+      "sha256": "f8212c1aca7deb9b219b0d9e48179d8071ff636a2aa348e48babefd9d5de889e"
+    },
+    {
+      "path": "results/e9/records/idle_log.csv",
+      "bytes": 437,
+      "sha256": "26eb6bc6897abcb89ca2b5b77cb8130b6e568a667962ef29053c75a410134ec3"
+    },
+    {
+      "path": "results/e9/records/e9_0_smoke.csv",
+      "bytes": 22317,
+      "sha256": "815ee38d2a05171787ff2dc2099ff63780b2703f9f3dad47cfc37cf5c9b58209"
+    },
+    {
+      "path": "results/e9/records/e9_runner_smoke.json",
+      "bytes": 797,
+      "sha256": "356adbd728d93f1aec26d0ed5b62e48eee00bc9a606345aa21e43b0a48efb2fd"
+    },
+    {
+      "path": "results/e9/records/summary_by_condition.csv",
+      "bytes": 20906,
+      "sha256": "cc393c411f451639e775610099779c5204c43e5b737efa718ebf82bc1ad89089"
+    },
+    {
+      "path": "results/e9/records/paired_method_ratios.csv",
+      "bytes": 989,
+      "sha256": "567307f60c19b8bd84fb28f319007cadfbbcb418756f3d6f29607aed82e720e6"
+    },
+    {
+      "path": "results/e9/records/e9_summary.csv",
+      "bytes": 89467,
+      "sha256": "bb75d8ae2ee02635e87c2c0d16d2de72ecd05a097a6477014b9aadc36a9f10e2"
+    },
+    {
+      "path": "results/e9/summary.md",
+      "bytes": 2957,
+      "sha256": "ef51c7a96b15db17906028e4062f2b59db17c8f3fa8aa548cbadbc632320f198"
+    },
+    {
+      "path": "results/e9/README.md",
+      "bytes": 2512,
+      "sha256": "4ea8d3be15645de75b3edf42270cce86884771472ce63aecd61917a862a9639d"
+    },
+    {
+      "path": "results/e9/completion_manifest.json",
+      "bytes": 1405,
+      "sha256": "560b3ca83e13cfdaabfbbf301cda4c649454a2107f184a322ad1a23c6472adf4"
+    },
+    {
+      "path": "src/quantbench/e9_benchmark.py",
+      "bytes": 19286,
+      "sha256": "8996e78f3313c9660c0100cd6137b52b5d6aae55a74ce37f4b2a3eafd9929310"
+    },
+    {
+      "path": "src/quantbench/e9_report.py",
+      "bytes": 11101,
+      "sha256": "916275b54727da74cafbe31a870235ce9db63fe0ef1ad6851f5c1c2e1be9cb88"
+    },
+    {
+      "path": "e9_run_cpu.py",
+      "bytes": 81,
+      "sha256": "e7eeb8f9c2e9c31482006b75d12cf87be288744f2911720a594f7266671f1e20"
+    },
+    {
+      "path": "README_experiments.md",
+      "bytes": 17689,
+      "sha256": "5feff312d38442c51c930940cc5e10d3b2c734e159387134893856bd28bcea8e"
+    },
+    {
+      "path": "experiments/quantization_experiment_plan_e3_complete.xlsx",
+      "bytes": 175929,
+      "sha256": "5e1fc476d607c59ac428d5ddbf1f9dd4670c3c2be441b8481e82024ad8bab23a"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "experiment_id": "E3",
+  "status": "pilot_complete_settings_require_review",
+  "selection_uses": "Validation subset only; no test data loaded or evaluated.",
+  "thresholds": {
+    "max_accuracy_loss_pp": 2.0,
+    "min_ort_quantized_kernel_coverage": 0.9
+  },
+  "ptq": {
+    "calibration_method": "MinMax",
+    "calibration_method_rankings": [
+      {
+        "candidate": "MinMax",
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 3,
+        "mean_accuracy_loss_pp": 22.25,
+        "mean_quantized_kernel_coverage": 1.0
+      },
+      {
+        "candidate": "Entropy",
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 1,
+        "pairs_failed": 7,
+        "pairs_passing_both_gates": 1,
+        "mean_accuracy_loss_pp": 0.10000000000000009,
+        "mean_quantized_kernel_coverage": 1.0
+      },
+      {
+        "candidate": "Percentile",
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 1,
+        "pairs_failed": 7,
+        "pairs_passing_both_gates": 1,
+        "mean_accuracy_loss_pp": 0.30000000000000027,
+        "mean_quantized_kernel_coverage": 1.0
+      }
+    ],
+    "calibration_size": 128,
+    "calibration_size_rankings": [
+      {
+        "candidate": 128,
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 3,
+        "mean_accuracy_loss_pp": 20.8,
+        "mean_quantized_kernel_coverage": 1.0
+      },
+      {
+        "candidate": 512,
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 3,
+        "mean_accuracy_loss_pp": 22.25,
+        "mean_quantized_kernel_coverage": 1.0
+      },
+      {
+        "candidate": 2048,
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 2,
+        "mean_accuracy_loss_pp": 23.4625,
+        "mean_quantized_kernel_coverage": 1.0
+      }
+    ],
+    "activation_type": "u8",
+    "reduce_range": true,
+    "runtime_rankings": [
+      {
+        "candidate": "u8-rr1",
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 5,
+        "mean_accuracy_loss_pp": 17.4625,
+        "mean_quantized_kernel_coverage": 1.0
+      },
+      {
+        "candidate": "u8-rr0",
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 3,
+        "mean_accuracy_loss_pp": 20.8,
+        "mean_quantized_kernel_coverage": 1.0
+      },
+      {
+        "candidate": "s8-rr1",
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 0,
+        "mean_accuracy_loss_pp": 17.3875,
+        "mean_quantized_kernel_coverage": 0.6073429662513393
+      },
+      {
+        "candidate": "s8-rr0",
+        "pairs_evaluated": 8,
+        "pairs_with_metrics": 8,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 0,
+        "mean_accuracy_loss_pp": 19.9375,
+        "mean_quantized_kernel_coverage": 0.6073429662513393
+      }
+    ],
+    "weight_granularity": "per-channel"
+  },
+  "qat": {
+    "learning_rate": 0.001,
+    "learning_rate_rankings": [
+      {
+        "candidate": "0.001",
+        "pairs_evaluated": 2,
+        "pairs_with_metrics": 2,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 0,
+        "mean_accuracy_loss_pp": 4.099999999999998,
+        "mean_quantized_kernel_coverage": 0.22502903600464577
+      },
+      {
+        "candidate": "0.0001",
+        "pairs_evaluated": 2,
+        "pairs_with_metrics": 2,
+        "pairs_failed": 0,
+        "pairs_passing_both_gates": 0,
+        "mean_accuracy_loss_pp": 5.099999999999999,
+        "mean_quantized_kernel_coverage": 0.22502903600464577
+      }
+    ],
+    "epochs": "To be selected by E6 validation-only epoch-budget sweep."
+  },
+  "caveats": [
+    "Pilot screens one existing seed (42) per model-dataset pair; final E4/E5 runs retain all three locked seeds.",
+    "The E3 validation subset is stratified and fixed; test data is never read by this runner.",
+    "Passing kernel coverage does not demonstrate lower latency; measure that in E9.",
+    "A runnable candidate missing either gate is retained and labelled DEGRADED.",
+    "The selected settings are recommendations pending review and must be frozen before E4/E5."
+  ],
+  "frozen_for_e4_e5": false,
+  "execution": {
+    "candidate_process_isolation": true,
+    "one_candidate_per_process": true,
+    "worker_exit_after_each_candidate": true,
+    "worker_memory_limit_gib": 5.0,
+    "minimum_free_memory_gib": 5.0
+  }
+}

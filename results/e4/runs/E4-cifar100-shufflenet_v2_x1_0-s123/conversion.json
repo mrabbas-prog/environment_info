@@ -1,0 +1,26 @@
+{
+  "signature": "66b56e8c60be38d1feaef9781a7a4ae0ce73d9c19a40285eb907ffdd40ecc59c",
+  "fp32_path": "results\\e4\\runs\\E4-cifar100-shufflenet_v2_x1_0-s123\\fp32.onnx",
+  "ptq_path": "results\\e4\\runs\\E4-cifar100-shufflenet_v2_x1_0-s123\\int8_ptq.onnx",
+  "files": [
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-shufflenet_v2_x1_0-s123\\fp32.onnx",
+      "sha256": "0c66f980ce59b9f602b78f19e525bccfc908fa1f590623f87732c500ecaafcf1"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-shufflenet_v2_x1_0-s123\\int8_ptq.onnx",
+      "sha256": "57b07429feeecd68038890a9cee9d5956fb5dfd81e457a7c05ab0477aef24e35"
+    }
+  ],
+  "export_time_sec": 1.0414680999992925,
+  "ptq_conversion_time_sec": 4.032071200000246,
+  "calibration_time_sec": 1.0791480999996566,
+  "calibration_passes": 1,
+  "ort_quantized_kernels": 57,
+  "ort_fp32_kernels": 0,
+  "ort_quantized_kernel_coverage": 1.0,
+  "qdq_coverage": 1.0,
+  "fp32_onnx_bytes": 5519229,
+  "ptq_onnx_bytes": 1737370,
+  "notes": []
+}

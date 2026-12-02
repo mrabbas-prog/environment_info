@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar10-efficientnet_b0-s2026",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 2026,
+  "signature": "5208f0fee22c2752ec3a2ed3f9c0905200318e974968845806c952aa89352d61",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T15:01:17.175771+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\ort.quant.fbyikmux'",
+  "content_sha256": "6f81df22da7e582d59473659869c5bebdbef6effe66541a6b267acd32a68f514"
+}

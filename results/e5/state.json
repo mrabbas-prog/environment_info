@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "updated_at": "2026-11-07T14:58:07.963156+05:00",
+  "controller_pid": 12432,
+  "planned_runs": 48,
+  "completed_runs": 48,
+  "counts": {
+    "PASS": 6,
+    "DEGRADED": 18,
+    "CONTROL": 24,
+    "FAIL": 0
+  },
+  "active_run_id": null
+}

@@ -1,0 +1,30 @@
+{
+  "signature": "11e75c019db0fc978da9fefaa798ec47f889d638dca315963d2a76570551057e",
+  "fp32_path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\fp32.onnx",
+  "files": [
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\mobilenet_v2\\seed_42\\fp32.onnx",
+      "sha256": "3f96e5664f6cc05087426162d498b4fea8e9a6fa07c73b57ea260fd5f6102797"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-mobilenet_v2-s42-n512-d2221-per-tensor\\int8_ptq.onnx",
+      "sha256": "a8b8d5afcfec585b503b501f63d0452f09d9d8055635f96d579978bd9f88351c"
+    }
+  ],
+  "calibration_size": 512,
+  "draw_seed": 2221,
+  "calibration_indices_sha256": "5ba268823e3e426e81b4baf57aa7ece9366313811e82b4c49f6452ca07b311c6",
+  "weight_granularity": "per-tensor",
+  "calibration_time_sec": 7.57462640000449,
+  "calibration_passes": 1,
+  "ptq_conversion_time_sec": 8.791971500002546,
+  "ort_quantized_kernels": 53,
+  "ort_fp32_kernels": 0,
+  "ort_quantized_kernel_coverage": 1.0,
+  "qdq_nodes": 53,
+  "qdq_quantized_nodes": 53,
+  "qdq_coverage": 1.0,
+  "fp32_onnx_bytes": 8919505,
+  "ptq_onnx_bytes": 2388515,
+  "notes": []
+}

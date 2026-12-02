@@ -1,0 +1,45 @@
+{
+  "recorded_at": "2026-11-05T13:07:31.836118+05:00",
+  "purpose": "Correct QAT inference export without changing learned weights or adding training.",
+  "source_results_sha256": "8d2da73d4bc9befaaa278355aa10e6d0e6c54388e9bd44c0388ef22187882d36",
+  "scope": "Four existing one-epoch QAT checkpoints: both learning rates on the two preregistered pairs.",
+  "changes": [
+    "Convert FX QAT to reference inference form to fold batch normalization.",
+    "Disable FX-captured training=True stochastic depth in inference only.",
+    "Represent learned weight quantizers with ONNX-supported per-channel QDQ; do not recalibrate."
+  ],
+  "evaluation": "The original fixed 1,000-example validation subset only; CPU inference; no test data.",
+  "selection_rule": "Most pairs passing the original <=2 pp loss and >=90% kernel gates, then mean nonnegative loss, then original elapsed candidate time.",
+  "failure_policy": "Preserve the original 68 outcomes. A corrective export that exceeds its memory cap is a failure, not a reason to enlarge the cap.",
+  "memory_policy": {
+    "worker_cap_gib": 3,
+    "free_system_reserve_gib": 4,
+    "justification": "Only about 7 GiB is normally available with VS Code open. Inference-only CPU conversion avoids the original QAT training workload; retain a hard cap, one worker, and system-reserve monitoring."
+  },
+  "main_qat_epochs": 1,
+  "epoch_budget_rationale": "One epoch is the only preregistered E3 training budget that has been evaluated. Freeze that measured bounded budget for the main comparison, without claiming it is optimal. E6 remains a later 1/3/5/10 epoch sensitivity/cost study and cannot retune the main configuration after test evaluation.",
+  "status": "registered_before_corrective_validation",
+  "measurement_device_revision": {
+    "recorded_at": "2026-11-05T13:33:22.787945+05:00",
+    "reason": "The first EfficientNet CPU fake-quant comparison exceeded ten minutes. Interrupt that unrecorded candidate and use CUDA for the remaining fake-quant comparisons. No EfficientNet corrective metric was available before this revision.",
+    "retained_results": "The two completed ResNet outcomes remain unchanged and used CPU for fake-quant comparison.",
+    "remaining_fake_quant_comparisons": "CUDA float32, TF32 disabled, validation batch 4, same deterministic model and same 1,000 validation examples.",
+    "deployed_model_validation": "ONNX Runtime CPUExecutionProvider for all four candidates; FP32 reference accuracy remains CPU-computed and must match the original pilot exactly.",
+    "resource_policy": "Unchanged: 3 GiB hard per-process cap; 4 GiB free-system reserve; one child at a time.",
+    "training": "None; re-use the same saved one-epoch QAT state."
+  },
+  "reference_reconciliation": {
+    "recorded_at": "2026-11-05T13:38:28.419316+05:00",
+    "discovery": "Exact reference check found EfficientNet CPU FP32 accuracy 0.849 versus original E3 reference 0.85; ResNet references match at 0.97.",
+    "resolution": "Preserve raw CPU measurements and losses in the corrective CSV. Recompute final QAT losses/rankings against the original E3 FP32 anchor, matching the existing PTQ comparison. Do not modify raw outcomes or thresholds.",
+    "effect": "Selected common learning rate and every gate label remain unchanged. Final EfficientNet loss is 7.2 pp at lr 0.001 or 11.1 pp at lr 0.0001 against the original 85.0% anchor.",
+    "controls": "Same validation indices and E2 source checkpoint; all saved trained QAT tensors must match their originals exactly."
+  },
+  "completed_execution": {
+    "status": "inference_review_complete",
+    "completed_at": "2026-11-05T13:38:35.624517+05:00",
+    "execution_scope": "Four re-exports of saved trained checkpoints; ONNX Runtime and FP32 reference validation use CPU. Fake-quant comparison used CPU for the two retained ResNet rows and CUDA float32 for the two EfficientNet rows. Zero additional training and zero test evaluations."
+  },
+  "organized_results_sha256": "480fa2f9291182d3cf03d5b8579d3fc68bca03279ff3fc87e3712de8f351e2d7",
+  "layout_note": "The original source_results_sha256 records pre-cleanup CSV bytes. Only file references changed during cleanup; audits/cleanup_receipt.json records each old/new value."
+}

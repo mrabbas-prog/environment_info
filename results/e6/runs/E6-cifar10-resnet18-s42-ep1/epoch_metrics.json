@@ -1,0 +1,13 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.04237050369889734,
+      "train_accuracy": 0.9858666666666667,
+      "epoch_training_time_sec": 309.5383238000213,
+      "converted_validation_accuracy": 0.9576,
+      "selection_export_and_eval_time_sec": 100.64191840001149
+    }
+  ],
+  "selected_epoch": 1
+}

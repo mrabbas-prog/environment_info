@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-efficientnet_b0-s42-percentile",
+  "pair_id": "cifar10-efficientnet_b0-s42",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "c818ea1ea6e13907f7325d9698c64741e0e86664c1b9a48e46867c6853970f99",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:14:28.975008+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "d50a49ce48c3e610b89f5f66cbe4f24d0b3d3ed1f318be747c9d4f332051666e"
+}

@@ -1,0 +1,117 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar100-efficientnet_b0-s42",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "signature": "38dce56462540fc9f542048016d9c8a226934466d7086daa89c6e4cc02e5f1c7",
+  "completed_at": "2026-11-05T18:29:34.956154+05:00",
+  "status": "DEGRADED",
+  "checkpoint": {
+    "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\best_fp32.pt",
+    "sha256": "0b540aed1fe313d95ad6dc146d41f05fbe10a66dec08254f9b0b89bc19497668"
+  },
+  "config": {
+    "calibration_method": "MinMax",
+    "calibration_size": 128,
+    "weight_granularity": "per-channel",
+    "activation_type": "u8",
+    "reduce_range": true,
+    "calibration_seed": 2218,
+    "resolution": 224,
+    "opset": 17,
+    "batch_size": 4,
+    "calibration_batch_size": 8,
+    "split_seed": 42,
+    "max_validation_loss_pp": 2.0,
+    "min_quantized_kernel_coverage": 0.9
+  },
+  "conversion": {
+    "signature": "38dce56462540fc9f542048016d9c8a226934466d7086daa89c6e4cc02e5f1c7",
+    "fp32_path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\fp32.onnx",
+    "ptq_path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\int8_ptq.onnx",
+    "files": [
+      {
+        "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\fp32.onnx",
+        "sha256": "3f61a28b268c29d446e302c3c23f7190e6dd0e8222d8ae4555380f9fd014700f"
+      },
+      {
+        "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\int8_ptq.onnx",
+        "sha256": "ad3a96fb315c5f12c62499b1385374099cc0013c84925e26cfcf2bac19330b4d"
+      }
+    ],
+    "export_time_sec": 0.0,
+    "ptq_conversion_time_sec": 9.011925099999644,
+    "calibration_time_sec": 3.5956402000001617,
+    "calibration_passes": 1,
+    "ort_quantized_kernels": 82,
+    "ort_fp32_kernels": 0,
+    "ort_quantized_kernel_coverage": 1.0,
+    "qdq_coverage": 1.0,
+    "fp32_onnx_bytes": 16532598,
+    "ptq_onnx_bytes": 5015855,
+    "notes": []
+  },
+  "validation": {
+    "signature": "38dce56462540fc9f542048016d9c8a226934466d7086daa89c6e4cc02e5f1c7",
+    "predictions": {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\validation_predictions.npz",
+      "sha256": "e765cd55deba58cdae234b6c2b3a8ab02d1006c43b3d631f2e8f54bb6972e2ce"
+    },
+    "examples": 5000,
+    "elapsed_sec": 180.87614589999976,
+    "fp32_accuracy": 0.8538,
+    "ptq_accuracy": 0.165,
+    "fp32_macro_f1": 0.8534269754248003,
+    "ptq_macro_f1": 0.14478023488608913
+  },
+  "test": {
+    "signature": "38dce56462540fc9f542048016d9c8a226934466d7086daa89c6e4cc02e5f1c7",
+    "predictions": {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\test_predictions.npz",
+      "sha256": "fc574c60a5e9df96aa909de7574977d566c3ccc29ff848b1c8cc539320fe3c3a"
+    },
+    "examples": 10000,
+    "elapsed_sec": 355.63827330000004,
+    "fp32_accuracy": 0.8543,
+    "ptq_accuracy": 0.1689,
+    "fp32_macro_f1": 0.8545110114320441,
+    "ptq_macro_f1": 0.14461854250840278
+  },
+  "e2_validation_accuracy": 0.8544,
+  "e2_test_accuracy": 0.8542,
+  "validation_accuracy_loss_pp": 68.94,
+  "test_accuracy_delta_vs_e2_pp": -68.53,
+  "paired_ort_test_accuracy_delta_pp": -68.54,
+  "outputs": [
+    {
+      "path": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\fp32.onnx",
+      "sha256": "3f61a28b268c29d446e302c3c23f7190e6dd0e8222d8ae4555380f9fd014700f"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\int8_ptq.onnx",
+      "sha256": "ad3a96fb315c5f12c62499b1385374099cc0013c84925e26cfcf2bac19330b4d"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\validation_predictions.npz",
+      "sha256": "e765cd55deba58cdae234b6c2b3a8ab02d1006c43b3d631f2e8f54bb6972e2ce"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\test_predictions.npz",
+      "sha256": "fc574c60a5e9df96aa909de7574977d566c3ccc29ff848b1c8cc539320fe3c3a"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\conversion.json",
+      "sha256": "24f5ba8a5b8ce2efa6819f5da4deb1cb897f83435ca26b3f9119d731c1d74327"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\validation_complete.json",
+      "sha256": "8806bf67b8dbfeafda53bb390ef7a94c4d7a85342517c219d5900740a8781d48"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar100-efficientnet_b0-s42\\test_complete.json",
+      "sha256": "08c6e649a2f95ad5324cc8321ab266bf2f18ca9743fe95bc3fb966ee5f060f87"
+    }
+  ],
+  "content_sha256": "335d9c8e400ca52bbad0c0b9a4187af1ea5664161b466235d9ec344114fcfe52"
+}

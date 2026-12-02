@@ -1,0 +1,41 @@
+{
+  "experiment": "E9-0",
+  "status": "complete",
+  "completed_at": "2026-11-25T21:39:02.207111+05:00",
+  "protocol_signature": "554d94d16bfe9b8a2e6105bb2eea8c22ba4973cf1da0f5bd20fbf2e8580d8828",
+  "files": [
+    {
+      "path": "results/e9/protocol.json",
+      "sha256": "3072b5f31268cff440b968f06512c273ff984f494c4006c4d5a8acdeb2bca480"
+    },
+    {
+      "path": "results/e9/records/e9_0_smoke.csv",
+      "sha256": "815ee38d2a05171787ff2dc2099ff63780b2703f9f3dad47cfc37cf5c9b58209"
+    },
+    {
+      "path": "results/e9/records/e9_runner_smoke.json",
+      "sha256": "356adbd728d93f1aec26d0ed5b62e48eee00bc9a606345aa21e43b0a48efb2fd"
+    },
+    {
+      "path": "results/e9/state.json",
+      "sha256": "6a73b92ca004e47855f3e57bb8dfeddd1f2ce2448589832b02b5a32849dc233e"
+    },
+    {
+      "path": "results/e9/summary.md",
+      "sha256": "ef51c7a96b15db17906028e4062f2b59db17c8f3fa8aa548cbadbc632320f198"
+    },
+    {
+      "path": "results/e9/README.md",
+      "sha256": "4ea8d3be15645de75b3edf42270cce86884771472ce63aecd61917a862a9639d"
+    },
+    {
+      "path": "src/quantbench/e9_benchmark.py",
+      "sha256": "8996e78f3313c9660c0100cd6137b52b5d6aae55a74ce37f4b2a3eafd9929310"
+    },
+    {
+      "path": "e9_run_cpu.py",
+      "sha256": "e7eeb8f9c2e9c31482006b75d12cf87be288744f2911720a594f7266671f1e20"
+    }
+  ],
+  "e9_0_completed_at": "2026-11-26"
+}

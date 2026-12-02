@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar10-efficientnet_b0-s123",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 123,
+  "signature": "7ad6358176f9deb27ca3051498e3fb9b21f40013429ed6882764a0f947c2c5ef",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T17:04:57.376168+05:00",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "content_sha256": "90a41d9d4fb9a5c71c31514b2815bdc9cb16f1811b7ae399bbe5383cb6ed256d"
+}

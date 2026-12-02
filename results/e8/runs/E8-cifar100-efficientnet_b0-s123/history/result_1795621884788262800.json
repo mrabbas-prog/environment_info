@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar100-efficientnet_b0-s123",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 123,
+  "signature": "02d9ce6ad2f364ebd42f805ef60690cb9d1011325d4c68baef9018d8240c4d0d",
+  "status": "FAIL",
+  "completed_at": "2026-11-25T20:04:00.151367+05:00",
+  "error": "CalledProcessError: Command '['C:\\\\Users\\\\ASUS\\\\anaconda3\\\\envs\\\\quantenv\\\\python.exe', 'D:\\\\Bilal Ahmad\\\\environment_info\\\\e8_main_fp16.py', '--worker-eval-run-id', 'E8-cifar100-efficientnet_b0-s123', '--out-dir', 'results/e8', '--data-root', 'data']' returned non-zero exit status 1.",
+  "content_sha256": "62641aa1d5177e42bd2729a0a50e29677b8cff9f4986ddb6f69c323eda901088"
+}

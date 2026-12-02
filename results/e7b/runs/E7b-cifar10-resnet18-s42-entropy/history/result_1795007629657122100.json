@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-resnet18-s42-entropy",
+  "pair_id": "cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "658b44f562914cb6a096ac497e684681c9f3b97f37e1126e910cd5a0cf2174fa",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T15:23:25.032657+05:00",
+  "error": "MemoryError: Unable to allocate 73.5 MiB for an array with shape (19267584,) and data type float32",
+  "content_sha256": "69d20a7b02b66dfe677fd8a4e90ca3e4b5bb74adf7ce9481850ae94cd197853a"
+}

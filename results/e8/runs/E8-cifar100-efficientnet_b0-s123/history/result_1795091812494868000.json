@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar100-efficientnet_b0-s123",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 123,
+  "signature": "250401225f0a2f3a900f92ba4dd42751acef45e0cc2538336c91c9ad210f3b54",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:30:06.910084+05:00",
+  "error": "ValidationError: Nodes in a graph must be topologically sorted, however input 'graph_input_cast_0' of node: \nname: /features/features.0/features.0.0/Conv OpType: Conv\n is not output of any previous nodes.",
+  "content_sha256": "607aae2f4a0a9de86a7df509d00d06663774498db9c3c64ed76c4a33f6c82b97"
+}

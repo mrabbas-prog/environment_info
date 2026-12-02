@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar10-shufflenet_v2_x1_0-s2026",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 2026,
+  "signature": "a984330568d8199156cf184727cfcefbd6f32f1996e61f5984b982c12e83b47e",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T15:00:54.990755+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\ort.quant.ym5rgskq'",
+  "content_sha256": "968ca7754322b47219218973d1b3f4c90e9c0533aac9f095507bdc3415b5a6ea"
+}

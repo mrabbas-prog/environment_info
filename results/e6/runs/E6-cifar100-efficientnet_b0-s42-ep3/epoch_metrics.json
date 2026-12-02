@@ -1,0 +1,29 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9380631758954789,
+      "train_accuracy": 0.7326222222222222,
+      "epoch_training_time_sec": 1070.3762120000029,
+      "converted_validation_accuracy": 0.7358,
+      "selection_export_and_eval_time_sec": 148.58892099998775
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7483047944333818,
+      "train_accuracy": 0.7807555555555555,
+      "epoch_training_time_sec": 1069.4207916999876,
+      "converted_validation_accuracy": 0.786,
+      "selection_export_and_eval_time_sec": 148.38833899999736
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6841165931118859,
+      "train_accuracy": 0.7987333333333333,
+      "epoch_training_time_sec": 1070.6518341000192,
+      "converted_validation_accuracy": 0.79,
+      "selection_export_and_eval_time_sec": 147.9231249000004
+    }
+  ],
+  "selected_epoch": 3
+}

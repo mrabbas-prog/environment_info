@@ -1,0 +1,30 @@
+{
+  "signature": "ab63d986e43b26e62be90c439064e9965121f5f9e75d840307e9007fb15dde8c",
+  "fp32_path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\fp32.onnx",
+  "files": [
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\efficientnet_b0\\seed_42\\fp32.onnx",
+      "sha256": "73973cbceebe762d310676919e7309705dcbbaaddec46352a3e9ebd7976efaba"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-efficientnet_b0-s42-n2048-d2222-per-channel\\int8_ptq.onnx",
+      "sha256": "1606a61acc8132cb2aa3962f3d0617c4aae890c1a91be4843d6673597ffa38ba"
+    }
+  ],
+  "calibration_size": 2048,
+  "draw_seed": 2222,
+  "calibration_indices_sha256": "3715af4a9f3793764bb6b8b323e326c88c9e78179db4138fbbcd02af51c89864",
+  "weight_granularity": "per-channel",
+  "calibration_time_sec": 51.15170460002264,
+  "calibration_passes": 1,
+  "ptq_conversion_time_sec": 56.3147234999924,
+  "ort_quantized_kernels": 82,
+  "ort_fp32_kernels": 0,
+  "ort_quantized_kernel_coverage": 1.0,
+  "qdq_nodes": 82,
+  "qdq_quantized_nodes": 82,
+  "qdq_coverage": 1.0,
+  "fp32_onnx_bytes": 16071436,
+  "ptq_onnx_bytes": 4899110,
+  "notes": []
+}

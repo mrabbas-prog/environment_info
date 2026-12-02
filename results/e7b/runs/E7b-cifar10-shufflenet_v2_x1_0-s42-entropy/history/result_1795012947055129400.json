@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-shufflenet_v2_x1_0-s42-entropy",
+  "pair_id": "cifar10-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "e3de45319f794f5f75cd1017ca70cf7520796ec4f3eac7b91de49a221ec2c53c",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:17:24.657805+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "a237a65e5b148d532d9db3e33a7b12b5783eee02ff8524839234f35e45b5d76a"
+}

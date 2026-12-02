@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-mobilenet_v2-s42-percentile",
+  "pair_id": "cifar10-mobilenet_v2-s42",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "c7ee3cb5f231c0a4e4e876233c96221bc2ad702c9c71c007644a7337da569aa1",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T19:43:29.516481+05:00",
+  "error": "MemoryError: Unable to allocate 4.59 MiB for an array with shape (8, 3, 224, 224) and data type float32",
+  "content_sha256": "d47ad07572d818807812d77e787bf0a5df162eb52421a1dc340dc6f70ada261e"
+}

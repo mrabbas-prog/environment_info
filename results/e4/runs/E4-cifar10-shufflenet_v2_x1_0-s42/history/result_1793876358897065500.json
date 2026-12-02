@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar10-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "signature": "f0548f4f8b3f4c19c047ec69bb912aa762dba23c18a643a014e7ae9946f57a8a",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T15:00:39.802590+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\ort.quant.bjdujfu5'",
+  "content_sha256": "20ecb702e5b1926bc5c20fce5eda92afbfcd68324e35be9c2784e43efc9c6fb2"
+}

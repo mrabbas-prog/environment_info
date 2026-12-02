@@ -1,0 +1,49 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar100-mobilenet_v2-s42",
+  "dataset": "cifar100",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "signature": "060289b780974eafd36d69fec80291f844a621d3c8d06eddec5c25e8136a3662",
+  "status": "COMPLETE",
+  "completed_at": "2026-11-25T20:40:35.079467+05:00",
+  "validation": {
+    "accuracy": 0.822,
+    "macro_f1": 0.8215513485568006
+  },
+  "test": {
+    "accuracy": 0.8162,
+    "macro_f1": 0.8165622625739711
+  },
+  "e2_validation_accuracy": 0.8212,
+  "e2_test_accuracy": 0.8163,
+  "validation_accuracy_delta_pp": 0.07999999999999119,
+  "test_accuracy_delta_vs_e2_pp": -0.009999999999998899,
+  "artifact_bytes": 4724318,
+  "provider_chain": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "gpu_batch1_latency_ms": {
+    "median": 2.6737500011222437,
+    "p95": 2.797634998569265,
+    "warmup_runs": 30,
+    "timed_runs": 100,
+    "label": "CUDA end-to-end incl. host output transfer; not E9 CPU timing"
+  },
+  "outputs": [
+    {
+      "path": "results\\e8\\runs\\E8-cifar100-mobilenet_v2-s42\\fp16.onnx",
+      "sha256": "7d98b17b9b4a21fd9c84291a06dcfae01eb2007e02d883cc07240dbee97a7557"
+    },
+    {
+      "path": "results\\e8\\runs\\E8-cifar100-mobilenet_v2-s42\\validation_predictions.npz",
+      "sha256": "56813fb4164c4d5fa5850a409a4f7facc74095bb4fda3a0256b538cc0ff7da2a"
+    },
+    {
+      "path": "results\\e8\\runs\\E8-cifar100-mobilenet_v2-s42\\test_predictions.npz",
+      "sha256": "164e1a27e12ecd907daa6f758d4f387434bc18d3d3ed0811f64bc962acd50077"
+    }
+  ],
+  "content_sha256": "6d33cd4c1e0de6a723cc1e1c68c82cad90879bd88b3ae6d5bb9e0feb0877fa6d"
+}

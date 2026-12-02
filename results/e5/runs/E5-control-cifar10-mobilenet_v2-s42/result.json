@@ -1,0 +1,71 @@
+{
+  "experiment": "E5",
+  "run_id": "E5-control-cifar10-mobilenet_v2-s42",
+  "pair_id": "cifar10-mobilenet_v2-s42",
+  "condition": "control",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "signature": "cd2088566a9573a9934cb0e4e57af0bd889376b74426d898c24c99df6503a4d8",
+  "status": "CONTROL",
+  "completed_at": "2026-11-06T17:07:33.407540+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\mobilenet_v2\\seed_42\\best_fp32.pt",
+    "sha256": "3be6a8981f90ea8c5ee35d98d4b10a12864ad7400dfb30ff724e07698e05f1eb"
+  },
+  "training": {
+    "training_time_sec": 119.63557980000041,
+    "train_loss": 0.05515766596268448,
+    "train_accuracy": 0.9813555555555555,
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "validation": {
+    "accuracy": 0.9584,
+    "macro_f1": 0.9583726599193385,
+    "examples": 5000,
+    "predictions": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\validation_predictions.npz"
+  },
+  "test": {
+    "accuracy": 0.958,
+    "macro_f1": 0.9579377721753518,
+    "examples": 10000
+  },
+  "conversion": {
+    "quantized_kernels": 0,
+    "fp32_kernels": null,
+    "kernel_coverage": null,
+    "qdq_nodes": null,
+    "qdq_quantized_nodes": null,
+    "qdq_coverage": null
+  },
+  "e2_validation_accuracy": 0.9604,
+  "e2_test_accuracy": 0.96,
+  "validation_accuracy_loss_pp": 0.20000000000000018,
+  "test_accuracy_delta_vs_e2_pp": -0.20000000000000018,
+  "qat_vs_control_validation_delta_pp": null,
+  "qat_vs_control_test_delta_pp": null,
+  "artifact": {
+    "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\continued_fp32.onnx",
+    "sha256": "9ebda8bcab833467a1136215509ae87d4e470b1cfa7cd964b1586de514da2c72"
+  },
+  "outputs": [
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\continued_fp32.onnx",
+      "sha256": "9ebda8bcab833467a1136215509ae87d4e470b1cfa7cd964b1586de514da2c72"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\control_checkpoint.pt",
+      "sha256": "5c18d5e9d37dfd2b29e43c7c67fbc3ae02af44e779bb21884feba3c93fe9014a"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\validation_predictions.npz",
+      "sha256": "1589d64b1a07cd4cf050c8e8a2945294a0ab429869108bdeb8df43866502f2ac"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-control-cifar10-mobilenet_v2-s42\\test_predictions.npz",
+      "sha256": "35bd95ff25c91493cc6de0622f4fb4e647efa8373b6715b7dbce8410b58dc6aa"
+    }
+  ],
+  "content_sha256": "6caed04f130c9619259c6ba960bb671e6634500ffc9857cfc50a0a8f580b4f29"
+}

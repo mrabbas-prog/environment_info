@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar10-efficientnet_b0-s42",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "signature": "2accea0a6633cf5ccdd42d88e3d7e52bdcf78e3b9e3e9eb75b6148a7734d30e0",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T15:01:01.666968+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\ort.quant._cp9qt81'",
+  "content_sha256": "d8b77a969b8bb609544b12e9aa6ae34a7ee7c409f2226da21c2f190ef38885cd"
+}

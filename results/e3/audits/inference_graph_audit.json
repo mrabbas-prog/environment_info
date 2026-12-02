@@ -1,0 +1,136 @@
+{
+  "corrected_graphs": [
+    {
+      "run_id": "qat-lr0.001-cifar10-resnet18-seed42-epoch1",
+      "op_counts": {
+        "Identity": 104,
+        "QuantizeLinear": 54,
+        "Cast": 33,
+        "DequantizeLinear": 54,
+        "Conv": 20,
+        "Relu": 17,
+        "MaxPool": 1,
+        "Add": 8,
+        "GlobalAveragePool": 1,
+        "Flatten": 1,
+        "Gemm": 1
+      },
+      "random_operations": {},
+      "batch_norm_nodes": 0
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar10-resnet18-seed42-epoch1",
+      "op_counts": {
+        "Identity": 104,
+        "QuantizeLinear": 54,
+        "Cast": 33,
+        "DequantizeLinear": 54,
+        "Conv": 20,
+        "Relu": 17,
+        "MaxPool": 1,
+        "Add": 8,
+        "GlobalAveragePool": 1,
+        "Flatten": 1,
+        "Gemm": 1
+      },
+      "random_operations": {},
+      "batch_norm_nodes": 0
+    },
+    {
+      "run_id": "qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1",
+      "op_counts": {
+        "Identity": 597,
+        "QuantizeLinear": 283,
+        "Cast": 201,
+        "DequantizeLinear": 283,
+        "Conv": 81,
+        "Sigmoid": 65,
+        "Mul": 65,
+        "GlobalAveragePool": 17,
+        "Add": 9,
+        "Flatten": 1,
+        "Gemm": 1
+      },
+      "random_operations": {},
+      "batch_norm_nodes": 0
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1",
+      "op_counts": {
+        "Identity": 600,
+        "QuantizeLinear": 283,
+        "Cast": 201,
+        "DequantizeLinear": 283,
+        "Conv": 81,
+        "Sigmoid": 65,
+        "Mul": 65,
+        "GlobalAveragePool": 17,
+        "Add": 9,
+        "Flatten": 1,
+        "Gemm": 1
+      },
+      "random_operations": {},
+      "batch_norm_nodes": 0
+    }
+  ],
+  "trained_checkpoint_reuse": [
+    {
+      "run_id": "qat-lr0.001-cifar10-resnet18-seed42-epoch1",
+      "source_checkpoint": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.001-cifar10-resnet18-seed42-epoch1.pt",
+      "source_sha256": "dc031146f1c86e75878a4cf32b4a8245ed9b816a851d324d6a79d956a2fe8cb5",
+      "state_dict_tensors_identical": 500
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar10-resnet18-seed42-epoch1",
+      "source_checkpoint": "results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.0001-cifar10-resnet18-seed42-epoch1.pt",
+      "source_sha256": "a4a578a702c921f20c4492f58e212898bbbbe6fb5594bb4afd1182bd523a714a",
+      "state_dict_tensors_identical": 500
+    },
+    {
+      "run_id": "qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1",
+      "source_checkpoint": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "source_sha256": "b8d27b191b975d744815c108deea515363303f41ec5e6cf8e7d15af549dce20e",
+      "state_dict_tensors_identical": 2341
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1",
+      "source_checkpoint": "results\\e3\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "source_sha256": "1e2468587191cd265d9bc715e0070de3d160880567e9e4be23954bd39a5c95e6",
+      "state_dict_tensors_identical": 2341
+    }
+  ],
+  "reference_alignment": [
+    {
+      "run_id": "qat-lr0.001-cifar10-resnet18-seed42-epoch1",
+      "fp32_validation_accuracy": 0.97,
+      "measured_cpu_fp32_validation_accuracy": 0.97,
+      "fp32_reference_alignment_pp": 0.0,
+      "accuracy_loss_pp": 2.300000000000002,
+      "status": "DEGRADED"
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar10-resnet18-seed42-epoch1",
+      "fp32_validation_accuracy": 0.97,
+      "measured_cpu_fp32_validation_accuracy": 0.97,
+      "fp32_reference_alignment_pp": 0.0,
+      "accuracy_loss_pp": 0.40000000000000036,
+      "status": "PASS"
+    },
+    {
+      "run_id": "qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1",
+      "fp32_validation_accuracy": 0.85,
+      "measured_cpu_fp32_validation_accuracy": 0.849,
+      "fp32_reference_alignment_pp": 0.10000000000000009,
+      "accuracy_loss_pp": 7.199999999999996,
+      "status": "DEGRADED"
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1",
+      "fp32_validation_accuracy": 0.85,
+      "measured_cpu_fp32_validation_accuracy": 0.849,
+      "fp32_reference_alignment_pp": 0.10000000000000009,
+      "accuracy_loss_pp": 11.099999999999998,
+      "status": "DEGRADED"
+    }
+  ]
+}

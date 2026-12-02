@@ -1,0 +1,102 @@
+{
+  "experiment": "E6",
+  "run_id": "E6-cifar10-resnet18-s42-ep1",
+  "pair_id": "cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "epoch_budget": 1,
+  "signature": "a0161ba1242e62b4941f8335b3f33d6b591543d102dc59f890f34e97adc4f0b7",
+  "status": "PASS",
+  "completed_at": "2026-11-07T17:13:02.144843+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\resnet18\\seed_42\\best_fp32.pt",
+    "sha256": "836be5a86917b4bac813dd874fa51e06c254abe05c020aed8449c868440bea23"
+  },
+  "training": {
+    "training_time_sec": 309.5383238000213,
+    "selection_export_and_eval_time_sec": 100.64191840001149,
+    "epochs_completed": 1,
+    "selected_epoch": 1,
+    "device": "cuda"
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.04237050369889734,
+      "train_accuracy": 0.9858666666666667,
+      "epoch_training_time_sec": 309.5383238000213,
+      "converted_validation_accuracy": 0.9576,
+      "selection_export_and_eval_time_sec": 100.64191840001149
+    }
+  ],
+  "selected_epoch": 1,
+  "validation": {
+    "accuracy": 0.9576,
+    "macro_f1": 0.9576738895186272,
+    "examples": 5000,
+    "selected_epoch": 1,
+    "selection_validation_accuracy": 0.9576,
+    "e5_qat_accuracy": 0.9568,
+    "delta_vs_e5_qat_pp": 0.08000000000000229
+  },
+  "test": {
+    "accuracy": 0.9557,
+    "macro_f1": 0.9556287305776723,
+    "examples": 10000,
+    "e5_qat_accuracy": 0.9565,
+    "delta_vs_e5_qat_pp": -0.08000000000000229
+  },
+  "conversion": {
+    "quantized_kernels": 21,
+    "fp32_kernels": 0,
+    "kernel_coverage": 1.0,
+    "qdq_nodes": 21,
+    "qdq_quantized_nodes": 21,
+    "qdq_coverage": 1.0,
+    "artifact_bytes": 44767177
+  },
+  "e2_validation_accuracy": 0.9634,
+  "e2_test_accuracy": 0.9624,
+  "validation_accuracy_loss_pp": 0.5800000000000027,
+  "test_accuracy_delta_vs_e2_pp": -0.6700000000000039,
+  "artifact": {
+    "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\qat_int8.onnx",
+    "sha256": "eca9f85a21ef1bb9347d5eccfc1168c3907b7a1a2c11a8afe35cdb38867872a9"
+  },
+  "outputs": [
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\qat_int8.onnx",
+      "sha256": "eca9f85a21ef1bb9347d5eccfc1168c3907b7a1a2c11a8afe35cdb38867872a9"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\selected_qat_checkpoint.pt",
+      "sha256": "6e03a4df0374b1f135d8c57a3169188da5d2130f8f738cd6e9f8508f8c948f29"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\training_checkpoint.pt",
+      "sha256": "e441e3847e2869c12d08ddbabf0d814fda6946fca3a271ddf97364aa779b1a23"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\epoch_metrics.json",
+      "sha256": "44f046cdf1d3994e6ba50c7fda20bd3708f4b2f4f6de26c0e8be42888f2f4053"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\validation_predictions.npz",
+      "sha256": "d0ca840218a329702432295e21e0bfbfababcf746e6588a3115d3b6c751ea387"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\test_predictions.npz",
+      "sha256": "e95c4a1d78c9cdc0277a016b00cb8298b9389b177cac4959c2f1dc6fcb23ef5e"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\paired_validation_vs_e5.npz",
+      "sha256": "25c42daa4d44b2ebfa9a61cd89ca5b4b9f7fb1e72d61a4117f5e74e5c5028dd8"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar10-resnet18-s42-ep1\\paired_test_vs_e5.npz",
+      "sha256": "b66f3fd8d493309ba73565c80c3d8d876ea812c6e8a023a8d03003731efa8b16"
+    }
+  ],
+  "content_sha256": "873e56193e3f62a93f536f982e102c49b50953714720fc16f055e909ea1704dc"
+}

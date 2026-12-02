@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-efficientnet_b0-s42-percentile",
+  "pair_id": "cifar100-efficientnet_b0-s42",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "1a29e8cd848cd9c955ff574ca4653c6e21b4a653dc799ee7a28847c7b915dec9",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T14:50:14.542959+05:00",
+  "error": "Fail: [ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running Conv node. Name:'/features/features.2/features.2.0/block/block.1/block.1.0/Conv' Status Message: C:\\Users\\task_179120881530290\\croot\\onnxruntime-split_1791209005681\\work\\onnxruntime\\core\\framework\\bfc_arena.cc:360 onnxruntime::BFCArena::AllocateRawInternal Failed to allocate memory for requested buffer of size 9633792\n",
+  "content_sha256": "180d629b44ec83216b42603017771ce4543a9643f7f2a4ece3d1b6c59836f4ac"
+}

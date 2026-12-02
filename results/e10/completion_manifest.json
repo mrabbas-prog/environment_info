@@ -1,0 +1,90 @@
+{
+  "experiment": "E10",
+  "status": "complete",
+  "completed_at": "2026-11-26T20:28:01.220437+05:00",
+  "analysis_protocol_signature": "1f7def8d8cc62498e113894327ed5fc79d1230223673f896fa93b0ed7625df1a",
+  "locked_input_files": 725,
+  "prediction_sets": 384,
+  "paired_comparisons": 396,
+  "per_class_metric_rows": 21120,
+  "e7a_conditions_included": 240,
+  "e7b_conditions_included": 16,
+  "e7b_resource_exclusions": 8,
+  "files": [
+    {
+      "path": "results/e10/analysis_protocol.json",
+      "bytes": 161669,
+      "sha256": "4b05c24325ddefaadc5e9cae8f6603f601bf416b479402c94b76d2996ed3f312"
+    },
+    {
+      "path": "results/e10/state.json",
+      "bytes": 444,
+      "sha256": "e2b9280a358e5be5cd9ff8ee948d094fb674a897b3b78e62c1ea7ae7efbb84bf"
+    },
+    {
+      "path": "results/e10/audit.json",
+      "bytes": 32703,
+      "sha256": "ec2e66f6ecf661fb1c06f45a3d3255c5c7473960199ad496fdc34e682a5e44e1"
+    },
+    {
+      "path": "results/e10/summary.md",
+      "bytes": 3807,
+      "sha256": "2c6a6532eedecd6de0a674c8e0153f1cdcb8fac0c967201f5455afa10ad26988"
+    },
+    {
+      "path": "results/e10/README.md",
+      "bytes": 1742,
+      "sha256": "35cb747a3b6b6fe3736825276010ee734118653e721a9b68d8a89237c8c75508"
+    },
+    {
+      "path": "results/e10/records/model_metrics.csv",
+      "bytes": 105181,
+      "sha256": "4bb62951138fe0caccce5e965c35327298ffc1ff6e5a4b976334c935a19f0e0f"
+    },
+    {
+      "path": "results/e10/records/per_class_metrics.csv",
+      "bytes": 4052497,
+      "sha256": "236cc5334a4d94042f0a7d38ea85bdafdae9b96224acdbe151d63015161e5865"
+    },
+    {
+      "path": "results/e10/records/paired_comparisons.csv",
+      "bytes": 188304,
+      "sha256": "8e8158d38c515df90cb971a6231f3d966d75fb6b64a589bcca8cf8fb16f7d5f0"
+    },
+    {
+      "path": "results/e10/records/e7b_exclusions.csv",
+      "bytes": 3720,
+      "sha256": "fd260bdbfa09b287f964b74d01e58da64b582bf1611439bec74ba59eaadbe48b"
+    },
+    {
+      "path": "results/e10/records/qat_cost_recovery.csv",
+      "bytes": 6066,
+      "sha256": "ec1ecefb0e581cdafbf025e56c2daeec158aa21d662a344b94f3c0d0465c1a64"
+    },
+    {
+      "path": "results/e10/records/pareto_tradeoffs.csv",
+      "bytes": 33489,
+      "sha256": "9a452baf49c8847e8a8b8a02bc84a6b1e30289f504265ea2716415634c485916"
+    },
+    {
+      "path": "src/quantbench/e10_analysis.py",
+      "bytes": 45486,
+      "sha256": "ff39124d6af84a7b1a0c38532e997b74f1f470b354eafff8b5e333f4d8992d89"
+    },
+    {
+      "path": "e10_analyze.py",
+      "bytes": 81,
+      "sha256": "4a88c330729c72c5dbb1f4ac29869b5e7036ebd365f13a152382b518ac5d37de"
+    },
+    {
+      "path": "README_experiments.md",
+      "bytes": 18056,
+      "sha256": "fc4ff89f080363e54722f129622e7b4683cfff9db39fb5eaca5e3e4ff9f26147"
+    },
+    {
+      "path": "experiments/quantization_experiment_plan_e3_complete.xlsx",
+      "bytes": 176103,
+      "sha256": "1c366a60a86dce5c6eae5dd5cf861a3f9077fc9493234acb89b1a29c6ed5b9a8"
+    }
+  ]
+}

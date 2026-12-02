@@ -1,0 +1,30 @@
+{
+  "signature": "1d293179572eb125e309de72a5c43cb51c2247646e7dc03e84e1c732f85d514b",
+  "fp32_path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+  "files": [
+    {
+      "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+      "sha256": "5074865afd6c8e95a941313cf9179359656bf3bb0b1b8e9f23efb39f6ce6bfbf"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n2048-d2218-per-channel\\int8_ptq.onnx",
+      "sha256": "c875f1e9e8406bf992108624c17bb274f63ab39e8ab90d43a0b28757a4362d62"
+    }
+  ],
+  "calibration_size": 2048,
+  "draw_seed": 2218,
+  "calibration_indices_sha256": "1fafb167a8044df9bef5c9c984ca0e48693034446c7cc00d15504a066b9faee1",
+  "weight_granularity": "per-channel",
+  "calibration_time_sec": 15.358052099996712,
+  "calibration_passes": 1,
+  "ptq_conversion_time_sec": 18.204744199989364,
+  "ort_quantized_kernels": 57,
+  "ort_fp32_kernels": 0,
+  "ort_quantized_kernel_coverage": 1.0,
+  "qdq_nodes": 57,
+  "qdq_quantized_nodes": 57,
+  "qdq_coverage": 1.0,
+  "fp32_onnx_bytes": 5150227,
+  "ptq_onnx_bytes": 1643673,
+  "notes": []
+}

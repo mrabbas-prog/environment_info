@@ -1,0 +1,192 @@
+{
+  "experiment": "E7a",
+  "run_id": "E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor",
+  "pair_id": "cifar10-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar10",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "calibration_size": 512,
+  "draw_seed": 2220,
+  "weight_granularity": "per-tensor",
+  "signature": "3db0c9867e8696642e6b2a835807036618d03c0ae4fdd18886c9220f3c302adc",
+  "status": "DEGRADED",
+  "completed_at": "2026-11-17T01:57:56.428036+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\shufflenet_v2_x1_0\\seed_42\\best_fp32.pt",
+    "sha256": "3e736c0e3c68c6ede3256f79f4cae65b53c4fcfa902fbcf930ec06610ad0192e"
+  },
+  "fp32_source": {
+    "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+    "sha256": "5074865afd6c8e95a941313cf9179359656bf3bb0b1b8e9f23efb39f6ce6bfbf"
+  },
+  "calibration_indices_sha256": "5b15b26d042f7c3143454adf2d3d9813de8f20a62d704ad1ceef7125664c55a7",
+  "config": {
+    "pairs": [
+      {
+        "dataset": "cifar10",
+        "architecture": "resnet18",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar10",
+        "architecture": "mobilenet_v2",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar10",
+        "architecture": "shufflenet_v2_x1_0",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar10",
+        "architecture": "efficientnet_b0",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar100",
+        "architecture": "resnet18",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar100",
+        "architecture": "mobilenet_v2",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar100",
+        "architecture": "shufflenet_v2_x1_0",
+        "seed": 42
+      },
+      {
+        "dataset": "cifar100",
+        "architecture": "efficientnet_b0",
+        "seed": 42
+      }
+    ],
+    "calibration_sizes": [
+      128,
+      512,
+      2048
+    ],
+    "draw_seeds": [
+      2218,
+      2219,
+      2220,
+      2221,
+      2222
+    ],
+    "granularities": [
+      "per-tensor",
+      "per-channel"
+    ],
+    "runs": 240,
+    "calibration_method": "MinMax",
+    "activation_type": "u8",
+    "weight_type": "s8",
+    "reduce_range": true,
+    "resolution": 224,
+    "split_seed": 42,
+    "weight_granularity_is_the_only_quantization_change": true,
+    "batch_size": 4,
+    "calibration_batch_size": 8,
+    "opset": 17,
+    "provider": "CPUExecutionProvider",
+    "validation_thresholds": {
+      "max_accuracy_loss_pp": 2.0,
+      "min_ort_quantized_kernel_coverage": 0.9
+    },
+    "calibration_sampling": "Five independent per-class stratified draws per dataset and size; each draw reused across both granularities and all architectures for the dataset.",
+    "selection_policy": "All 240 preregistered conditions are reported; calibration settings are not selected using test results.",
+    "test_policy": "Each fixed condition is evaluated once on the official test set after conversion and validation; test metrics are report-only.",
+    "paired_outputs": "Store FP32 and PTQ logits with labels and original example IDs for E10.",
+    "protocol_basis": "E3 frozen MinMax, U8 activations, reduce_range=True, resolution 224; only calibration size and weight granularity vary."
+  },
+  "conversion": {
+    "signature": "3db0c9867e8696642e6b2a835807036618d03c0ae4fdd18886c9220f3c302adc",
+    "fp32_path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+    "files": [
+      {
+        "path": "results\\e3\\artifacts\\cifar10\\shufflenet_v2_x1_0\\seed_42\\fp32.onnx",
+        "sha256": "5074865afd6c8e95a941313cf9179359656bf3bb0b1b8e9f23efb39f6ce6bfbf"
+      },
+      {
+        "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\int8_ptq.onnx",
+        "sha256": "bf9404f86cc74765e217a0b6826934d12f6c7d78b47e51e0f7745085e21f2a12"
+      }
+    ],
+    "calibration_size": 512,
+    "draw_seed": 2220,
+    "calibration_indices_sha256": "5b15b26d042f7c3143454adf2d3d9813de8f20a62d704ad1ceef7125664c55a7",
+    "weight_granularity": "per-tensor",
+    "calibration_time_sec": 3.8000138999923365,
+    "calibration_passes": 1,
+    "ptq_conversion_time_sec": 6.093882800007123,
+    "ort_quantized_kernels": 57,
+    "ort_fp32_kernels": 0,
+    "ort_quantized_kernel_coverage": 1.0,
+    "qdq_nodes": 57,
+    "qdq_quantized_nodes": 57,
+    "qdq_coverage": 1.0,
+    "fp32_onnx_bytes": 5150227,
+    "ptq_onnx_bytes": 1536674,
+    "notes": []
+  },
+  "validation": {
+    "signature": "3db0c9867e8696642e6b2a835807036618d03c0ae4fdd18886c9220f3c302adc",
+    "predictions": {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\validation_predictions.npz",
+      "sha256": "8ce21abf176fad559f4f93b4cd389125866128a24e7603f5474bf6d7718ac82e"
+    },
+    "examples": 5000,
+    "elapsed_sec": 56.41423150000628,
+    "fp32_accuracy": 0.9456,
+    "ptq_accuracy": 0.6222,
+    "fp32_macro_f1": 0.9455667568662655,
+    "ptq_macro_f1": 0.6103087657114146
+  },
+  "test": {
+    "signature": "3db0c9867e8696642e6b2a835807036618d03c0ae4fdd18886c9220f3c302adc",
+    "predictions": {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\test_predictions.npz",
+      "sha256": "e799310af8ea1c57d1a41ef07db24262652a4c6670b57daeec56565cc9f61afb"
+    },
+    "examples": 10000,
+    "elapsed_sec": 113.16185369998857,
+    "fp32_accuracy": 0.9406,
+    "ptq_accuracy": 0.6255,
+    "fp32_macro_f1": 0.9405891902587218,
+    "ptq_macro_f1": 0.61247898219326
+  },
+  "e2_validation_accuracy": 0.9458,
+  "e2_test_accuracy": 0.9407,
+  "validation_accuracy_loss_pp": 32.36,
+  "test_accuracy_delta_vs_e2_pp": -31.520000000000003,
+  "paired_ort_test_accuracy_delta_pp": -31.510000000000005,
+  "outputs": [
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\int8_ptq.onnx",
+      "sha256": "bf9404f86cc74765e217a0b6826934d12f6c7d78b47e51e0f7745085e21f2a12"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\conversion.json",
+      "sha256": "64b9c5d7628f9a066ea69bfaea9720ce3f72b39175149bfcda715baf544adabc"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\validation_predictions.npz",
+      "sha256": "8ce21abf176fad559f4f93b4cd389125866128a24e7603f5474bf6d7718ac82e"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\test_predictions.npz",
+      "sha256": "e799310af8ea1c57d1a41ef07db24262652a4c6670b57daeec56565cc9f61afb"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\validation_complete.json",
+      "sha256": "9fe67d31fd5fa1e2cf4ac7d5e832b7ef2efc3c4a3628a65ecdaf6e40b5fb2f49"
+    },
+    {
+      "path": "results\\e7a\\runs\\E7a-cifar10-shufflenet_v2_x1_0-s42-n512-d2220-per-tensor\\test_complete.json",
+      "sha256": "d9469ef45bce4ecaa636a0470f3d493005f59c64820bc29ae2af89a27b453ded"
+    }
+  ],
+  "content_sha256": "dd0f219521fed22a78fc0809e8db0e951ef5362c3d9d6e45b26b2287cd34c4f7"
+}

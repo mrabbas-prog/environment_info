@@ -1,0 +1,359 @@
+{
+  "experiment_id": "E3",
+  "operation": "organize completed results and remove verified redundancy",
+  "performed_at": "2026-11-05T13:57:44.598569+05:00",
+  "previous_manifest_sha256": "cba8ff8be294b8704ec62415279c5003af22bf0d9e707b5688c3c9cf062bfbf7",
+  "previous_manifest": "results/e3/history/manifests/pre_cleanup.json",
+  "before_files": 114,
+  "before_bytes": 1190684983,
+  "original_candidate_outcomes": 68,
+  "corrective_export_outcomes": 4,
+  "moves": [
+    {
+      "from": "results/e3/pilot_results.csv",
+      "to": "results/e3/records/pilot_results.csv",
+      "sha256_before_move": "8d2da73d4bc9befaaa278355aa10e6d0e6c54388e9bd44c0388ef22187882d36"
+    },
+    {
+      "from": "results/e3/failure_log.csv",
+      "to": "results/e3/records/failure_log.csv",
+      "sha256_before_move": "ffd3a9221f638b3caa70ef85c68d98053c6816fd73e3765dda9b538463d4064f"
+    },
+    {
+      "from": "results/e3/qat_inference_review/pilot_results.csv",
+      "to": "results/e3/records/qat_inference_results.csv",
+      "sha256_before_move": "8654bb229aa255a9ef1468f82171146523527c5b9ed62ae44d12a38927d392de"
+    },
+    {
+      "from": "results/e3/pilot_protocol.json",
+      "to": "results/e3/protocols/pilot_protocol.json",
+      "sha256_before_move": "a97207a918bfa3ca6846468d6f7840372752353418837befc10632cc860cefbe"
+    },
+    {
+      "from": "results/e3/qat_inference_review/review_protocol.json",
+      "to": "results/e3/protocols/qat_inference_review.json",
+      "sha256_before_move": "131dd8fe6f857ec8f5252f32edec3882a60541d89e5bc971521b5fc7913a2919"
+    },
+    {
+      "from": "results/e3/data_manifest.json",
+      "to": "results/e3/audits/data_manifest.json",
+      "sha256_before_move": "d88a12d9e4dc13833c6d375b398148bb77c5e299cf6b83978eb3cbfe5cc63906"
+    },
+    {
+      "from": "results/e3/inference_graph_audit.json",
+      "to": "results/e3/audits/inference_graph_audit.json",
+      "sha256_before_move": "3bf02ea7006a0396d2c1a2ad7f97d4cbeb6d45105df30e7b012eb76f505a1bab"
+    },
+    {
+      "from": "results/e3/pre_completion_snapshot/pilot_protocol.json",
+      "to": "results/e3/history/pre_completion_protocol.json",
+      "sha256_before_move": "137d14cd71d1b9788175350f0f5fd595aff8a6f070b7ec7fd62b31b7101986dc"
+    },
+    {
+      "from": "results/e3/pre_completion_snapshot/selected_settings.json",
+      "to": "results/e3/history/pre_completion_settings.json",
+      "sha256_before_move": "57dbfed3fc1e1abfde215055a9cf7d70567ca7ddd8f1661503d2657927a5b5f4"
+    },
+    {
+      "from": "results/e3/completion_manifest_revision1.json",
+      "to": "results/e3/history/manifests/completion_revision1.json",
+      "sha256_before_move": "ccfcb23e5d696f1c818939f56ef560df04557b4dd0b8bd9142d6df0aa0ad395b"
+    },
+    {
+      "from": "results/e3/qat_inference_review/controller.log",
+      "to": "results/e3/logs/qat_inference_cpu.log",
+      "sha256_before_move": "8bf4c14cb44905f38317d64957308ac71267e5383b75818a71db780c1aeb8c88"
+    },
+    {
+      "from": "results/e3/qat_inference_review/controller_cuda_comparison.log",
+      "to": "results/e3/logs/qat_inference_cuda.log",
+      "sha256_before_move": "b7583072182478853da4be672f7135c65b63791618bf51ad3bf684b52cb48860"
+    },
+    {
+      "from": "results/e3/qat_inference_review/artifacts/cifar10/resnet18/seed_42/qat-lr0.001-cifar10-resnet18-seed42-epoch1.onnx",
+      "to": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-reference-lr0.001-cifar10-resnet18-seed42-epoch1.onnx",
+      "sha256_before_move": "f288682cef3aed334c9807ec9945f8affc67f52e7c03a28f1fb0d41633c28794"
+    },
+    {
+      "from": "results/e3/qat_inference_review/artifacts/cifar10/resnet18/seed_42/qat-lr0.0001-cifar10-resnet18-seed42-epoch1.onnx",
+      "to": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-reference-lr0.0001-cifar10-resnet18-seed42-epoch1.onnx",
+      "sha256_before_move": "7a5febaf32aac43f8cb78067974abcafd006c32f3cb2954e5953b36bb56ac10d"
+    },
+    {
+      "from": "results/e3/qat_inference_review/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "to": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-reference-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "sha256_before_move": "3c4bdeb07d2bea4027baf7cf7281defb29c45029c592eed4ce68adf5bfe3fa14"
+    },
+    {
+      "from": "results/e3/qat_inference_review/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "to": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-reference-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "sha256_before_move": "1d019e7534452a4c84f1aa01973c0cff24e271002f8ff226eabb1681371a771c"
+    }
+  ],
+  "removed": [
+    {
+      "path": "results/e3/pre_completion_snapshot/pilot_results.csv",
+      "bytes": 36474,
+      "sha256": "8d2da73d4bc9befaaa278355aa10e6d0e6c54388e9bd44c0388ef22187882d36",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/records/pilot_results.csv"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar10/resnet18/seed_42/qat-lr0.001-cifar10-resnet18-seed42-epoch1.pt",
+      "bytes": 45012285,
+      "sha256": "dc031146f1c86e75878a4cf32b4a8245ed9b816a851d324d6a79d956a2fe8cb5",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-lr0.001-cifar10-resnet18-seed42-epoch1.pt"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar10/resnet18/seed_42/qat-lr0.0001-cifar10-resnet18-seed42-epoch1.pt",
+      "bytes": 45012768,
+      "sha256": "a4a578a702c921f20c4492f58e212898bbbbe6fb5594bb4afd1182bd523a714a",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-lr0.0001-cifar10-resnet18-seed42-epoch1.pt"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "bytes": 18018588,
+      "sha256": "b8d27b191b975d744815c108deea515363303f41ec5e6cf8e7d15af549dce20e",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.pt"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "bytes": 18020807,
+      "sha256": "1e2468587191cd265d9bc715e0070de3d160880567e9e4be23954bd39a5c95e6",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.pt"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar10/resnet18/seed_42/fp32.onnx",
+      "bytes": 44717075,
+      "sha256": "a0722cc75af0b8f56c1b7be4b89f8c0bac57815635ff8b64f0805cb6d104233a",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/artifacts/cifar10/resnet18/seed_42/fp32.onnx"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar100/efficientnet_b0/seed_42/fp32.onnx",
+      "bytes": 16532598,
+      "sha256": "3f61a28b268c29d446e302c3c23f7190e6dd0e8222d8ae4555380f9fd014700f",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/fp32.onnx"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/resnet18/seed_42/ptq-cifar10-resnet18-entropy-n512-u8-rr0.onnx",
+      "bytes": 11299195,
+      "sha256": "4ee19ce60e29cede87115482d7cc99bcda6fe78bbcda77bc26d8dcae990791c0",
+      "reason": "byte-identical duplicate",
+      "canonical": "results/e3/artifacts/cifar10/resnet18/seed_42/ptq-cifar10-resnet18-minmax-n512-u8-rr0.onnx"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/efficientnet_b0/seed_42/_ort_optimized.onnx",
+      "bytes": 4798853,
+      "sha256": "8fbb282da7defe06ce8a8bdbc84e5625b8012cecc0f56737abc7a6c08edf8aac",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/efficientnet_b0/seed_42/_preprocessed.onnx",
+      "bytes": 16096235,
+      "sha256": "2ad2b293292e222f567b034862216adcbf42a6172d06fed96d9fbc413b113e1a",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/mobilenet_v2/seed_42/_ort_optimized.onnx",
+      "bytes": 2484811,
+      "sha256": "2a9a70ef8a52e8f8ac59b0c8d114ff052fd4ae9c3bd8a4fbecd77c6ab9e573ab",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/mobilenet_v2/seed_42/_preprocessed.onnx",
+      "bytes": 8924081,
+      "sha256": "670b984d390054af2eef62c83bc2cc2849f3a0cb4a49ced4cc2e5922a4d6ecc7",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/resnet18/seed_42/_ort_optimized.onnx",
+      "bytes": 11350128,
+      "sha256": "768d8a6743a6ec660a1b1be9902586fa2132f634986cfce37b70c7e116861aac",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/resnet18/seed_42/_preprocessed.onnx",
+      "bytes": 44720611,
+      "sha256": "6673b452d95c4f12dc1d16de27b8408d9c64435ce62c2848cdf23f33ac0f18cc",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/shufflenet_v2_x1_0/seed_42/_ort_optimized.onnx",
+      "bytes": 1532957,
+      "sha256": "fa2523ddb311e76e8185b804981156ffc173d1426d181995c48968217b4198d2",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar10/shufflenet_v2_x1_0/seed_42/_preprocessed.onnx",
+      "bytes": 5154499,
+      "sha256": "814a54cef9e220ae9458c40c69a2f21c2f7e66d06ab7d9c75a45827d922f60b4",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/_ort_optimized.onnx",
+      "bytes": 4973213,
+      "sha256": "4d1d5735a4cbc629aaf8aa405cef6ed1fac1aa7764c87e26dafdcbef264b7d80",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/_preprocessed.onnx",
+      "bytes": 16557397,
+      "sha256": "8c56be8924f31d33efc2151a36db4dfb8aecfd3bf8975fde12dcf8d6e1f876eb",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/mobilenet_v2/seed_42/_ort_optimized.onnx",
+      "bytes": 2600859,
+      "sha256": "e8968b8cec38e2c0c576eaeb74a4e54af22c525c62818d9390f1f141b44ba5c3",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/mobilenet_v2/seed_42/_preprocessed.onnx",
+      "bytes": 9385243,
+      "sha256": "1ec7e0ea5ef1749c5f5112c69076a3b7f06d3896eddd5ee129a84fa83812ca32",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/resnet18/seed_42/_ort_optimized.onnx",
+      "bytes": 11326417,
+      "sha256": "c335abe1fd2c00b6650ece14ef1c0b59090c2c4d5a01a730c44ad4d604b8bbc2",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/resnet18/seed_42/_preprocessed.onnx",
+      "bytes": 44905293,
+      "sha256": "7c260b17669676a5f0aa62f8ac9b80c4346b37b9fb2afbf8e69bb2e64cf6437a",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/shufflenet_v2_x1_0/seed_42/_ort_optimized.onnx",
+      "bytes": 1626280,
+      "sha256": "7d9f07bb0c20e54c939cc8118e2c074c3fdf36e014968780e8f1e9fedcb2fbbe",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/artifacts/cifar100/shufflenet_v2_x1_0/seed_42/_preprocessed.onnx",
+      "bytes": 5523501,
+      "sha256": "ee8547cf674b8f73510095c061c7bb9ba008d112b51b54ec17fcc06d0c2bec4d",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar10/resnet18/seed_42/_ort_optimized.onnx",
+      "bytes": 11229253,
+      "sha256": "1cc1df9e073561140f4c3b15f2374dcc495e9437e50f0fa0306f546a69a869e2",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/qat_inference_review/artifacts/cifar100/efficientnet_b0/seed_42/_ort_optimized.onnx",
+      "bytes": 4444497,
+      "sha256": "016e3f393e2edc5920df47d4ad73f8fd10936376ea3de8201b1124141738d36a",
+      "reason": "regenerable ONNX intermediate"
+    },
+    {
+      "path": "results/e3/pilot_state.json",
+      "bytes": 25555,
+      "sha256": "94aae84e754cefe86f4e8a9723f3c726d3a2434faa639347df89a841cc6eb08c",
+      "reason": "redundant completed-run state or protocol copy"
+    },
+    {
+      "path": "results/e3/pre_completion_snapshot/pilot_state.json",
+      "bytes": 5244,
+      "sha256": "9581b7476bd330ce8d3d68ef82a393b79a71bc7964138f11ada3cf6dfec3f43d",
+      "reason": "redundant completed-run state or protocol copy"
+    },
+    {
+      "path": "results/e3/qat_inference_review/pilot_state.json",
+      "bytes": 116,
+      "sha256": "1656caf3fd5aeefdde30f10396a227de4206b65d89d84c6d7fd2555951fd4f2e",
+      "reason": "redundant completed-run state or protocol copy"
+    },
+    {
+      "path": "results/e3/qat_inference_review/pilot_protocol.json",
+      "bytes": 6317,
+      "sha256": "1f80584afadd2b386b50cf797d71fbdf02595126e7da4e2ecdc05a3e25287b4b",
+      "reason": "redundant completed-run state or protocol copy"
+    }
+  ],
+  "csv_path_updates": [
+    {
+      "run_id": "ptq-cifar10-resnet18-entropy-n512-u8-rr0",
+      "field": "artifact_path",
+      "before": "D:\\Bilal Ahmad\\environment_info\\results\\e3\\artifacts\\cifar10\\resnet18\\seed_42\\ptq-cifar10-resnet18-entropy-n512-u8-rr0.onnx",
+      "after": "results/e3/artifacts/cifar10/resnet18/seed_42/ptq-cifar10-resnet18-minmax-n512-u8-rr0.onnx",
+      "table": "records/pilot_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.001-cifar10-resnet18-seed42-epoch1",
+      "field": "checkpoint_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.001-cifar10-resnet18-seed42-epoch1.pt",
+      "after": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-lr0.001-cifar10-resnet18-seed42-epoch1.pt",
+      "table": "records/qat_inference_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.001-cifar10-resnet18-seed42-epoch1",
+      "field": "artifact_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.001-cifar10-resnet18-seed42-epoch1.onnx",
+      "after": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-reference-lr0.001-cifar10-resnet18-seed42-epoch1.onnx",
+      "table": "records/qat_inference_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar10-resnet18-seed42-epoch1",
+      "field": "checkpoint_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.0001-cifar10-resnet18-seed42-epoch1.pt",
+      "after": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-lr0.0001-cifar10-resnet18-seed42-epoch1.pt",
+      "table": "records/qat_inference_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar10-resnet18-seed42-epoch1",
+      "field": "artifact_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar10\\resnet18\\seed_42\\qat-lr0.0001-cifar10-resnet18-seed42-epoch1.onnx",
+      "after": "results/e3/artifacts/cifar10/resnet18/seed_42/qat-reference-lr0.0001-cifar10-resnet18-seed42-epoch1.onnx",
+      "table": "records/qat_inference_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1",
+      "field": "checkpoint_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "after": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "table": "records/qat_inference_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1",
+      "field": "artifact_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "after": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-reference-lr0.001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "table": "records/qat_inference_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1",
+      "field": "checkpoint_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "after": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.pt",
+      "table": "records/qat_inference_results.csv"
+    },
+    {
+      "run_id": "qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1",
+      "field": "artifact_path",
+      "before": "results\\e3\\qat_inference_review\\artifacts\\cifar100\\efficientnet_b0\\seed_42\\qat-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "after": "results/e3/artifacts/cifar100/efficientnet_b0/seed_42/qat-reference-lr0.0001-cifar100-efficientnet_b0-seed42-epoch1.onnx",
+      "table": "records/qat_inference_results.csv"
+    }
+  ],
+  "removed_bytes": 406321150,
+  "scientific_settings_unchanged": true,
+  "original_status_counts": {
+    "PASS": 15,
+    "FAIL": 14,
+    "DEGRADED": 39
+  },
+  "corrective_status_counts": {
+    "DEGRADED": 3,
+    "PASS": 1
+  }
+}

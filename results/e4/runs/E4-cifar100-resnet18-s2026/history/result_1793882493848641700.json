@@ -1,0 +1,12 @@
+{
+  "experiment": "E4",
+  "run_id": "E4-cifar100-resnet18-s2026",
+  "dataset": "cifar100",
+  "architecture": "resnet18",
+  "seed": 2026,
+  "signature": "69888feff8f1ee2288eca3e8284533a62ddbad8d07b3e763d78b6a0a301bc100",
+  "status": "FAIL",
+  "completed_at": "2026-11-05T15:01:42.011150+05:00",
+  "error": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\ort.quant.f5_mz_va'",
+  "content_sha256": "f74f6b54db2e8ceff8b1fa611ab7bbdf5d4f20828adfa03f3a5153f593397107"
+}

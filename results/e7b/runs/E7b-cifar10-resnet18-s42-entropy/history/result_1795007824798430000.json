@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-resnet18-s42-entropy",
+  "pair_id": "cifar10-resnet18-s42",
+  "dataset": "cifar10",
+  "architecture": "resnet18",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "658b44f562914cb6a096ac497e684681c9f3b97f37e1126e910cd5a0cf2174fa",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:14:00.699119+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "d9d271b324eb0674a7f1781cb058c7e1bee0a8b9f6187cd52580db6d7f82f0ac"
+}

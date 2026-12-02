@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar10-mobilenet_v2-s42",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "signature": "4b1ff818194eb033f3b6e8550fef4b2b980b147d44bf1360b19b76ff3b1c9c64",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:29:47.353134+05:00",
+  "error": "ValidationError: Nodes in a graph must be topologically sorted, however input 'graph_input_cast_0' of node: \nname: /features/features.0/features.0.0/Conv OpType: Conv\n is not output of any previous nodes.",
+  "content_sha256": "5decda8a8f209da766a1a7334d058088b9d78daf2c49bbf7e671f141222bf741"
+}

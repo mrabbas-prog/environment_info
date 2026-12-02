@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar10-mobilenet_v2-s42-percentile",
+  "pair_id": "cifar10-mobilenet_v2-s42",
+  "dataset": "cifar10",
+  "architecture": "mobilenet_v2",
+  "seed": 42,
+  "calibration_method": "Percentile",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "5437a8e4a3c304b57478fcd8cc5d302506ce076a6d7d19d65bc57a7cbdf0d63d",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:14:12.818673+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "575ada332e8418c1a253c898252f8c5a24b11e39540cb12b7bb64dd5476c9878"
+}

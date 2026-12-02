@@ -1,0 +1,25 @@
+{
+  "purpose": "runner measurement smoke; excluded from E9 results",
+  "protocol_signature": "554d94d16bfe9b8a2e6105bb2eea8c22ba4973cf1da0f5bd20fbf2e8580d8828",
+  "result": {
+    "artifact_id": "E9-cifar10-resnet18-s42-fp32",
+    "thread_condition": "one_thread",
+    "intra_op_num_threads": 1,
+    "repetition": 0,
+    "attempt": 0,
+    "status": "PASS",
+    "session_start_ms": 164.2103,
+    "latency_median_ms": 31.8309,
+    "latency_p95_ms": 31.88265,
+    "throughput_images_per_second": 31.7633377232913,
+    "peak_working_set_mib": 303.98828125,
+    "peak_pagefile_mib": 379.03515625,
+    "private_usage_mib": 378.98046875,
+    "latency_samples_ms": [
+      31.8884,
+      31.7734
+    ],
+    "error": "",
+    "completed_at": "2026-11-26T17:44:44.736990+05:00"
+  }
+}

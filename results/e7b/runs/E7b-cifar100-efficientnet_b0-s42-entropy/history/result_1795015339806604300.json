@@ -1,0 +1,17 @@
+{
+  "experiment": "E7b",
+  "run_id": "E7b-cifar100-efficientnet_b0-s42-entropy",
+  "pair_id": "cifar100-efficientnet_b0-s42",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "calibration_method": "Entropy",
+  "calibration_size": 128,
+  "draw_seed": 2218,
+  "weight_granularity": "per-channel",
+  "signature": "cf1774193b1187cec328a2b87e9765bfbf61ebcda22fd97abccc687ce6a24764",
+  "status": "FAIL",
+  "completed_at": "2026-11-18T18:18:05.376571+05:00",
+  "error": "RuntimeError: E4 input/output changed or is missing: D:\\Bilal Ahmad\\environment_info\\src\\quantbench\\e7b_ptq.py",
+  "content_sha256": "5c80d71345737bae276650af3573f8a6323aac02d79662855cbf0d4d0e5d0377"
+}

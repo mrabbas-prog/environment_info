@@ -1,0 +1,26 @@
+{
+  "signature": "c14212fb99b88ba652375fa097a849f9b698bbe7e15c7e690ef5e073aabe40ef",
+  "fp32_path": "results\\e4\\runs\\E4-cifar10-resnet18-s123\\fp32.onnx",
+  "ptq_path": "results\\e4\\runs\\E4-cifar10-resnet18-s123\\int8_ptq.onnx",
+  "files": [
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-resnet18-s123\\fp32.onnx",
+      "sha256": "22486a89530b05a108eac55fa7f1dbc3aa33583401ab8eb21dac9ab947f4fcb8"
+    },
+    {
+      "path": "results\\e4\\runs\\E4-cifar10-resnet18-s123\\int8_ptq.onnx",
+      "sha256": "9f28eb327c5b90e59a3370d2d051704945efd12494fe1e3557838319b58cb958"
+    }
+  ],
+  "export_time_sec": 1.4313226999947801,
+  "ptq_conversion_time_sec": 6.369958299997961,
+  "calibration_time_sec": 2.4571809000044595,
+  "calibration_passes": 1,
+  "ort_quantized_kernels": 21,
+  "ort_fp32_kernels": 0,
+  "ort_quantized_kernel_coverage": 1.0,
+  "qdq_coverage": 1.0,
+  "fp32_onnx_bytes": 44717075,
+  "ptq_onnx_bytes": 11299195,
+  "notes": []
+}

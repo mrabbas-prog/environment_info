@@ -1,0 +1,174 @@
+{
+  "experiment": "E6",
+  "run_id": "E6-cifar100-efficientnet_b0-s42-ep10",
+  "pair_id": "cifar100-efficientnet_b0-s42",
+  "dataset": "cifar100",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "epoch_budget": 10,
+  "signature": "01b55a77ce9e86c8b317e74c850524c65ec7d7926c656f8a17a742b4a8b4b5c0",
+  "status": "DEGRADED",
+  "completed_at": "2026-11-08T02:27:37.005764+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar100\\efficientnet_b0\\seed_42\\best_fp32.pt",
+    "sha256": "0b540aed1fe313d95ad6dc146d41f05fbe10a66dec08254f9b0b89bc19497668"
+  },
+  "training": {
+    "training_time_sec": 10749.737870299956,
+    "selection_export_and_eval_time_sec": 1479.4134926000552,
+    "epochs_completed": 10,
+    "selected_epoch": 8,
+    "device": "cuda"
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9380631758954789,
+      "train_accuracy": 0.7326222222222222,
+      "epoch_training_time_sec": 1074.3316514999897,
+      "converted_validation_accuracy": 0.7358,
+      "selection_export_and_eval_time_sec": 148.1726067000127
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7483047944333818,
+      "train_accuracy": 0.7807555555555555,
+      "epoch_training_time_sec": 1074.2967549999885,
+      "converted_validation_accuracy": 0.786,
+      "selection_export_and_eval_time_sec": 149.70338560000528
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6841165931118859,
+      "train_accuracy": 0.7987333333333333,
+      "epoch_training_time_sec": 1074.0595632999903,
+      "converted_validation_accuracy": 0.79,
+      "selection_export_and_eval_time_sec": 148.62560780000058
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6462576280064053,
+      "train_accuracy": 0.8101333333333334,
+      "epoch_training_time_sec": 1074.8706243000051,
+      "converted_validation_accuracy": 0.7928,
+      "selection_export_and_eval_time_sec": 148.55370840002433
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6152203073528077,
+      "train_accuracy": 0.8185777777777777,
+      "epoch_training_time_sec": 1075.9919541999989,
+      "converted_validation_accuracy": 0.7992,
+      "selection_export_and_eval_time_sec": 148.42293899998185
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5901183215909535,
+      "train_accuracy": 0.8263777777777778,
+      "epoch_training_time_sec": 1077.2829855999735,
+      "converted_validation_accuracy": 0.8084,
+      "selection_export_and_eval_time_sec": 148.04891320000752
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.5676623825927576,
+      "train_accuracy": 0.8340222222222222,
+      "epoch_training_time_sec": 1073.7724314999941,
+      "converted_validation_accuracy": 0.809,
+      "selection_export_and_eval_time_sec": 146.99953339999774
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.5467827479249902,
+      "train_accuracy": 0.8381777777777778,
+      "epoch_training_time_sec": 1075.5546794999973,
+      "converted_validation_accuracy": 0.8124,
+      "selection_export_and_eval_time_sec": 147.21331859999918
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.5434556872791714,
+      "train_accuracy": 0.8378444444444444,
+      "epoch_training_time_sec": 1075.4915039000043,
+      "converted_validation_accuracy": 0.8104,
+      "selection_export_and_eval_time_sec": 146.96432910001022
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5255322309282091,
+      "train_accuracy": 0.8437555555555556,
+      "epoch_training_time_sec": 1074.0857215000142,
+      "converted_validation_accuracy": 0.8084,
+      "selection_export_and_eval_time_sec": 146.70915080001578
+    }
+  ],
+  "selected_epoch": 8,
+  "validation": {
+    "accuracy": 0.8124,
+    "macro_f1": 0.8109439756308214,
+    "examples": 5000,
+    "selected_epoch": 8,
+    "selection_validation_accuracy": 0.8124,
+    "e5_qat_accuracy": 0.7202,
+    "delta_vs_e5_qat_pp": 9.220000000000006
+  },
+  "test": {
+    "accuracy": 0.8064,
+    "macro_f1": 0.8056916164167588,
+    "examples": 10000,
+    "e5_qat_accuracy": 0.72,
+    "delta_vs_e5_qat_pp": 8.640000000000004
+  },
+  "conversion": {
+    "quantized_kernels": 82,
+    "fp32_kernels": 0,
+    "kernel_coverage": 1.0,
+    "qdq_nodes": 82,
+    "qdq_quantized_nodes": 82,
+    "qdq_coverage": 1.0,
+    "artifact_bytes": 16799436
+  },
+  "e2_validation_accuracy": 0.8544,
+  "e2_test_accuracy": 0.8542,
+  "validation_accuracy_loss_pp": 4.200000000000004,
+  "test_accuracy_delta_vs_e2_pp": -4.779999999999996,
+  "artifact": {
+    "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\qat_int8.onnx",
+    "sha256": "512e31bc9d70f9b4a3db27a2510304338e1739b5f8d4ec9d56510514c140e18a"
+  },
+  "outputs": [
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\qat_int8.onnx",
+      "sha256": "512e31bc9d70f9b4a3db27a2510304338e1739b5f8d4ec9d56510514c140e18a"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\selected_qat_checkpoint.pt",
+      "sha256": "1f8273a5e6ec7a86d082e3ce10c1f47b3911bde0276a6ddcdfb3380569c149d1"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\training_checkpoint.pt",
+      "sha256": "8cae45785c9524bc54d80bc0d9b75423ac50411e5e5f3ab07aa919901c92b553"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\epoch_metrics.json",
+      "sha256": "d7923f80668a7ca47102ef98a020462516535b7a98a8dc09c8e537e501d71fea"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\validation_predictions.npz",
+      "sha256": "6c758e1a01a7e6952f3790719bf4835ceb7e13cf588f89417b7dcb79d1d41067"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\test_predictions.npz",
+      "sha256": "85e9dd53969d3d0ff440482287707501cf26b7c6dd26c66a49b38c7219ff8626"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\paired_validation_vs_e5.npz",
+      "sha256": "eb3907ab5c5fd176b512b3bee1dc7ef074d613f9ce65b96e7d36f4b7dbb6423b"
+    },
+    {
+      "path": "results\\e6\\runs\\E6-cifar100-efficientnet_b0-s42-ep10\\paired_test_vs_e5.npz",
+      "sha256": "90a1916c01ef9240868d27eb6fc7c0287f544957e806cc886aaa5c2cd38f75d1"
+    }
+  ],
+  "content_sha256": "07a168e603f364b9a3aa0fb66d6212baee34dd4a541386ada7bd02160e87d181"
+}

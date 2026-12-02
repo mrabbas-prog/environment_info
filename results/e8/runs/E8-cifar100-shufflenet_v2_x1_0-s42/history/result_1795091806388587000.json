@@ -1,0 +1,12 @@
+{
+  "experiment": "E8",
+  "run_id": "E8-cifar100-shufflenet_v2_x1_0-s42",
+  "dataset": "cifar100",
+  "architecture": "shufflenet_v2_x1_0",
+  "seed": 42,
+  "signature": "d46b4f4533e08b5b8951c83ac17d2877689d91f3882a6663fca55e62d501f68b",
+  "status": "FAIL",
+  "completed_at": "2026-11-19T17:30:02.956960+05:00",
+  "error": "ValidationError: Nodes in a graph must be topologically sorted, however input 'graph_input_cast_0' of node: \nname: /conv1/conv1.0/Conv OpType: Conv\n is not output of any previous nodes.",
+  "content_sha256": "159a43900b912cf3a4e3fb956a09a5e2ca2812174dccd605afce97c147ac2c1a"
+}

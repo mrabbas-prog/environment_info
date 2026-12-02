@@ -1,0 +1,86 @@
+{
+  "experiment": "E5",
+  "run_id": "E5-qat-cifar10-efficientnet_b0-s42",
+  "pair_id": "cifar10-efficientnet_b0-s42",
+  "condition": "qat",
+  "dataset": "cifar10",
+  "architecture": "efficientnet_b0",
+  "seed": 42,
+  "signature": "4e5de4207b0bbcd1a87a482145f9a442c4b52c2d8ca753351f5f78f763403b49",
+  "status": "DEGRADED",
+  "completed_at": "2026-11-07T01:04:18.818825+05:00",
+  "checkpoint": {
+    "path": "results\\e2\\cifar10\\efficientnet_b0\\seed_42\\best_fp32.pt",
+    "sha256": "083467a6b74c6ee9cdde501e73ee026d2b213a8380bdc082916329c5754c105d"
+  },
+  "training": {
+    "training_time_sec": 1059.630717500011,
+    "train_loss": 0.3035850268640659,
+    "train_accuracy": 0.8988222222222222,
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "validation": {
+    "accuracy": 0.929,
+    "macro_f1": 0.929150476955661,
+    "examples": 5000,
+    "predictions": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\validation_predictions.npz",
+    "fake_quant_accuracy": 0.9408,
+    "fake_quant_to_onnx_accuracy_gap_pp": 1.1799999999999922,
+    "fake_quant_onnx_prediction_agreement": 0.9516,
+    "continued_fp32_control_accuracy": 0.9674,
+    "qat_vs_control_delta_pp": -3.839999999999999
+  },
+  "test": {
+    "accuracy": 0.9245,
+    "macro_f1": 0.9246409342808237,
+    "examples": 10000,
+    "continued_fp32_control_accuracy": 0.9639,
+    "qat_vs_control_delta_pp": -3.939999999999999
+  },
+  "conversion": {
+    "quantized_kernels": 82,
+    "fp32_kernels": 0,
+    "kernel_coverage": 1.0,
+    "qdq_nodes": 82,
+    "qdq_quantized_nodes": 82,
+    "qdq_coverage": 1.0
+  },
+  "e2_validation_accuracy": 0.972,
+  "e2_test_accuracy": 0.9676,
+  "validation_accuracy_loss_pp": 4.299999999999993,
+  "test_accuracy_delta_vs_e2_pp": -4.310000000000002,
+  "qat_vs_control_validation_delta_pp": -3.839999999999999,
+  "qat_vs_control_test_delta_pp": -3.939999999999999,
+  "artifact": {
+    "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\qat_int8.onnx",
+    "sha256": "4b138cbf160611f169b2600195f3ac1868d0d4e5de51e77970ac797c28517929"
+  },
+  "outputs": [
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\qat_int8.onnx",
+      "sha256": "4b138cbf160611f169b2600195f3ac1868d0d4e5de51e77970ac797c28517929"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\qat_checkpoint.pt",
+      "sha256": "c5db56053bd47c034b2e98551fa596e4bd48aafdd7d1a080023d47b0d1225042"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\validation_predictions.npz",
+      "sha256": "dfee813d307d8f837810d3e4e11f95786059bb297e7bfc4bb1a1fcc294c0e5cb"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\test_predictions.npz",
+      "sha256": "038e27baed2521911b68066ba28ef43bf9983608c93c5d06e69874a46352b7d5"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\paired_validation_predictions.npz",
+      "sha256": "baf600e7934f13bbceaef37578bcfae31e15d3e5206ad89c52e2256a1c5b8b6b"
+    },
+    {
+      "path": "results\\e5\\runs\\E5-qat-cifar10-efficientnet_b0-s42\\paired_test_predictions.npz",
+      "sha256": "f8785173c11d39a85ad6508384adeb7dce04ffc44937b57b2de1b5273ed589b7"
+    }
+  ],
+  "content_sha256": "0cdf02ecd05ac72e5ae78b9866d6ebf10f789b7ac473f9ef02fa7c6835da466e"
+}
