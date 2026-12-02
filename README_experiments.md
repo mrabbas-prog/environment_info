@@ -13,6 +13,7 @@ Python implementations live in `src/quantbench/`; root-level Python files are co
 - Select checkpoints by validation accuracy. Test metrics are calculated only after checkpoint selection.
 - E6 pairs: ResNet-18/CIFAR-10 and EfficientNet-B0/CIFAR-100.
 - E3 chooses PTQ/QAT and runtime settings using validation data only. Freeze those choices before E4 and E5.
+- Weight-range detail: primary E4 PTQ (and the fixed E7a/E7b PTQ settings) use ONNX Runtime `reduce_range=True` with signed INT8 weights. ONNX Runtime describes this as a 7-bit reduced weight range; the installed 1.30.0 quantizer uses `qmin=-64, qmax=64`. QAT uses PyTorch fake-quant weights configured to the full signed range `[-128, 127]`. Both are stored in INT8 tensors, so `reduce_range` narrows representable values but does not pack weights into fewer than one byte each. PTQ/QAT comparisons therefore do not isolate training method from weight range. See the [ONNX Runtime quantization documentation](https://onnxruntime.ai/docs/how-to/quantization.html).
 - E9-0 and E9 are complete: all 96 artifacts passed CPU compatibility, the timed-runner smoke passed, and all 960 timed sessions finished without failures. See `results/e9/summary.md` and `results/e9/records/` for per-session data and paired summaries.
 
 ## E3 validation-only pilot

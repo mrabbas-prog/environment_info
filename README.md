@@ -8,6 +8,7 @@ The completed work is organized as E0–E10. The experiment plan and detailed st
 
 - E9 completed 960 CPU benchmark sessions across 96 artifacts. A separate 240-session QAT export amendment stored QAT weights in INT8, reducing median artifact size from 12.34 MiB to 3.33 MiB without changing the checked logits. Under this CPU setup, packed QAT remained slower than matched FP32 at the median; this result is specific to the tested export, runtime, and processor. See [the amendment report](results/e9_qat_packed/report.md).
 - E10 recomputed metrics from saved predictions and performed paired comparisons. Its confidence intervals condition on each trained checkpoint and do not represent variation across training seeds.
+- Primary PTQ uses ONNX Runtime's reduced signed weight range `[-64, 64]`, while QAT uses the full configured INT8 interval `[-128, 127]`. Both are stored as INT8; this range difference means PTQ/QAT contrasts are not a pure training-method comparison.
 - E10 is a post-hoc synthesis: individual experiment summaries had already reported test results before the combined analysis protocol was locked. E7a and E7b were report-only test sweeps. Eight E7b conditions remain excluded after resource-related calibration failures.
 - Read the per-experiment summaries and limitations before interpreting pooled findings. E8 GPU timing is separate from E9 CPU measurements; accuracy and energy were not measured in E9.
 

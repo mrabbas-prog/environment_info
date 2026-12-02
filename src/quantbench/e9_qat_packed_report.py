@@ -109,6 +109,8 @@ def main():
         "",
         "Packing corrected the storage representation but did not improve CPU speed in this rebenchmark. Relative to the original QAT export, packed QAT had higher median batch-1 latency at both thread settings and lower median batch-32 throughput. Its file size was substantially smaller. This is an observation about this QAT conversion, ONNX Runtime CPU execution, and Intel Core i5-9500 setup; it does not establish that QAT is generally slower. The original E9 pooled QAT rows describe the uncompressed export and should not be used as the final QAT file-size result.",
         "",
+        "The PTQ references use signed INT8 weights with `reduce_range=True` (the recorded ONNX Runtime 1.30.0 qrange is [-64, 64]); QAT weights were configured for [-128, 127]. Both use one-byte INT8 storage. Therefore, PTQ-versus-QAT speed/size comparisons also differ in weight quantization range and are not a pure comparison of training methods.",
+        "",
         "This amendment is supplemental to the original frozen E9 and E10 records. The original E10 Pareto analysis uses the original QAT artifact sizes and timings; use this report and `records/packed_qat_vs_references.csv` for corrected QAT CPU size/performance comparisons. Accuracy analyses are unchanged because the packed graph preserved logits exactly in the parity check.",
         "",
         "Raw sessions, 24,000 latency samples, conversion details, protocol, and completion hashes remain alongside this report.",
